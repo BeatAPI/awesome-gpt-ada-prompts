@@ -14,7 +14,7 @@ A hooded robot and a horned creature fight across a suspension bridge. The guide
 
 [Guide update](https://higgsfield.ai/guides/east-reach) · [Rights check](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
 
-The guide includes reference analysis, motion notes, impact effects and render planning. Some instructions use placeholders for file paths and frame numbers. We could not verify the complete wording against the production chat.
+Open **Attached** in the [East Reach guide](https://higgsfield.ai/guides/east-reach) and select `East-Reach-chat.md`. The file contains 1,146 records, including 92 user turns. The conversation was translated into English and edited, and links were removed. It provides partial evidence of the original prompts.
 
 Guide excerpts · [Step 1](https://higgsfield.ai/guides/east-reach#guide-step-3) · [Step 2](https://higgsfield.ai/guides/east-reach#guide-step-4) · [Step 3](https://higgsfield.ai/guides/east-reach#guide-step-5) · [Step 4](https://higgsfield.ai/guides/east-reach#guide-step-6) · [Step 5](https://higgsfield.ai/guides/east-reach#guide-step-7) · [Step 6](https://higgsfield.ai/guides/east-reach#guide-step-8) · [Step 7](https://higgsfield.ai/guides/east-reach#guide-step-9)
 
@@ -38,7 +38,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [Guide update](https://higgsfield.ai/guides/east-reach) · [权利核查来源](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
 
-指南披露参考拆解、动作批注、碰撞特效与渲染安排。部分指令用占位符替代文件路径和帧号，未能逐字对照完整制作对话。
+在 [East Reach 制作指南](https://higgsfield.ai/guides/east-reach) 的 **Attached** 栏选择 `East-Reach-chat.md`。附件共 1,146 条记录，其中 92 条为用户发言。对话经过英译和编辑，链接已删除，因此仅计为部分披露。
 
 指南片段 · [步骤 1](https://higgsfield.ai/guides/east-reach#guide-step-3) · [步骤 2](https://higgsfield.ai/guides/east-reach#guide-step-4) · [步骤 3](https://higgsfield.ai/guides/east-reach#guide-step-5) · [步骤 4](https://higgsfield.ai/guides/east-reach#guide-step-6) · [步骤 5](https://higgsfield.ai/guides/east-reach#guide-step-7) · [步骤 6](https://higgsfield.ai/guides/east-reach#guide-step-8) · [步骤 7](https://higgsfield.ai/guides/east-reach#guide-step-9)
 

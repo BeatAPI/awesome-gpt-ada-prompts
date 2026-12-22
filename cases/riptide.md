@@ -14,7 +14,7 @@ Switch between two plush heroes in a flooded forest. GPT-Ada wrote and tested th
 
 [Guide update](https://higgsfield.ai/guides/riptide) · [Rights check](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
 
-Start at stage 2 with the game brief. Stage 4 includes gameplay footage. The guide mixes coding instructions, tool prompts and fields for the reader to fill in. The exact inputs to Ada are unverified.
+Read the game brief in [stage 2](https://higgsfield.ai/guides/riptide#guide-step-3). For gameplay, play the **second video** in [stage 4](https://higgsfield.ai/guides/riptide#guide-step-5), where Blue runs through an explosion. The opening trailer may fail to load. The guide mixes coding instructions, prompts for other tools and fields for readers to fill in. The exact inputs to Ada remain unverified.
 
 Guide excerpts · [Stage 2](https://higgsfield.ai/guides/riptide#guide-step-3) · [Stage 3](https://higgsfield.ai/guides/riptide#guide-step-4) · [Stage 4](https://higgsfield.ai/guides/riptide#guide-step-5) · [Stage 5](https://higgsfield.ai/guides/riptide#guide-step-6) · [Stage 6](https://higgsfield.ai/guides/riptide#guide-step-7) · [Stage 7](https://higgsfield.ai/guides/riptide#guide-step-8) · [Stage 8](https://higgsfield.ai/guides/riptide#guide-step-9) · [Stage 9](https://higgsfield.ai/guides/riptide#guide-step-10)
 
@@ -38,7 +38,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [Guide update](https://higgsfield.ai/guides/riptide) · [权利核查来源](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
 
-从第 2 阶段查看游戏需求，第 4 阶段可看实机片段。指南包含编程助手指令、下游工具提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。
+游戏需求见[第 2 阶段](https://higgsfield.ai/guides/riptide#guide-step-3)。要看实机画面，请播放[第 4 阶段](https://higgsfield.ai/guides/riptide#guide-step-5)的**第二段视频**，画面中 Blue 从爆炸中跑过。开篇预告片可能无法加载。指南包含编程指令、其他工具的提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。
 
 指南片段 · [阶段 2](https://higgsfield.ai/guides/riptide#guide-step-3) · [阶段 3](https://higgsfield.ai/guides/riptide#guide-step-4) · [阶段 4](https://higgsfield.ai/guides/riptide#guide-step-5) · [阶段 5](https://higgsfield.ai/guides/riptide#guide-step-6) · [阶段 6](https://higgsfield.ai/guides/riptide#guide-step-7) · [阶段 7](https://higgsfield.ai/guides/riptide#guide-step-8) · [阶段 8](https://higgsfield.ai/guides/riptide#guide-step-9) · [阶段 9](https://higgsfield.ai/guides/riptide#guide-step-10)
 

@@ -582,8 +582,8 @@
     "checked": "2026-12-22",
     "status": "work",
     "locator": [
-      "Start at stage 2 with the game brief. Stage 4 includes gameplay footage. The guide mixes coding instructions, tool prompts and fields for the reader to fill in. The exact inputs to Ada are unverified.",
-      "从第 2 阶段查看游戏需求，第 4 阶段可看实机片段。指南包含编程助手指令、下游工具提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。"
+      "Read the game brief in [stage 2](https://higgsfield.ai/guides/riptide#guide-step-3). For gameplay, play the **second video** in [stage 4](https://higgsfield.ai/guides/riptide#guide-step-5), where Blue runs through an explosion. The opening trailer may fail to load. The guide mixes coding instructions, prompts for other tools and fields for readers to fill in. The exact inputs to Ada remain unverified.",
+      "游戏需求见[第 2 阶段](https://higgsfield.ai/guides/riptide#guide-step-3)。要看实机画面，请播放[第 4 阶段](https://higgsfield.ai/guides/riptide#guide-step-5)的**第二段视频**，画面中 Blue 从爆炸中跑过。开篇预告片可能无法加载。指南包含编程指令、其他工具的提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。"
     ],
     "prompt_links": {},
     "origin": "Higgsfield",
@@ -1016,8 +1016,8 @@
     "checked": "2026-12-22",
     "status": "work",
     "locator": [
-      "The guide includes reference analysis, motion notes, impact effects and render planning. Some instructions use placeholders for file paths and frame numbers. We could not verify the complete wording against the production chat.",
-      "指南披露参考拆解、动作批注、碰撞特效与渲染安排。部分指令用占位符替代文件路径和帧号，未能逐字对照完整制作对话。"
+      "Open **Attached** in the [East Reach guide](https://higgsfield.ai/guides/east-reach) and select `East-Reach-chat.md`. The file contains 1,146 records, including 92 user turns. The conversation was translated into English and edited, and links were removed. It provides partial evidence of the original prompts.",
+      "在 [East Reach 制作指南](https://higgsfield.ai/guides/east-reach) 的 **Attached** 栏选择 `East-Reach-chat.md`。附件共 1,146 条记录，其中 92 条为用户发言。对话经过英译和编辑，链接已删除，因此仅计为部分披露。"
     ],
     "prompt_links": {},
     "origin": "Higgsfield",
