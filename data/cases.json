@@ -1,0 +1,1261 @@
+[
+  {
+    "id": "ferret",
+    "category": "graphics",
+    "title": [
+      "Ferret astronaut",
+      "宇航雪貂"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "related": [
+      "https://openai.com/index/next-generation-game-development/#animations",
+      "https://openai.com/index/next-generation-game-development/#visual-effects"
+    ],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · d-characters",
+    "tools": "3D / GLB",
+    "observation": [
+      "Inspect how the boots attach to the rig, then follow the magnetic effect through the landing.",
+      "先看靴子如何跟随骨架运动，再看落地时的磁力效果。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "prompt_sha256": {
+      "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10",
+      "motion": "0fd86f02669ef826ffeffd6fd5cb68127ccdd7ae3f0ccf3e46883b13b30c3fab",
+      "effect": "3629b26b4b6fbd9763e744b560bfb101caf526fdf4fa201c8b806dc30be6c75b"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "fox",
+    "category": "graphics",
+    "title": [
+      "Fox with the key",
+      "带钥匙的狐狸"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "related": [
+      "https://openai.com/index/next-generation-game-development/#animations",
+      "https://openai.com/index/next-generation-game-development/#visual-effects"
+    ],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · d-characters",
+    "tools": "3D / GLB",
+    "observation": [
+      "Track the key through the motion and effect panels. The reference changes even though the modeling instructions match the ferret’s.",
+      "在动画和特效面板追踪钥匙。建模文本与雪貂相同，参考图不同。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "prompt_sha256": {
+      "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10",
+      "motion": "eac9e7f44b7f2d2f6812aeae92bc816e971ae5b0bc8729467dc44f15c4a5295a",
+      "effect": "450a2ec819a6ba9031d3531a77f6fb62faed802066020cb6eef412a0e20fb04d"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "bubble",
+    "category": "graphics",
+    "title": [
+      "Bubble colony",
+      "气泡群落"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "related": [],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · d-characters",
+    "tools": "3D / GLB",
+    "observation": [
+      "Compare the silhouette against the concept art. The published modeling brief does not cover every later effect.",
+      "对照概念图看气泡轮廓。公开的建模原词没有覆盖后续全部特效。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "prompt_sha256": {
+      "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "guardian",
+    "category": "graphics",
+    "title": [
+      "Air guardian",
+      "空中守卫"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "related": [],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · d-characters",
+    "tools": "3D / GLB",
+    "observation": [
+      "Compare the character at different reasoning levels. Each level is a variant of one design.",
+      "对比不同推理档位的角色造型，同一设计的变体只计一次。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://openai.com/index/next-generation-game-development/#d-characters",
+    "prompt_sha256": {
+      "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "male",
+    "category": "graphics",
+    "title": [
+      "Malé in Unreal",
+      "虚幻引擎中的马累"
+    ],
+    "author": "@EpicVogel",
+    "date": "2026-12-21",
+    "source": "https://x.com/EpicVogel/status/2135074158677557334",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @EpicVogel · GPT-Ada · 2135074158677557334",
+    "tools": "Unreal Engine 5.9 / MetaHuman",
+    "observation": [
+      "The author generated the environment at load time. The object totals cover neighboring islands beyond the camera view.",
+      "环境在加载时生成。作者统计的物件包含镜头之外的邻岛。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "library",
+    "category": "graphics",
+    "title": [
+      "Alexandria library",
+      "亚历山大图书馆"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135064668444274999",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135064668444274999",
+    "tools": "Higgsfield Plugin / Blender",
+    "observation": [
+      "The harbor view shows an interpretation of the lost library. The historical reconstruction remains speculative.",
+      "从港口看图书馆的想象复原，建筑外观仍属推测。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "stairs",
+    "category": "graphics",
+    "title": [
+      "Stairwell study",
+      "楼梯间空间习作"
+    ],
+    "author": "@adilinthewild",
+    "date": "2026-12-21",
+    "source": "https://x.com/adilinthewild/status/2135034264077103560",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @adilinthewild · GPT-Ada · 2135034264077103560",
+    "tools": "Higgsfield Plugin / Blender / Unreal Engine",
+    "observation": [
+      "Use the steps and railing to follow the camera through the narrow interior.",
+      "沿着台阶和栏杆观察镜头如何穿过狭窄室内。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "hair",
+    "category": "graphics",
+    "title": [
+      "Underwater hair",
+      "水下发丝模拟"
+    ],
+    "author": "@axultan",
+    "date": "2026-12-21",
+    "source": "https://x.com/axultan/status/2135030528759964126",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @axultan · GPT-Ada · 2135030528759964126",
+    "tools": "Higgsfield Plugin",
+    "observation": [
+      "Watch the strands drift relative to the submerged face. The strand count comes from the team.",
+      "看头部移动时发丝的滞后。发丝数量以团队描述为准。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "brush",
+    "category": "graphics",
+    "title": [
+      "Painting in code",
+      "用代码画油画"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135072570068349105",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135072570068349105",
+    "tools": "Higgsfield Plugin / C++",
+    "observation": [
+      "The team mapped stroke direction and palette choices into a program that painted a new composition.",
+      "团队把笔触方向和配色转为程序，绘制新构图。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "city",
+    "category": "graphics",
+    "title": [
+      "City at dusk",
+      "暮色城市"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135039515542888481",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135039515542888481",
+    "tools": "Higgsfield Plugin / code",
+    "observation": [
+      "Follow the skyline and moving shapes across the warm horizon. The team describes the asset workflow in the post.",
+      "沿暖色地平线看天际线和移动物体，原帖说明素材制作方式。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "critterz",
+    "category": "play",
+    "title": [
+      "CRITTERZ Island",
+      "CRITTERZ 岛"
+    ],
+    "author": "OpenAI × Native Foreign × Amersia",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game",
+    "related": [
+      "https://x.com/OpenAI/status/2135014459173445999",
+      "https://x.com/Jamesamersia/status/2135042440767660512"
+    ],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · bringing-an-animation-to-life-as-a-game",
+    "tools": "Codex / Unreal Engine",
+    "observation": [
+      "The filmmakers supplied footage and concept art. The team rebuilt the island as a playable environment.",
+      "电影团队提供片段和概念图，开发团队把岛屿重建成可探索场景。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "bite",
+    "category": "play",
+    "title": [
+      "Bite Size Town",
+      "Bite Size Town"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine",
+    "related": [
+      "https://x.com/OpenAI/status/2135014459173445999"
+    ],
+    "discovery": "OpenAI games",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI games · building-an-original-game-in-unreal-engine",
+    "tools": "Codex / Unreal Engine / Chaos Physics",
+    "observation": [
+      "A stapler eats through a house. The wooden duck and helmet illustrate the game’s destruction pipeline and count within this project.",
+      "玩家操控订书机啃穿房屋。木鸭与头盔展示游戏的破碎流程，合并计作一件作品。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "chase",
+    "category": "play",
+    "title": [
+      "Street chase",
+      "街头追逐"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135044268607815852",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135044268607815852",
+    "tools": "Unreal Engine / Higgsfield Plugin / GPU",
+    "observation": [
+      "The team separates asset creation from rendering in this open-world driving sequence.",
+      "原帖分别说明开放世界驾驶片段的素材制作与渲染。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "anime",
+    "category": "play",
+    "title": [
+      "Anime to playable city",
+      "从动画到可玩城市"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135049250065334580",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135049250065334580",
+    "tools": "Higgsfield Anime Studio / Unreal Engine",
+    "observation": [
+      "A previously generated anime supplied the reference for a playable city. Follow the character across the rooftops.",
+      "先生成动画，再参考它搭建可玩城市。可沿屋顶观察角色行动。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "blocks",
+    "category": "play",
+    "title": [
+      "Block world",
+      "方块世界"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135085609404567752",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135085609404567752",
+    "tools": "Higgsfield Plugin / Unreal Engine",
+    "observation": [
+      "Look at the block geometry beneath the trees as the player moves through the open world.",
+      "移动视角时留意树木下方的方块地形。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "zoom",
+    "category": "film",
+    "title": [
+      "Galaxy to atom",
+      "从星系到原子"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-22",
+    "source": "https://x.com/chetaslua/status/2135263001825648795",
+    "related": [],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135263001825648795",
+    "tools": "Higgsfield Arena / code",
+    "observation": [
+      "Follow the continuous zoom and its changing scale indicator. The post includes the science animation brief.",
+      "跟随连续变焦观察尺度标记如何变化。原帖附科普动画原词。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135263001825648795",
+    "prompt_sha256": {
+      "post": "acc845fe4fbd392f3c91c71ea4f04cca66c78a48c99b93b2944a19fcdcbb8ccc"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "perfume",
+    "category": "film",
+    "title": [
+      "Prismatic perfume",
+      "香水瓶色散"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-21",
+    "source": "https://x.com/chetaslua/status/2135132693759508661",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135132693759508661",
+    "tools": "Higgsfield Arena / code",
+    "observation": [
+      "Watch the light split at the glass and the room distort through the liquid. The creator labels the prompt below the clip.",
+      "观察玻璃分光和液体折射的室内景象。作者在帖中标出提示词。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135132693759508661",
+    "prompt_sha256": {
+      "post": "547044af37a27e153cb9ecfbd2889d0aa354ee7c9976d14f309cd4a6157470ba"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "lumen",
+    "category": "film",
+    "title": [
+      "Lumen interface spot",
+      "Lumen 界面广告"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-21",
+    "source": "https://x.com/chetaslua/status/2135127999599333641",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135127999599333641",
+    "tools": "Higgsfield Arena / code",
+    "observation": [
+      "The author identifies the left clip as Ada. Follow the typed input through four output tiles.",
+      "作者明确左侧为 Ada。沿着输入文字查看四张结果卡。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135127999599333641",
+    "prompt_sha256": {
+      "post": "ee6fdcb57c735c579f01df728738dc26ff22e32527fdaf15fd7660a737ad8872"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "shoe",
+    "category": "film",
+    "title": [
+      "Knitted sneaker",
+      "针织运动鞋"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-21",
+    "source": "https://x.com/chetaslua/status/2135152253741011212",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135152253741011212",
+    "tools": "Higgsfield Arena / code",
+    "observation": [
+      "Track the thread as the upper takes shape. Only the Ada result in this comparison counts.",
+      "跟着线头看鞋面成形，对比中的 Ada 结果只计一次。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135152253741011212",
+    "prompt_sha256": {
+      "post": "6937db4193c95334412cbe214bd2edb16334bb784bbe5a06956642d31342b249"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "mascot",
+    "category": "film",
+    "title": [
+      "Fuzzy green mascot",
+      "绿色绒毛角色"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-21",
+    "source": "https://x.com/chetaslua/status/2135067930169917723",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135067930169917723",
+    "tools": "Higgsfield Arena",
+    "observation": [
+      "The tester identifies the Arena output and shows a close-up of a green character. No prompt accompanies this clip.",
+      "测试者展示绿色角色近景并注明来源，本帖未附原词。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "voyager",
+    "category": "film",
+    "title": [
+      "Voyager launch film",
+      "Voyager 发布短片"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/",
+    "related": [],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · intro",
+    "tools": "Production tools unspecified",
+    "observation": [
+      "OpenAI reports one final run after revising the brief. The finished film alone cannot establish a native video output mode.",
+      "OpenAI 说明先调整提示词，再一次运行完成。成片本身不能证明模型原生输出视频。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "train",
+    "category": "film",
+    "title": [
+      "Last Train",
+      "末班车"
+    ],
+    "author": "Higgsfield",
+    "date": "2026-12-21",
+    "source": "https://higgsfield.ai/guides/last-train",
+    "related": [],
+    "discovery": "Higgsfield guide",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · Higgsfield Last Train · intro",
+    "tools": "Higgsfield MCP / Anime Studio",
+    "observation": [
+      "A director chose takes. Ada wrote instructions and reviewed generations, while Anime Studio rendered the frames.",
+      "导演选片，Ada 编写指令并检查结果，Anime Studio 生成画面。"
+    ],
+    "preview": "media",
+    "prompt": "partial",
+    "prompt_source": "https://higgsfield.ai/guides/last-train",
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "previs",
+    "category": "film",
+    "title": [
+      "Twelve-angle previs",
+      "十二机位预演"
+    ],
+    "author": "@ailker",
+    "date": "2026-12-22",
+    "source": "https://x.com/ailker/status/2135170130032116132",
+    "related": [],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @ailker · GPT-Ada · 2135170130032116132",
+    "tools": "Retake / Blender / fal / HappyWan Prime",
+    "observation": [
+      "The author turned a reference video into a Blender previs, then passed twelve camera angles to a separate video model.",
+      "作者把参考片转为 Blender 动态预演，再把十二个角度交给另一款视频模型。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "mask",
+    "category": "film",
+    "title": [
+      "Masked portrait",
+      "面罩人物动画"
+    ],
+    "author": "@adilinthewild",
+    "date": "2026-12-21",
+    "source": "https://x.com/adilinthewild/status/2135059854310199687",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @adilinthewild · GPT-Ada · 2135059854310199687",
+    "tools": "Higgsfield / Blender",
+    "observation": [
+      "Compare the face rig and finished close-up within the same breakdown.",
+      "在同一条拆解片中对照面部绑定和成片特写。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "fire",
+    "category": "film",
+    "title": [
+      "Fire and smoke",
+      "火焰与烟雾"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135038979842154564",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135038979842154564",
+    "tools": "Higgsfield Plugin / Blender / Houdini / Unreal Engine",
+    "observation": [
+      "The breakdown pairs a fiery plume with its simulation view. Both views belong to one shot.",
+      "分解画面同时展示火柱和模拟视图，合并为一个镜头案例。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "car",
+    "category": "film",
+    "title": [
+      "Car in a studio",
+      "棚拍汽车动效"
+    ],
+    "author": "@madmadhere",
+    "date": "2026-12-21",
+    "source": "https://x.com/madmadhere/status/2135031647074656557",
+    "related": [
+      "https://x.com/higgsfield_ai/status/2135078799570333973"
+    ],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @madmadhere · GPT-Ada · 2135031647074656557",
+    "tools": "Blender / Houdini / Unreal Engine / Higgsfield GPU",
+    "observation": [
+      "The artist describes how modeling, scene assembly and rendering were split between tools. The matching car sequence is grouped here.",
+      "作者说明建模、场景组装与渲染分别使用哪些工具。相似的汽车片段归在此处。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "vfx",
+    "category": "film",
+    "title": [
+      "Sky effects shot",
+      "天空特效镜头"
+    ],
+    "author": "@higgsfield_ai",
+    "date": "2026-12-21",
+    "source": "https://x.com/higgsfield_ai/status/2135082963113320539",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135082963113320539",
+    "tools": "Three.js / Unreal Engine / Higgsfield Plugin",
+    "observation": [
+      "The team reports three iterations on this 4K shot. Only the final production counts.",
+      "团队称该 4K 镜头经历三轮迭代，合计一件作品。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "vase",
+    "category": "motion",
+    "title": [
+      "Vase recovery",
+      "双臂取花瓶"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#robotics",
+    "related": [],
+    "discovery": "WeChat lead",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · robotics",
+    "tools": "Robot arms / wrist camera",
+    "observation": [
+      "When the vase tilts, a second wrist camera supplies a side view. The condensed clip covers four sessions.",
+      "花瓶倾斜后，另一只手腕的摄像头补充侧面视角。短片压缩了四段操作。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "piano",
+    "category": "motion",
+    "title": [
+      "Sugar Plum Fairy",
+      "糖梅仙子之舞"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#robotics",
+    "related": [
+      "https://x.com/wuji_global/status/2135107081690845358"
+    ],
+    "discovery": "WeChat lead",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · robotics",
+    "tools": "Robot hands / piano / simulation",
+    "observation": [
+      "A researcher coached the robot between takes. Watch the missed notes disappear in one passage of 59 notes.",
+      "研究员在两次试奏间给出反馈。看这段 59 音符的乐句如何减少漏音。"
+    ],
+    "preview": "media",
+    "prompt": "partial",
+    "prompt_source": "https://openai.com/index/voyager/#robotics",
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "melody",
+    "category": "motion",
+    "title": [
+      "Silent tabletop melody",
+      "桌面指法识曲"
+    ],
+    "author": "@thewahkeen",
+    "date": "2026-12-21",
+    "source": "https://x.com/thewahkeen/status/2135038111336034784",
+    "related": [],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @thewahkeen · GPT-Ada · 2135038111336034784",
+    "tools": "Higgsfield experiment",
+    "observation": [
+      "The team inferred a melody from fingers moving on a table. This is a perception task distinct from robotic piano practice.",
+      "团队根据桌面上的手指动作识别旋律，与机械手练琴是不同任务。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "writing",
+    "category": "motion",
+    "title": [
+      "Hidden handwriting",
+      "遮纸还原笔迹"
+    ],
+    "author": "@aytyen",
+    "date": "2026-12-21",
+    "source": "https://x.com/aytyen/status/2135034141498601839",
+    "related": [],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @aytyen · GPT-Ada · 2135034141498601839",
+    "tools": "Higgsfield experiment",
+    "observation": [
+      "The experimenter hid the page from view. Compare the recovered stroke path with the hand movement.",
+      "实验者遮住纸张，对比手部动作与重建的笔画轨迹。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "pool",
+    "category": "motion",
+    "title": [
+      "Pool shot guidance",
+      "台球击球辅助"
+    ],
+    "author": "@axultan",
+    "date": "2026-12-21",
+    "source": "https://x.com/axultan/status/2135051309011349710",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @axultan · GPT-Ada · 2135051309011349710",
+    "tools": "Higgsfield / AR prototype",
+    "observation": [
+      "A moving first-person view provides the input for estimating the cue angle and ball paths.",
+      "从移动的第一视角估计球杆角度和球路。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "die",
+    "category": "motion",
+    "title": [
+      "Die in flight",
+      "空中骰子"
+    ],
+    "author": "@madmadhere",
+    "date": "2026-12-21",
+    "source": "https://x.com/madmadhere/status/2135064571924885965",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @madmadhere · GPT-Ada · 2135064571924885965",
+    "tools": "Higgsfield experiment",
+    "observation": [
+      "The team visualizes odds while a die is moving. The clip alone provides no calibration test.",
+      "团队展示骰子运动中的概率变化，短片没有给出概率校准检验。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "engine",
+    "category": "systems",
+    "title": [
+      "jillclimb",
+      "jillclimb"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#software-engineering",
+    "related": [
+      "https://voyager-javascript.openai.chatgpt.site/",
+      "https://github.com/openai/jillclimb"
+    ],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · software-engineering",
+    "tools": "Codex / Rust / Bazel",
+    "observation": [
+      "Inspect the interpreter’s pause and restore requirements in the interactive log. Some names are replaced with placeholders.",
+      "在交互记录里查看解释器暂停与恢复的需求。部分名称已被占位符替换。"
+    ],
+    "preview": "interactive",
+    "prompt": "partial",
+    "prompt_source": "https://voyager-javascript.openai.chatgpt.site/",
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "visualizer",
+    "category": "systems",
+    "title": [
+      "The engine’s visual diary",
+      "引擎开发交互日记"
+    ],
+    "author": "@0xmts",
+    "date": "2026-12-21",
+    "source": "https://x.com/0xmts/status/2135055716415357356",
+    "related": [
+      "https://voyager-javascript.openai.chatgpt.site/"
+    ],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @0xmts · GPT-Ada · 2135055716415357356",
+    "tools": "Interactive web visualization",
+    "observation": [
+      "The author used Ada to visualize the engineering work in a separate interactive site. Day and night versions share this entry.",
+      "作者另用 Ada 制作交互网页来展示引擎开发过程。日夜版本合并统计。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "core",
+    "category": "systems",
+    "title": [
+      "RISC-V core",
+      "RISC-V 处理器核"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#chip-design",
+    "related": [],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · chip-design",
+    "tools": "RTL / EDA / Spike",
+    "observation": [
+      "The Linux boot happens in simulation. The project tests a processor design before fabrication.",
+      "Linux 在仿真中启动，展示的是流片前的设计验证。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "laptop",
+    "category": "systems",
+    "title": [
+      "Laptop assembly",
+      "笔记本整机设计"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#physical-engineering",
+    "related": [],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · physical-engineering",
+    "tools": "3D design",
+    "observation": [
+      "Inspect how the motherboard, battery and cooling components fit inside the same enclosure.",
+      "查看主板、电池和散热组件如何装进同一机壳。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "kernels",
+    "category": "systems",
+    "title": [
+      "Inference kernels",
+      "推理内核优化"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#kernel-optimization",
+    "related": [],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · kernel-optimization",
+    "tools": "Codex / NVIDIA GB300 / AMD MI355X",
+    "observation": [
+      "OpenAI used Ada to optimize the code serving Kimi K3.1-Pro. Both GPU targets count as one project.",
+      "OpenAI 用 Ada 优化 Kimi K3.1-Pro 推理代码。两个 GPU 平台合计一次。"
+    ],
+    "preview": "chart",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "throughput",
+    "category": "systems",
+    "title": [
+      "Codex serving path",
+      "Codex 推理优化"
+    ],
+    "author": "OpenAI",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/voyager/#kernel-optimization",
+    "related": [],
+    "discovery": "OpenAI Voyager",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI Voyager · kernel-optimization",
+    "tools": "Codex inference infrastructure",
+    "observation": [
+      "Ada agents optimized the serving path for an existing Codex model. The target model was the workload, not the author.",
+      "Ada 智能体优化了 Codex 现有模型的推理流程。被优化的模型仅作为工作负载。"
+    ],
+    "preview": "text",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "cosmos",
+    "category": "research",
+    "title": [
+      "Accelerated expansion",
+      "宇宙加速膨胀"
+    ],
+    "author": "G. Bruno De Luca, Eva Silverstein & Gonzalo Torroba",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/gpt-ada-physics/#cosmology",
+    "related": [
+      "https://arxiv.org/abs/2612.30255"
+    ],
+    "discovery": "OpenAI physics",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI physics · cosmology",
+    "tools": "M-theory / preprint",
+    "observation": [
+      "The authors used Ada to investigate a balance of forces in a simplified cosmological model. This is a theoretical proposal.",
+      "研究者用 Ada 探索简化宇宙模型中的力平衡，结论仍属理论提案。"
+    ],
+    "preview": "diagram",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "lattice",
+    "category": "research",
+    "title": [
+      "Chiral lattice theory",
+      "手征格点理论"
+    ],
+    "author": "Nathaniel Craig",
+    "date": "2026-12-21",
+    "source": "https://openai.com/index/gpt-ada-physics/#particle-physics",
+    "related": [],
+    "discovery": "OpenAI physics",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · OpenAI physics · particle-physics",
+    "tools": "Hamiltonian formulation / preprint",
+    "observation": [
+      "Nathaniel Craig studied how to keep unwanted mirror particles out of a lattice description. The paper describes a step toward simulation.",
+      "Nathaniel Craig 研究如何排除格点描述中多余的镜像粒子。论文讨论通往模拟的一步。"
+    ],
+    "preview": "paper",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "poker",
+    "category": "research",
+    "title": [
+      "Heads-up poker bot",
+      "双人扑克程序"
+    ],
+    "author": "@polynoamial",
+    "date": "2026-12-21",
+    "source": "https://x.com/polynoamial/status/2135017304492564807",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @polynoamial · GPT-Ada · 2135017304492564807",
+    "tools": "Poker agent",
+    "observation": [
+      "The researcher describes an alternative solver approach and compares the bot’s play with a reference opponent.",
+      "研究者介绍求解方法，并展示程序与参照对手的对局表现。"
+    ],
+    "preview": "chart",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "language",
+    "category": "research",
+    "title": [
+      "Hand-set language model",
+      "手工赋权的语言模型"
+    ],
+    "author": "@ValsAI",
+    "date": "2026-12-21",
+    "source": "https://x.com/ValsAI/status/2135061568677097765",
+    "related": [],
+    "discovery": "X via public index",
+    "model": "GPT-Ada",
+    "evidence": "X · @ValsAI · GPT-Ada · 2135061568677097765",
+    "tools": "Vals AI / model construction",
+    "observation": [
+      "The team describes agents assigning weights directly and evaluating the resulting model on byte prediction.",
+      "团队介绍智能体如何直接设置权重，并用字节预测评估成品。"
+    ],
+    "preview": "diagram",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "compression",
+    "category": "research",
+    "title": [
+      "Archive compressor",
+      "归档压缩程序"
+    ],
+    "author": "@ValsAI",
+    "date": "2026-12-21",
+    "source": "https://x.com/ValsAI/status/2135034561205776674",
+    "related": [],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @ValsAI · GPT-Ada · 2135034561205776674",
+    "tools": "Vals AI / compression",
+    "observation": [
+      "The team charts the size of a compressed archive as the solution evolves. The graph reports one development run.",
+      "团队展示压缩方案迭代时文件体积的变化。图表记录同一轮开发。"
+    ],
+    "preview": "chart",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "subway",
+    "category": "research",
+    "title": [
+      "Subway operating plan",
+      "地铁运营方案"
+    ],
+    "author": "@MadeByBasis",
+    "date": "2026-12-21",
+    "source": "https://x.com/MadeByBasis/status/2135134629044666820",
+    "related": [
+      "https://x.com/MadeByBasis/status/2135134635260534829"
+    ],
+    "discovery": "X search",
+    "model": "GPT-Ada",
+    "evidence": "X · @MadeByBasis · GPT-Ada · 2135134629044666820",
+    "tools": "Basis / Subway Bench simulation",
+    "observation": [
+      "The team traced a simulated operating strategy through debt repayment, maintenance and crowding. All years count together.",
+      "团队跟踪模拟运营方案里的还债、养护与拥挤情况。各年份合并计数。"
+    ],
+    "preview": "media",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22"
+  }
+]
