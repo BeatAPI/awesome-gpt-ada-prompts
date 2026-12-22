@@ -8,9 +8,11 @@
 
 The author used Ada to visualize the engineering work in a separate interactive site. Day and night versions share this entry.
 
-**Model evidence** · X · @0xmts · GPT-Ada · 2135055716415357356
+**Model evidence** · X · @0xmts · GPT-Ada · 2135055716415357356 · The engine’s visual diary
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/0xmts/status/2135055716415357356) · [Rights check](https://x.com/en/tos)
 
 [Reference 1](https://voyager-javascript.openai.chatgpt.site/)
 
@@ -28,9 +30,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 作者另用 Ada 制作交互网页来展示引擎开发过程。日夜版本合并统计。
 
-**模型依据** · X · @0xmts · GPT-Ada · 2135055716415357356
+**模型依据** · X · @0xmts · GPT-Ada · 2135055716415357356 · The engine’s visual diary
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/0xmts/status/2135055716415357356) · [授权依据](https://x.com/en/tos)
 
 [补充来源 1](https://voyager-javascript.openai.chatgpt.site/)
 

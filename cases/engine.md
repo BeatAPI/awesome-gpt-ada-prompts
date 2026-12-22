@@ -12,6 +12,10 @@ Inspect the interpreter’s pause and restore requirements in the interactive lo
 
 **Prompt** · [Partial](https://voyager-javascript.openai.chatgpt.site/)
 
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+Start → Show details → Starting from scratch → Developer. Redactions remain throughout the interactive log.
+
 [Reference 1](https://voyager-javascript.openai.chatgpt.site/) · [Reference 2](https://github.com/openai/jillclimb)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
@@ -31,6 +35,10 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 **模型依据** · GPT-Ada · OpenAI Voyager · software-engineering
 
 **提示词** · [部分披露](https://voyager-javascript.openai.chatgpt.site/)
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+点 Start → Show details → Starting from scratch → Developer。开发记录中含替换标记。
 
 [补充来源 1](https://voyager-javascript.openai.chatgpt.site/) · [补充来源 2](https://github.com/openai/jillclimb)
 

@@ -12,7 +12,11 @@ The authors used Ada to investigate a balance of forces in a simplified cosmolog
 
 **Prompt** · Undisclosed
 
-[Reference 1](https://arxiv.org/abs/2612.30255)
+[Article date](https://openai.com/index/gpt-ada-physics/) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+Page 10 summarizes the initial request without quoting it.
+
+[Reference 1](https://arxiv.org/abs/2612.30255) · [Reference 2](https://arxiv.org/pdf/2612.30255#page=10)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -32,7 +36,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[补充来源 1](https://arxiv.org/abs/2612.30255)
+[Article date](https://openai.com/index/gpt-ada-physics/) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+论文第 10 页概述了研究要求，没有逐字原词。
+
+[补充来源 1](https://arxiv.org/abs/2612.30255) · [补充来源 2](https://arxiv.org/pdf/2612.30255#page=10)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

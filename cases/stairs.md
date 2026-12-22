@@ -8,9 +8,11 @@
 
 Use the steps and railing to follow the camera through the narrow interior.
 
-**Model evidence** · X · @adilinthewild · GPT-Ada · 2135034264077103560
+**Model evidence** · X · @adilinthewild · GPT-Ada · 2135034264077103560 · Stairwell study
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/adilinthewild/status/2135034264077103560) · [Rights check](https://x.com/en/tos)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -26,9 +28,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 沿着台阶和栏杆观察镜头如何穿过狭窄室内。
 
-**模型依据** · X · @adilinthewild · GPT-Ada · 2135034264077103560
+**模型依据** · X · @adilinthewild · GPT-Ada · 2135034264077103560 · Stairwell study
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/adilinthewild/status/2135034264077103560) · [授权依据](https://x.com/en/tos)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

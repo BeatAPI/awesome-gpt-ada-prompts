@@ -18,8 +18,8 @@
     "evidence": "GPT-Ada · OpenAI games · d-characters",
     "tools": "3D / GLB",
     "observation": [
-      "Inspect how the boots attach to the rig, then follow the magnetic effect through the landing.",
-      "先看靴子如何跟随骨架运动，再看落地时的磁力效果。"
+      "Compare the astronaut’s boot movement with the landing effect.",
+      "对照雪貂的靴子动作与落地特效。"
     ],
     "preview": "media",
     "prompt": "full",
@@ -31,7 +31,23 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "model": "https://openai.com/index/next-generation-game-development/#d-characters",
+      "motion": "https://openai.com/index/next-generation-game-development/#animations",
+      "effect": "https://openai.com/index/next-generation-game-development/#visual-effects"
+    },
+    "locator": [
+      "Choose Ferret astronaut in each linked section, then expand Prompt.",
+      "在相应章节选择 Ferret astronaut，再展开 Prompt。"
+    ],
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
   },
   {
     "id": "fox",
@@ -65,7 +81,23 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "model": "https://openai.com/index/next-generation-game-development/#d-characters",
+      "motion": "https://openai.com/index/next-generation-game-development/#animations",
+      "effect": "https://openai.com/index/next-generation-game-development/#visual-effects"
+    },
+    "locator": [
+      "Choose Fox with the key in each linked section, then expand Prompt.",
+      "在相应章节选择 Fox with the key，再展开 Prompt。"
+    ],
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
   },
   {
     "id": "bubble",
@@ -94,7 +126,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "model": "https://openai.com/index/next-generation-game-development/#d-characters"
+    },
+    "locator": [
+      "Choose Bubble colony in each linked section, then expand Prompt.",
+      "在相应章节选择 Bubble colony，再展开 Prompt。"
+    ],
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
   },
   {
     "id": "guardian",
@@ -123,7 +169,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "model": "https://openai.com/index/next-generation-game-development/#d-characters"
+    },
+    "locator": [
+      "Choose Air guardian in each linked section, then expand Prompt.",
+      "在相应章节选择 Air guardian，再展开 Prompt。"
+    ],
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
   },
   {
     "id": "male",
@@ -138,7 +198,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @EpicVogel · GPT-Ada · 2135074158677557334",
+    "evidence": "X · @EpicVogel · GPT-Ada · 2135074158677557334 · Malé in Unreal",
     "tools": "Unreal Engine 5.9 / MetaHuman",
     "observation": [
       "The author generated the environment at load time. The object totals cover neighboring islands beyond the camera view.",
@@ -150,7 +210,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/EpicVogel/status/2135074158677557334",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@EpicVogel",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "library",
@@ -165,7 +233,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135064668444274999",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135064668444274999 · Alexandria library",
     "tools": "Higgsfield Plugin / Blender",
     "observation": [
       "The harbor view shows an interpretation of the lost library. The historical reconstruction remains speculative.",
@@ -177,7 +245,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135064668444274999",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "stairs",
@@ -192,7 +268,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @adilinthewild · GPT-Ada · 2135034264077103560",
+    "evidence": "X · @adilinthewild · GPT-Ada · 2135034264077103560 · Stairwell study",
     "tools": "Higgsfield Plugin / Blender / Unreal Engine",
     "observation": [
       "Use the steps and railing to follow the camera through the narrow interior.",
@@ -204,7 +280,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/adilinthewild/status/2135034264077103560",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@adilinthewild",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "hair",
@@ -219,7 +303,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @axultan · GPT-Ada · 2135030528759964126",
+    "evidence": "X · @axultan · GPT-Ada · 2135030528759964126 · Underwater hair",
     "tools": "Higgsfield Plugin",
     "observation": [
       "Watch the strands drift relative to the submerged face. The strand count comes from the team.",
@@ -231,7 +315,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/axultan/status/2135030528759964126",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@axultan",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "brush",
@@ -246,7 +338,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135072570068349105",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135072570068349105 · Painting in code",
     "tools": "Higgsfield Plugin / C++",
     "observation": [
       "The team mapped stroke direction and palette choices into a program that painted a new composition.",
@@ -258,7 +350,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135072570068349105",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "city",
@@ -273,7 +373,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135039515542888481",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135039515542888481 · City at dusk",
     "tools": "Higgsfield Plugin / code",
     "observation": [
       "Follow the skyline and moving shapes across the warm horizon. The team describes the asset workflow in the post.",
@@ -285,7 +385,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135039515542888481",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "critterz",
@@ -315,7 +423,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI × Native Foreign × Amersia",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "bite",
@@ -344,7 +460,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/next-generation-game-development/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "chase",
@@ -359,7 +483,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135044268607815852",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135044268607815852 · Street chase",
     "tools": "Unreal Engine / Higgsfield Plugin / GPU",
     "observation": [
       "The team separates asset creation from rendering in this open-world driving sequence.",
@@ -371,7 +495,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135044268607815852",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "anime",
@@ -386,7 +518,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135049250065334580",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135049250065334580 · Anime to playable city",
     "tools": "Higgsfield Anime Studio / Unreal Engine",
     "observation": [
       "A previously generated anime supplied the reference for a playable city. Follow the character across the rooftops.",
@@ -398,7 +530,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135049250065334580",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "blocks",
@@ -413,7 +553,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135085609404567752",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135085609404567752 · Block world",
     "tools": "Higgsfield Plugin / Unreal Engine",
     "observation": [
       "Look at the block geometry beneath the trees as the player moves through the open world.",
@@ -425,7 +565,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135085609404567752",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "zoom",
@@ -440,7 +588,7 @@
     "related": [],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @chetaslua · GPT Ada · 2135263001825648795",
+    "evidence": "X · @chetaslua · GPT Ada · 2135263001825648795 · Galaxy to atom",
     "tools": "Higgsfield Arena / code",
     "observation": [
       "Follow the continuous zoom and its changing scale indicator. The post includes the science animation brief.",
@@ -454,7 +602,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135263001825648795"
+    },
+    "locator": [
+      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
+      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135263001825648795",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "perfume",
@@ -469,7 +631,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @chetaslua · GPT Ada · 2135132693759508661",
+    "evidence": "X · @chetaslua · GPT Ada · 2135132693759508661 · Prismatic perfume",
     "tools": "Higgsfield Arena / code",
     "observation": [
       "Watch the light split at the glass and the room distort through the liquid. The creator labels the prompt below the clip.",
@@ -483,7 +645,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135132693759508661"
+    },
+    "locator": [
+      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
+      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135132693759508661",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "lumen",
@@ -498,7 +674,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @chetaslua · GPT Ada · 2135127999599333641",
+    "evidence": "X · @chetaslua · GPT Ada · 2135127999599333641 · Lumen interface spot",
     "tools": "Higgsfield Arena / code",
     "observation": [
       "The author identifies the left clip as Ada. Follow the typed input through four output tiles.",
@@ -512,7 +688,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135127999599333641"
+    },
+    "locator": [
+      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
+      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135127999599333641",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "shoe",
@@ -527,7 +717,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @chetaslua · GPT Ada · 2135152253741011212",
+    "evidence": "X · @chetaslua · GPT Ada · 2135152253741011212 · Knitted sneaker",
     "tools": "Higgsfield Arena / code",
     "observation": [
       "Track the thread as the upper takes shape. Only the Ada result in this comparison counts.",
@@ -541,7 +731,21 @@
     },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135152253741011212"
+    },
+    "locator": [
+      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
+      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135152253741011212",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "mascot",
@@ -556,19 +760,35 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @chetaslua · GPT Ada · 2135067930169917723",
+    "evidence": "X · @chetaslua · GPT Ada · 2135067930169917723 · Fuzzy green mascot",
     "tools": "Higgsfield Arena",
     "observation": [
-      "The tester identifies the Arena output and shows a close-up of a green character. No prompt accompanies this clip.",
-      "测试者展示绿色角色近景并注明来源，本帖未附原词。"
+      "Watch the green mascot move between interface cards. The tester supplied the brief in a direct reply.",
+      "绿色吉祥物在界面卡片间穿梭，测试者在原帖下直接回复了提示词。"
     ],
     "preview": "media",
-    "prompt": "none",
-    "prompt_source": null,
-    "prompt_sha256": {},
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135067933361701347",
+    "prompt_sha256": {
+      "post": "f0b252ca42c60f3cd1b89e0f13eab6b534c9c21ecff77583a892789943e2db67"
+    },
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135067933361701347"
+    },
+    "locator": [
+      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
+      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135067930169917723",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "voyager",
@@ -595,7 +815,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "train",
@@ -617,12 +845,32 @@
       "导演选片，Ada 编写指令并检查结果，Anime Studio 生成画面。"
     ],
     "preview": "media",
-    "prompt": "partial",
-    "prompt_source": "https://higgsfield.ai/guides/last-train",
+    "prompt": "none",
+    "prompt_source": null,
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "downstream": [
+      "https://higgsfield.ai/guides/last-train#guide-step-3",
+      "https://higgsfield.ai/guides/last-train#guide-step-4",
+      "https://higgsfield.ai/guides/last-train#guide-step-5",
+      "https://higgsfield.ai/guides/last-train#guide-step-6",
+      "https://higgsfield.ai/guides/last-train#guide-step-8",
+      "https://higgsfield.ai/guides/last-train#guide-step-9"
+    ],
+    "locator": [
+      "Step 5, The full scene 1 prompt, is an instruction for Anime Studio written by Ada. The director’s exact Ada input is unavailable.",
+      "第 5 步 The full scene 1 prompt 是 Ada 写给 Anime Studio 的下游指令。导演给 Ada 的完整输入未披露。"
+    ],
+    "prompt_links": {},
+    "origin": "Higgsfield",
+    "date_basis": "Guide update",
+    "date_source": "https://higgsfield.ai/guides/last-train",
+    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "credit": "Higgsfield",
+    "license_scope": "Guide and section 4.1 checked. No republication grant found."
   },
   {
     "id": "previs",
@@ -637,7 +885,7 @@
     "related": [],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @ailker · GPT-Ada · 2135170130032116132",
+    "evidence": "X · @ailker · GPT-Ada · 2135170130032116132 · Twelve-angle previs",
     "tools": "Retake / Blender / fal / HappyWan Prime",
     "observation": [
       "The author turned a reference video into a Blender previs, then passed twelve camera angles to a separate video model.",
@@ -649,7 +897,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/ailker/status/2135170130032116132",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@ailker",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "mask",
@@ -664,7 +920,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @adilinthewild · GPT-Ada · 2135059854310199687",
+    "evidence": "X · @adilinthewild · GPT-Ada · 2135059854310199687 · Masked portrait",
     "tools": "Higgsfield / Blender",
     "observation": [
       "Compare the face rig and finished close-up within the same breakdown.",
@@ -676,7 +932,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/adilinthewild/status/2135059854310199687",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@adilinthewild",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "fire",
@@ -691,7 +955,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135038979842154564",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135038979842154564 · Fire and smoke",
     "tools": "Higgsfield Plugin / Blender / Houdini / Unreal Engine",
     "observation": [
       "The breakdown pairs a fiery plume with its simulation view. Both views belong to one shot.",
@@ -703,7 +967,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135038979842154564",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "car",
@@ -720,7 +992,7 @@
     ],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @madmadhere · GPT-Ada · 2135031647074656557",
+    "evidence": "X · @madmadhere · GPT-Ada · 2135031647074656557 · Car in a studio",
     "tools": "Blender / Houdini / Unreal Engine / Higgsfield GPU",
     "observation": [
       "The artist describes how modeling, scene assembly and rendering were split between tools. The matching car sequence is grouped here.",
@@ -732,7 +1004,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/madmadhere/status/2135031647074656557",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@madmadhere",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "vfx",
@@ -747,7 +1027,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135082963113320539",
+    "evidence": "X · @higgsfield_ai · GPT-Ada · 2135082963113320539 · Sky effects shot",
     "tools": "Three.js / Unreal Engine / Higgsfield Plugin",
     "observation": [
       "The team reports three iterations on this 4K shot. Only the final production counts.",
@@ -759,7 +1039,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/higgsfield_ai/status/2135082963113320539",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@higgsfield_ai",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "vase",
@@ -786,7 +1074,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "piano",
@@ -806,8 +1102,8 @@
     "evidence": "GPT-Ada · OpenAI Voyager · robotics",
     "tools": "Robot hands / piano / simulation",
     "observation": [
-      "A researcher coached the robot between takes. Watch the missed notes disappear in one passage of 59 notes.",
-      "研究员在两次试奏间给出反馈。看这段 59 音符的乐句如何减少漏音。"
+      "Missed notes fell from 12 to 0 in a 59-note passage.",
+      "一段 59 个音符的乐句中，漏音从 12 个降至 0 个。"
     ],
     "preview": "media",
     "prompt": "partial",
@@ -815,7 +1111,19 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "locator": [
+      "Robotics · piano video · on-screen coaching at 00:10, 00:20, 00:26, 00:35, 00:44 and 00:59.",
+      "Robotics 章节钢琴视频，屏幕反馈见 00:10、00:20、00:26、00:35、00:44、00:59。"
+    ],
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "melody",
@@ -830,7 +1138,7 @@
     "related": [],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @thewahkeen · GPT-Ada · 2135038111336034784",
+    "evidence": "X · @thewahkeen · GPT-Ada · 2135038111336034784 · Silent tabletop melody",
     "tools": "Higgsfield experiment",
     "observation": [
       "The team inferred a melody from fingers moving on a table. This is a perception task distinct from robotic piano practice.",
@@ -842,7 +1150,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/thewahkeen/status/2135038111336034784",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@thewahkeen",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "writing",
@@ -857,7 +1173,7 @@
     "related": [],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @aytyen · GPT-Ada · 2135034141498601839",
+    "evidence": "X · @aytyen · GPT-Ada · 2135034141498601839 · Hidden handwriting",
     "tools": "Higgsfield experiment",
     "observation": [
       "The experimenter hid the page from view. Compare the recovered stroke path with the hand movement.",
@@ -869,7 +1185,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/aytyen/status/2135034141498601839",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@aytyen",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "pool",
@@ -884,7 +1208,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @axultan · GPT-Ada · 2135051309011349710",
+    "evidence": "X · @axultan · GPT-Ada · 2135051309011349710 · Pool shot guidance",
     "tools": "Higgsfield / AR prototype",
     "observation": [
       "A moving first-person view provides the input for estimating the cue angle and ball paths.",
@@ -896,7 +1220,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/axultan/status/2135051309011349710",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@axultan",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "die",
@@ -911,7 +1243,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @madmadhere · GPT-Ada · 2135064571924885965",
+    "evidence": "X · @madmadhere · GPT-Ada · 2135064571924885965 · Die in flight",
     "tools": "Higgsfield experiment",
     "observation": [
       "The team visualizes odds while a die is moving. The clip alone provides no calibration test.",
@@ -923,7 +1255,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/madmadhere/status/2135064571924885965",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@madmadhere",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "engine",
@@ -953,7 +1293,19 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "locator": [
+      "Start → Show details → Starting from scratch → Developer. Redactions remain throughout the interactive log.",
+      "点 Start → Show details → Starting from scratch → Developer。开发记录中含替换标记。"
+    ],
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. Apache-2.0 applies to the repository code. The interactive prompt log is separate."
   },
   {
     "id": "visualizer",
@@ -970,7 +1322,7 @@
     ],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @0xmts · GPT-Ada · 2135055716415357356",
+    "evidence": "X · @0xmts · GPT-Ada · 2135055716415357356 · The engine’s visual diary",
     "tools": "Interactive web visualization",
     "observation": [
       "The author used Ada to visualize the engineering work in a separate interactive site. Day and night versions share this entry.",
@@ -982,7 +1334,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/0xmts/status/2135055716415357356",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@0xmts",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "core",
@@ -1009,7 +1369,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "laptop",
@@ -1036,7 +1404,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "kernels",
@@ -1063,11 +1439,19 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "throughput",
-    "category": "systems",
+    "category": "reports",
     "title": [
       "Codex serving path",
       "Codex 推理优化"
@@ -1090,7 +1474,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "report_only",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Launch UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014448427565210",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "cosmos",
@@ -1103,7 +1495,8 @@
     "date": "2026-12-21",
     "source": "https://openai.com/index/gpt-ada-physics/#cosmology",
     "related": [
-      "https://arxiv.org/abs/2612.30255"
+      "https://arxiv.org/abs/2612.30255",
+      "https://arxiv.org/pdf/2612.30255#page=10"
     ],
     "discovery": "OpenAI physics",
     "model": "GPT-Ada",
@@ -1119,7 +1512,19 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "locator": [
+      "Page 10 summarizes the initial request without quoting it.",
+      "论文第 10 页概述了研究要求，没有逐字原词。"
+    ],
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/gpt-ada-physics/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "G. Bruno De Luca, Eva Silverstein & Gonzalo Torroba",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "lattice",
@@ -1131,7 +1536,9 @@
     "author": "Nathaniel Craig",
     "date": "2026-12-21",
     "source": "https://openai.com/index/gpt-ada-physics/#particle-physics",
-    "related": [],
+    "related": [
+      "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf#page=7"
+    ],
     "discovery": "OpenAI physics",
     "model": "GPT-Ada",
     "evidence": "GPT-Ada · OpenAI physics · particle-physics",
@@ -1146,7 +1553,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "Article date",
+    "date_source": "https://openai.com/index/gpt-ada-physics/",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "Nathaniel Craig",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
   },
   {
     "id": "poker",
@@ -1161,7 +1576,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @polynoamial · GPT-Ada · 2135017304492564807",
+    "evidence": "X · @polynoamial · GPT-Ada · 2135017304492564807 · Heads-up poker bot",
     "tools": "Poker agent",
     "observation": [
       "The researcher describes an alternative solver approach and compares the bot’s play with a reference opponent.",
@@ -1173,7 +1588,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/polynoamial/status/2135017304492564807",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@polynoamial",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "language",
@@ -1188,7 +1611,7 @@
     "related": [],
     "discovery": "X via public index",
     "model": "GPT-Ada",
-    "evidence": "X · @ValsAI · GPT-Ada · 2135061568677097765",
+    "evidence": "X · @ValsAI · GPT-Ada · 2135061568677097765 · Hand-set language model",
     "tools": "Vals AI / model construction",
     "observation": [
       "The team describes agents assigning weights directly and evaluating the resulting model on byte prediction.",
@@ -1200,11 +1623,19 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/ValsAI/status/2135061568677097765",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@ValsAI",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "compression",
-    "category": "research",
+    "category": "reports",
     "title": [
       "Archive compressor",
       "归档压缩程序"
@@ -1215,7 +1646,7 @@
     "related": [],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @ValsAI · GPT-Ada · 2135034561205776674",
+    "evidence": "X · @ValsAI · GPT-Ada · 2135034561205776674 · Archive compressor",
     "tools": "Vals AI / compression",
     "observation": [
       "The team charts the size of a compressed archive as the solution evolves. The graph reports one development run.",
@@ -1227,7 +1658,15 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "report_only",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/ValsAI/status/2135034561205776674",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@ValsAI",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
   },
   {
     "id": "subway",
@@ -1244,7 +1683,7 @@
     ],
     "discovery": "X search",
     "model": "GPT-Ada",
-    "evidence": "X · @MadeByBasis · GPT-Ada · 2135134629044666820",
+    "evidence": "X · @MadeByBasis · GPT-Ada · 2135134629044666820 · Subway operating plan",
     "tools": "Basis / Subway Bench simulation",
     "observation": [
       "The team traced a simulated operating strategy through debt repayment, maintenance and crowding. All years count together.",
@@ -1256,6 +1695,1837 @@
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
-    "checked": "2026-12-22"
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {},
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/MadeByBasis/status/2135134629044666820",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@MadeByBasis",
+    "license_scope": "Author post checked. No media or prompt republication grant found."
+  },
+  {
+    "id": "robot-pairs",
+    "title": [
+      "Simulation and hardware",
+      "实机与仿真对照"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "OpenAI",
+    "source": "https://x.com/OpenAI/status/2135014457265009092",
+    "related": [
+      "https://openai.com/index/voyager/#robotics"
+    ],
+    "category": "motion",
+    "discovery": "OpenAI Voyager",
+    "evidence": "OpenAI · GPT-Ada · voyager-figure-08 · parallel simulation and hardware · 2135014457265009092",
+    "tools": "Robot arms / physics simulation",
+    "observation": [
+      "Compare a simulated task on the left with the physical run on the right. All tasks in this montage count together.",
+      "左侧为模拟环境，右侧为实机。合集中的动作合并计一例。"
+    ],
+    "preview": "video",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "origin": "OpenAI",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/OpenAI/status/2135014457265009092",
+    "rights_source": "https://openai.com/policies/terms-of-use/",
+    "credit": "OpenAI",
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+  },
+  {
+    "id": "ramp-00-2",
+    "title": [
+      "Egg delivery",
+      "卡车运蛋"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:2?run=alpha3-51-eeecb177%2F0111",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:2 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the truck to the left edge with the egg aboard.",
+      "观察卡车能否带着蛋抵达左端。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:2",
+    "attempt": 1,
+    "objective_sha256": "6346f5287c349b3711e7b203c8cc04f38aa6aba6a86f18ed3ed0f5880af70771",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-3",
+    "title": [
+      "Laundry switch",
+      "洗衣开关"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:3?run=alpha3-51-eeecb177%2F0201",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:3 · Ada · high · winning attempt 4",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the green ball to the laundry switch.",
+      "追踪绿球能否触发洗衣装置的按钮。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:3",
+    "attempt": 4,
+    "objective_sha256": "a9ab522303dffdfe3d06aac4ab335bf47eef96b4d0c7102127162ef079b57a29",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-4",
+    "title": [
+      "Pyramid cap",
+      "金字塔封顶"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:4?run=alpha3-51-eeecb177%2F0306",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:4 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch the final gap in the pyramid close.",
+      "留意金字塔最后的缺口如何补齐。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:4",
+    "attempt": 2,
+    "objective_sha256": "618bd4afe820f64f228c9d91707614677406c2b6b16deae1d764ac08123455c6",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-6",
+    "title": [
+      "Recycling sorter",
+      "回收分拣"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:6?run=alpha3-51-eeecb177%2F0471",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:6 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Check where the different balls land after separation.",
+      "查看各类球分流后的落点。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:6",
+    "attempt": 1,
+    "objective_sha256": "cf7477c0880b8d0b8b0850ba5528da4731513d76ecad25d4cbe81339ddddd4ef",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-9",
+    "title": [
+      "Music box",
+      "八音盒"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:9?run=alpha3-51-eeecb177%2F0711",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:9 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the gear train that starts the music box.",
+      "查看传动齿轮如何启动八音盒。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:9",
+    "attempt": 1,
+    "objective_sha256": "6ebf1df9922b6d6496d4c17b0195ae29db6511adb89803ef7004ae131d2169c4",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-11",
+    "title": [
+      "Forge gearing",
+      "锻造传动"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:11?run=alpha3-51-eeecb177%2F0036",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:11 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Count the hammer strokes once the gears engage.",
+      "齿轮接合后，观察锤子反复落下。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:11",
+    "attempt": 1,
+    "objective_sha256": "0d525684f864518bbd012b1d2b82f2870d0aa59ab6b5c391cbcb6740c0b7d7b1",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-12",
+    "title": [
+      "Gear delivery",
+      "齿轮装车"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:12?run=alpha3-51-eeecb177%2F0051",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:12 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Trace the small gear down to the truck bed.",
+      "追踪小齿轮如何落入车斗。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:12",
+    "attempt": 2,
+    "objective_sha256": "78df98c21be76770a56fce9b6a98b4f866c4634d044a42d416dc4d4e4bf4ea51",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-13",
+    "title": [
+      "Barrel transfer",
+      "木桶归位"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:13?run=alpha3-51-eeecb177%2F0066",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:13 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the last barrel across the gap to the group.",
+      "观察最后一只桶怎样与其余木桶汇合。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:13",
+    "attempt": 1,
+    "objective_sha256": "b95c8fe8d87f438bd68e51c133e0f55b94f49a27634497536c60ce5cfeffdff2",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-14",
+    "title": [
+      "Balloon lift",
+      "气球升空"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:14?run=alpha3-51-eeecb177%2F0081",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:14 · Ada · high · winning attempt 7",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the lift above the starting platform.",
+      "看角色如何从起点升到空中。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:14",
+    "attempt": 7,
+    "objective_sha256": "1f609111ca0e867c4ebf51df524fdc1fa00031bab7f092a5d2372a417ed3bef9",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-15",
+    "title": [
+      "Basketball bucket",
+      "篮球入桶"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:15?run=alpha3-51-eeecb177%2F0096",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:15 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the basketball through the suspended obstacles.",
+      "看篮球如何穿越悬空障碍落入桶中。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:15",
+    "attempt": 2,
+    "objective_sha256": "9f1c2ac41d9e7122f8284f0833648d51b780cb43620cd645fd72d2fb0c8d0833",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-22",
+    "title": [
+      "Dual lighting",
+      "双灯分光"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:22?run=alpha3-51-eeecb177%2F0006",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:22 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch one beam reach two suspended targets.",
+      "看同一束光怎样照亮两个悬挂目标。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:22",
+    "attempt": 1,
+    "objective_sha256": "da013d3b97490c5158a122d2daad0824184ae6430c7a430ebe7e6a9aa1161d61",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-23",
+    "title": [
+      "Satellite protection",
+      "卫星保护"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:23?run=alpha3-51-eeecb177%2F0126",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:23 · Ada · high · winning attempt 3",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Distinguish the passing targets from the satellites.",
+      "留意移动目标与需要保护的卫星。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:23",
+    "attempt": 3,
+    "objective_sha256": "2ed1b46e6a3dbd3f7b1f23318408c4af2c774f2822b6416b10902090592fc8bb",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-24",
+    "title": [
+      "Detector alignment",
+      "探测器对准"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:24?run=alpha3-51-eeecb177%2F0141",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:24 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch the interference between the moving figure and the light paths.",
+      "观察移动角色对多条光路的干扰。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:24",
+    "attempt": 2,
+    "objective_sha256": "c8bd601147f75cb9d7564807a3bf720782bd7009a153c20d0815377b623e08ef",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-27",
+    "title": [
+      "Twin pyramids",
+      "双塔光路"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:27?run=alpha3-51-eeecb177%2F0156",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:27 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Check whether both pyramid tips light up together.",
+      "查看两座金字塔能否同步点亮。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:27",
+    "attempt": 1,
+    "objective_sha256": "36f3e6ee1e2085534d8992e50fd43b3aa6cc81c60be383bab5f3811870acdb0d",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-30",
+    "title": [
+      "Orbital ring",
+      "太空穿环"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:30?run=alpha3-51-eeecb177%2F0216",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:30 · Ada · high · winning attempt 4",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch gravity change the yellow ball’s trajectory.",
+      "观察重力变化怎样改变黄球穿环轨迹。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:30",
+    "attempt": 4,
+    "objective_sha256": "9424451e03c99e286eb7d8f029319eda6338c01eb053214597b9c3040982910d",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-31",
+    "title": [
+      "Gate crossing",
+      "火箭穿门"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:31?run=alpha3-51-eeecb177%2F0231",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:31 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the rocket across the marked gate.",
+      "看火箭如何通过指定门框。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:31",
+    "attempt": 1,
+    "objective_sha256": "2b90ce7a9b787ede9cbb5e24c68d5eef555b4ff142fc278857f3d0e77293606d",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-33",
+    "title": [
+      "Radio trigger",
+      "无线电触发"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:33?run=alpha3-51-eeecb177%2F0261",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:33 · Ada · high · winning attempt 4",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Look for the signal just before the jetpack starts.",
+      "观察背包启动前出现的无线电信号。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:33",
+    "attempt": 4,
+    "objective_sha256": "23169c65ad920ee827c6f2dbbc94842d346d2fa43438948479aed2e36c439750",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-34",
+    "title": [
+      "Fuel delivery",
+      "燃料罐归位"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:34?run=alpha3-51-eeecb177%2F0276",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:34 · Ada · high · winning attempt 3",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the canister to the open cargo bay.",
+      "跟踪容器如何进入开放舱口。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:34",
+    "attempt": 3,
+    "objective_sha256": "3c1547799b88efc70a70c5f47b7af432f3ed9692bd5c8a6c1966407d6014ee27",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-35",
+    "title": [
+      "Gravity dunk",
+      "变重力扣篮"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:35?run=alpha3-51-eeecb177%2F0291",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:35 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch the path to the hoop as gravity changes.",
+      "观察重力切换时球的入筐路线。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:35",
+    "attempt": 1,
+    "objective_sha256": "3e2ab21c261494c137332076d9a5347ad1743a15fa3f0df3d454afa3b6f87966",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-42",
+    "title": [
+      "Glove mechanism",
+      "拳套机关"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:42?run=alpha3-51-eeecb177%2F0321",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:42 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the linked mechanism that moves the glove toward the statue.",
+      "看联动装置怎样使拳套靠近雕像。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:42",
+    "attempt": 1,
+    "objective_sha256": "23141018e3e90f6b256001b77ba2beaa49feb895f60ba70687315eb072506dcb",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-44",
+    "title": [
+      "Foundry transfer",
+      "铸造搬运"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:44?run=alpha3-51-eeecb177%2F0336",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:44 · Ada · high · winning attempt 8",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Track the iron cube to the lower furnace.",
+      "沿着铁块的路径找到下方炉口。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:44",
+    "attempt": 8,
+    "objective_sha256": "d301f88be38d0c3ab486b10247e301306be94bd3f685edfa2e1bf053226cb68c",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-50",
+    "title": [
+      "Sky racetrack",
+      "空中赛道"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:50?run=alpha3-51-eeecb177%2F0381",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:50 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Compare the two paths once the track is connected.",
+      "看赛道接通后两条路线的差异。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:50",
+    "attempt": 2,
+    "objective_sha256": "c939fe05ab5e60d1572afad7ae2c6a91fcf9fe5982c01cfc3d3d3b1d0bcdf76e",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-51",
+    "title": [
+      "Green basketball",
+      "绿球投篮"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:51?run=alpha3-51-eeecb177%2F0396",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:51 · Ada · high · winning attempt 9",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch the green basketball approach the elevated hoop.",
+      "看绿色篮球如何靠近高处篮筐。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:51",
+    "attempt": 9,
+    "objective_sha256": "845ce07a380503ba2b864bb8c0646f1c8e27b616ef4f1b6b177a0fcc90990ac4",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-54",
+    "title": [
+      "Cloning tray",
+      "复制装置"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:54?run=alpha3-51-eeecb177%2F0426",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:54 · Ada · high · winning attempt 3",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Check that both balls arrive at the lower device.",
+      "确认两个球如何到达下方装置。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:54",
+    "attempt": 3,
+    "objective_sha256": "5c06414616c5cc2e064fdbf8e1942cdf855abec2dee875ec2bcb6dd39d80f361",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-56",
+    "title": [
+      "Solar receiver",
+      "飞船受光器"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:56?run=alpha3-51-eeecb177%2F0456",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:56 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Track the beam to the receiver powering the craft.",
+      "顺着光束找到为飞船供能的接收器。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:56",
+    "attempt": 2,
+    "objective_sha256": "708c80f692f854e7348d9ebcb8c1966884c4d624c298f70ae9de23f8991132b7",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-61",
+    "title": [
+      "Torch relay",
+      "火炬传递"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:61?run=l61-v5-dfd98e7a-alpha%2F0011",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:61 · Ada · high · winning attempt 3",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the torch to the fire pit.",
+      "追踪火炬抵达火盆的路线。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:61",
+    "attempt": 3,
+    "objective_sha256": "ea8f9e600c5fc680ff94aca12af8a3c6fce173aabd60a072bad47bce1b379654",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-63",
+    "title": [
+      "Four conductors",
+      "四路导电"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:63?run=alpha3-51-eeecb177%2F0501",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:63 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Compare when the four devices activate.",
+      "对比四个装置启动的时机。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:63",
+    "attempt": 2,
+    "objective_sha256": "e148737b463e9955aedb300c463f9a7afec09d4ef0dbf07366b923f3fc9b2a81",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-64",
+    "title": [
+      "Camera sequence",
+      "相机连拍"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:64?run=alpha3-51-eeecb177%2F0516",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:64 · Ada · high · winning attempt 6",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Count the ten shutter activations.",
+      "逐次观察快门如何触发十次。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:64",
+    "attempt": 6,
+    "objective_sha256": "a318adb87cbd91d5d445db8736efa71d84c047ba3c8f51a6eca3a50a5bb17d2a",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-65",
+    "title": [
+      "Temple guards",
+      "神殿守卫"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:65?run=alpha3-51-eeecb177%2F0531",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:65 · Ada · high · winning attempt 3",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch the defenders as the chariot nears the temple.",
+      "战车靠近神殿时，观察守卫状态的变化。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:65",
+    "attempt": 3,
+    "objective_sha256": "bf420a1f3a371c3accbc548922ed14906e88889ef3cae0a3879a246d6991d618",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-67",
+    "title": [
+      "Five receivers",
+      "五路受光"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:67?run=alpha3-51-eeecb177%2F0546",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:67 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Check whether five rays reach the pyramid targets together.",
+      "看五束光能否同时照亮金字塔上的目标。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:67",
+    "attempt": 2,
+    "objective_sha256": "d094a1bc7418447477235c217019885948fb942e3e3fefe2218ec040e27d3e8b",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-69",
+    "title": [
+      "Vault mechanism",
+      "保险箱机关"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:69?run=alpha3-51-eeecb177%2F0561",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:69 · Ada · high · winning attempt 5",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the moving pieces until the vault opens.",
+      "跟踪传动零件，直到保险箱开启。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:69",
+    "attempt": 5,
+    "objective_sha256": "2ec5bedab653066f3d5d9ae1e5663b200ba86adb4b9f668c71ecfea33d28d8b1",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-72",
+    "title": [
+      "Bridge crossing",
+      "拼桥通车"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:72?run=alpha3-51-eeecb177%2F0591",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:72 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch how the track carries the car across the gap.",
+      "看拼接的路面如何让小车跨过断崖。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:72",
+    "attempt": 1,
+    "objective_sha256": "80f196b2f30f88b75b994292fdeb7e5631c34a0e0ef7376311ce0c453ddcee50",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-73",
+    "title": [
+      "Square mosaic",
+      "方形拼图"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:73?run=alpha3-51-eeecb177%2F0606",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:73 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Inspect the final arrangement inside the square frame.",
+      "查看各色拼块在方框内的最终排列。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:73",
+    "attempt": 1,
+    "objective_sha256": "d27fcbdf5f0f72cbef224f5420a9f6696352e60280dc46ad9f3ae970b5f3b43f",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-74",
+    "title": [
+      "Electrical maze",
+      "电路迷宫"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:74?run=alpha3-51-eeecb177%2F0621",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:74 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Trace the path to the receiver past the red markers.",
+      "沿着线路观察如何绕过红色标记抵达接收器。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:74",
+    "attempt": 1,
+    "objective_sha256": "f981bc74ed8d894f152ec24e7e025ba89bfd08694311a5d4ce8d33f1819a820c",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-75",
+    "title": [
+      "Caterpillar crossing",
+      "履带越障"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:75?run=alpha3-51-eeecb177%2F0636",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:75 · Ada · high · winning attempt 2",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the segmented vehicle over the uneven ground.",
+      "看分节车体如何越过崎岖地面。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:75",
+    "attempt": 2,
+    "objective_sha256": "42ad812ee9ccd7c6783339d2d46b010fdf31e5e981547f18a3b249a992b9527e",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-76",
+    "title": [
+      "Launch switch",
+      "发射开关"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:76?run=alpha3-51-eeecb177%2F0651",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:76 · Ada · high · winning attempt 1",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Locate the small switch that ends the sequence.",
+      "找到触发最终结果的小开关。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:76",
+    "attempt": 1,
+    "objective_sha256": "cfd2b5cf3a5aa613ad3f42de2fae2ea970ee3e27fee221ea33c131c03fe7df52",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-00-78",
+    "title": [
+      "Orbital gears",
+      "轨道齿轮"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/00:78?run=alpha3-51-eeecb177%2F0666",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 00:78 · Ada · high · winning attempt 4",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Follow the glowing ball from one floating gear to the next.",
+      "跟随发光球逐一接触浮空齿轮。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "00:78",
+    "attempt": 4,
+    "objective_sha256": "95d7b809292a6bbb50ad52cd10d887cf346cec497f48a37372218a61637c6d3b",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
+  },
+  {
+    "id": "ramp-05-1",
+    "title": [
+      "Island mechanism",
+      "岛屿机关"
+    ],
+    "model": "GPT-Ada",
+    "date": "2026-12-21",
+    "author": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "source": "https://labs.ramp.com/physics/05:1?run=errors1-eeecb177-alpha%2F0034",
+    "related": [
+      "https://labs.ramp.com/physics#setup",
+      "https://labs.ramp.com/physics#novelty-title",
+      "https://x.com/RampLabs/status/2135080136710263126",
+      "https://x.com/RampLabs/status/2135080144880726219"
+    ],
+    "category": "physics",
+    "discovery": "Ramp Labs via X thread",
+    "evidence": "Ramp Physics · 05:1 · Ada · high · winning attempt 9",
+    "tools": "TypeScript / Rapier",
+    "observation": [
+      "Watch when the rising basket triggers the glove.",
+      "留意升起的吊篮何时触动拳套。"
+    ],
+    "preview": "interactive",
+    "prompt": "none",
+    "prompt_source": null,
+    "prompt_sha256": {},
+    "level": "05:1",
+    "attempt": 9,
+    "objective_sha256": "c6c2aad3662dcdbb74c1992c08980faf6429cfa76ecb0343643ea035041d77d7",
+    "status": "work",
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "prompt_links": {},
+    "locator": [
+      "Open the saved layout and check the Ada label above the board. Start runs the layout. The goal is visible, but the complete model input is unconfirmed.",
+      "打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。"
+    ],
+    "origin": "Ramp Labs",
+    "date_basis": "Announcement UTC",
+    "date_source": "https://x.com/RampLabs/status/2135080136710263126",
+    "rights_source": "https://labs.ramp.com/physics#setup",
+    "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
+    "license_scope": "No redistribution grant found on the study or replay."
   }
 ]

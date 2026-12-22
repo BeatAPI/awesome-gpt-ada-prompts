@@ -10,7 +10,13 @@ A director chose takes. Ada wrote instructions and reviewed generations, while A
 
 **Model evidence** · GPT-Ada · Higgsfield Last Train · intro
 
-**Prompt** · [Partial](https://higgsfield.ai/guides/last-train)
+**Prompt** · Undisclosed
+
+[Guide update](https://higgsfield.ai/guides/last-train) · [Rights check](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
+
+Step 5, The full scene 1 prompt, is an instruction for Anime Studio written by Ada. The director’s exact Ada input is unavailable.
+
+Downstream tools only · [Step 2](https://higgsfield.ai/guides/last-train#guide-step-3) · [Step 3](https://higgsfield.ai/guides/last-train#guide-step-4) · [Step 4](https://higgsfield.ai/guides/last-train#guide-step-5) · [Step 5](https://higgsfield.ai/guides/last-train#guide-step-6) · [Step 7](https://higgsfield.ai/guides/last-train#guide-step-8) · [Step 8](https://higgsfield.ai/guides/last-train#guide-step-9)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -28,7 +34,13 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **模型依据** · GPT-Ada · Higgsfield Last Train · intro
 
-**提示词** · [部分披露](https://higgsfield.ai/guides/last-train)
+**提示词** · 未披露
+
+[Guide update](https://higgsfield.ai/guides/last-train) · [授权依据](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
+
+第 5 步 The full scene 1 prompt 是 Ada 写给 Anime Studio 的下游指令。导演给 Ada 的完整输入未披露。
+
+仅下游工具 · [步骤 2](https://higgsfield.ai/guides/last-train#guide-step-3) · [步骤 3](https://higgsfield.ai/guides/last-train#guide-step-4) · [步骤 4](https://higgsfield.ai/guides/last-train#guide-step-5) · [步骤 5](https://higgsfield.ai/guides/last-train#guide-step-6) · [步骤 7](https://higgsfield.ai/guides/last-train#guide-step-8) · [步骤 8](https://higgsfield.ai/guides/last-train#guide-step-9)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

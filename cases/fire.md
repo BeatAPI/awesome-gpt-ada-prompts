@@ -8,9 +8,11 @@
 
 The breakdown pairs a fiery plume with its simulation view. Both views belong to one shot.
 
-**Model evidence** · X · @higgsfield_ai · GPT-Ada · 2135038979842154564
+**Model evidence** · X · @higgsfield_ai · GPT-Ada · 2135038979842154564 · Fire and smoke
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/higgsfield_ai/status/2135038979842154564) · [Rights check](https://x.com/en/tos)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -26,9 +28,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 分解画面同时展示火柱和模拟视图，合并为一个镜头案例。
 
-**模型依据** · X · @higgsfield_ai · GPT-Ada · 2135038979842154564
+**模型依据** · X · @higgsfield_ai · GPT-Ada · 2135038979842154564 · Fire and smoke
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/higgsfield_ai/status/2135038979842154564) · [授权依据](https://x.com/en/tos)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

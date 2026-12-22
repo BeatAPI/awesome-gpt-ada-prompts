@@ -1,50 +1,49 @@
-# Evidence and reuse · 来源与授权
+# Sources and rights · 证据与授权
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [Records](./data/cases.json)
 
-**2026-12-22 · 45 works.** The unit is a distinct deliverable. One creator can publish multiple works, and one work can have several posts. Attribution is based on public statements by publishers, collaborators or testers. These are source checks, without independent model runs.
+Checked 2026-12-22. This index counts distinct artifacts and independently solved tasks. It tracks claims by authors and testers. We did not run GPT-Ada. Dates refer to the cited publication, update or announcement. For X we use UTC. See each record for its date source.
 
-**统计单位为独立作品。** 同一作品的不同机位、剪辑、平台和更新合并。依据发布者、参与者或测试者的一手披露核验归属，未自行调用模型。日期为源页发布日期或更新日期，X 帖采用 UTC。
+统计独立产物与独立求解任务。日期采用文章日期、教程更新时间或项目公告日期，不推断创作日期。每条记录单列日期依据、署名、来源与复用范围。
 
-| Primary source / 原始出处 | Works / 作品 | Full prompt available / 有完整任务原词 | Distinct texts / 不同原词 | Partial / 部分 | Demo or report only / 仅演示或报告 |
-|---|---:|---:|---:|---:|---:|
-| [OpenAI games](https://openai.com/index/next-generation-game-development/) | 6 | 4 | 5 | 0 | 2 |
-| [OpenAI Voyager](https://openai.com/index/voyager/) | 8 | 0 | 0 | 2 | 6 |
-| [OpenAI physics](https://openai.com/index/gpt-ada-physics/) | 2 | 0 | 0 | 0 | 2 |
-| [Higgsfield guide](https://higgsfield.ai/guides/last-train) | 1 | 0 | 0 | 1 | 0 |
-| [X authors and testers](./data/cases.json) | 28 | 4 | 4 | 0 | 24 |
-| Total / 合计 | 45 | 8 | 9 | 3 | 34 |
+| Source / 来源 | Works / 作品 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No text / 无原词 | Copied / 复制 |
+|---|---:|---:|---:|---:|---:|---:|
+| OpenAI | 16 | 4 | 5 | 2 | 10 | 0 |
+| X | 27 | 5 | 5 | 0 | 22 | 0 |
+| Higgsfield | 1 | 0 | 0 | 0 | 1 | 0 |
+| Ramp Labs | 38 | 0 | 0 | 0 | 38 | 0 |
+| Reddit | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total / 合计 | 82 | 9 | 10 | 2 | 71 | 0 |
 
-## Reading the prompts · 如何查原词
+## How to verify · 核验方法
 
-- **Full** means the complete published text for at least one task. Reference images, input files, runtime settings and other stages may still be missing. No prompt or third-party frame is redistributed. A public link does not establish redistribution rights.
-- **完整**指至少一个任务有明确的原始指令文本。复现仍可能需要参考图、输入文件、环境和其他阶段的参数。未确认文字与素材的再分发许可，仅链接原始来源，仓内逐字提示词为 **0**。
-- [Four characters](https://openai.com/index/next-generation-game-development/#d-characters) share one modeling instruction. Ferret and Fox each have a separate [motion](https://openai.com/index/next-generation-game-development/#animations) and [effects](https://openai.com/index/next-generation-game-development/#visual-effects) instruction. Select the character tab and expand Prompt. The four published modeling fields have identical SHA-256 hashes. Empty fields add nothing.
-- 四个角色共用同一条建模原词，雪貂和狐狸各有动画、特效两条独立原词。切换对应角色后展开 Prompt。另有 [星系](./cases/zoom.md)、[香水](./cases/perfume.md)、[Lumen](./cases/lumen.md)、[运动鞋](./cases/shoe.md) 四条测试者公开的 Arena 原词，按作者标注范围取值。摘要只用于去重，未把对照模型的输出计入。
-- Hashes cover UTF-8 task text. X hashes omit the Prompt label, surrounding whitespace, trailing media URL and separate attribution. For games, hashes use the decoded prompt fields as published. The four X entries are the tester’s disclosures. The Arena team did not independently certify the input text here.
-- **Partial** covers [redacted developer turns](https://voyager-javascript.openai.chatgpt.site/), piano coaching seen in the video, and examples of downstream production instructions in Last Train. These are excluded from the full count. A narrative description alone counts as undisclosed.
-- **部分披露**包括开发记录中的替代标记、钢琴视频中的反馈及影片制作过程中的下游指令片段。未把故事梗概、任务描述或转述改写成原词。
+- **OpenAI** · The [games article](https://openai.com/index/next-generation-game-development/#d-characters) ties the four character studies to GPT-Ada. Choose a character and expand Prompt. The four 12-hour models are different assets. Their modeling text matches byte for byte. Ferret and Fox also have separate animation and effect instructions. The duck, helmet and game clips belong to their parent projects.
+- **X** · The Arena examples reflect the tester’s published text. For the green mascot the [same author’s reply](https://x.com/chetaslua/status/2135067933361701347) points to the [original post](https://x.com/chetaslua/status/2135067930169917723). The reply and parent have the same conversation ID. One artwork counts once across posts and comparison clips.
+- **Robotics** · [OpenAI’s post](https://x.com/OpenAI/status/2135014457265009092) identifies the model in the [simulation and hardware montage](https://openai.com/index/voyager/#robotics). We group the entire montage as one entry. The vase retrieval and piano coaching have their own demonstrations. See [piano timecodes](./cases/piano.md#en).
+- **Ramp Labs** · The [official thread](https://x.com/RampLabs/status/2135080136710263126) names GPT-Ada and [links the study](https://x.com/RampLabs/status/2135080144880726219). The [setup](https://labs.ramp.com/physics#setup) explains independent tasks. Each [solution](./README.md#physics) comes from the [interactive chart](https://labs.ramp.com/physics#novelty-title). We reopened each saved run and checked its level, objective, Ada label, high effort, winning attempt and visible board. Only one successful layout per level counts. The link opens the saved placement. Select Start to run it. The displayed goal alone does not establish the full model input. No leaderboard row or attempt count adds an entry.
+- **Higgsfield** · [Last Train](./cases/train.md#en) is one film. Its production guide shows downstream instructions written by Ada. We could not verify the director’s exact input to Ada.
+- **Reports** · [Serving throughput and compression](./README.md#reports) are excluded. The rally car, Mazda study and forecast experiment lack explicit GPT-Ada attribution in the original announcements. We exclude remakes, legacy Ada names, hypothetical examples and unseen outputs.
 
-## Search and deduplication · 检索与去重
+## Counting text · 原词口径
 
-Discovery is separate from credit. Among the 28 X records, 21 were identified via a public GitHub use-case index and checked against the underlying posts. Direct X searches added seven works. Two robotics leads from Chinese coverage were verified against OpenAI and attributed there. The remaining 15 came from publisher pages. Discussion pages received no authorship credit.
+Full means an explicit published prompt for at least one task. References, other steps and tool configuration may be unavailable. SHA-256 identifies distinct UTF-8 instruction strings. X hashes omit the label, surrounding whitespace, trailing media link and any separate attribution. Character hashes use the published, decoded text fields. The two partial records contain coaching excerpts and a redacted developer log. Level objectives are hashed separately. Complete instructions, partial evidence, downstream text and numeric reports are disjoint.
 
-检索覆盖 GPT-Ada、GPT Ada、GPTAda、提示词、实测、プロンプト、프롬프트，组合 Blender、Unreal、Higgsfield、早期访问、作者名和一手制作描述。X 搜索含时间窗、媒体、作者筛选和翻页。Reddit 核对本周帖子、媒体、创作者自述及相关评论线索，未发现可单独计入的新作品。另查阅 OpenAI 系统卡、游戏与物理专题、合作伙伴教程、公开 GitHub 资料及作者演示。
+完整原词按至少一个具体任务的公开文本计。官方角色的四条相同建模指令只计一次。五条 Arena 原词是测试者披露，未取得平台输入日志。钢琴教学片段与开发记录只算部分披露。Last Train 的下游工具指令、宇宙学论文对初始任务的转述及物理关卡目标均不计原词。逐字文本与第三方原图只在原站查看。
 
-| Decision | Evidence |
+## Discovery and reuse · 发现路径与复用范围
+
+The original X leads came from a public use-case index and direct searches. Searches also covered Japanese, Korean, Russian and Chinese spellings, partner threads, quotes and replies. Chinese coverage led to the vase and piano demonstrations. Reddit searches, post details and comments yielded no independent additions. Ramp Labs was discovered through X and credited to the publisher of the layouts. The category totals count primary sources only.
+
+| Material | Scope checked |
 |---|---|
-| Same game | CRITTERZ footage, partner coverage and platform playthroughs share one entry. Bite Size Town includes the helmet and duck. |
-| Same production | [Two similar car clips](./cases/car.md), the tabletop melody reposts, all subway milestones and each character’s variants were grouped conservatively. |
-| Separate outputs | The Rust runtime and [the interactive account of its development](./cases/visualizer.md) have different authors and deliverables. Codex serving and Kimi inference target separate workloads. |
-| Unconfirmed model | [Rally car](https://x.com/OpenAI/status/2135014455620846027), Mazda aerodynamics and ForecastBench were described as Voyager model experiments. Model identity remains unspecified. |
-| Excluded | Remakes made in other models, legacy Ada products, reaction clips, rankings, unsupported access claims and claims of additional unseen Arena examples. |
+| OpenAI articles and demonstrations | [Terms](https://openai.com/policies/terms-of-use/) and individual source pages. No permission to mirror the media or briefs was identified. None of the four 12-hour GLB files declared a reuse license in its metadata. |
+| Author posts | [X terms](https://x.com/en/tos) and the linked posts. No author grant for republishing the selected media or prompts was found. |
+| Last Train | [Higgsfield §4.1](https://higgsfield.ai/terms-of-use-agreement#terms-4-1) and the guide. No redistribution grant identified. |
+| Physics layouts | [Ramp Labs study](https://labs.ramp.com/physics) and each saved layout. The viewer offers playback. No permission to rehost the game, board artwork, solutions or task text was found. |
+| Cover | Original BeatAPI editorial visualization of Rust file sizes in six directories of [jillclimb](https://github.com/openai/jillclimb/tree/0ebfe1cd020ea3e119eb54b6032e7ad606cece77). The Apache-2.0 code license is separate from the prompt transcript. The graphic measures repository files, including later changes. |
 
-## Artwork · 图像依据
+封面为 BeatAPI 原创文件分布图，六屏依次对应 jillclimb、build、willclimb、extensions、bin、tests，图形尺度取文件字节数相对值的平方根。该图不计作作品预览。未查到允许在此图库转发的第三方媒体授权，全部使用原站链接。Ramp Labs 关卡按唯一关卡号、任务目标摘要和成功布局链接交叉去重。同关卡不同难度、档位、尝试不重复计数。
 
-The cover and three cards are original BeatAPI editorial graphics. They show data from the cases, with no third-party screenshots or game assets. The cover maps file sizes in six directories of OpenAI’s [Apache-2.0 jillclimb source tree](https://github.com/openai/jillclimb/tree/0ebfe1cd020ea3e119eb54b6032e7ad606cece77). Each mark represents a Rust file outside vendor directories. Size or height uses the square root of its byte size relative to the largest file in its panel. Arrangement and colors are illustrative. The repository snapshot includes later engineering work and does not measure model authorship.
+## Checks
 
-封面和三张卡片为 BeatAPI 原创数据图。六屏依次展示 jillclimb、build、willclimb、extensions、bin、tests 目录的 Rust 文件分布。蓝色卡片统计首个目录的 466 个文件。另两张展示四个角色共用建模指令、59 个音符中漏音从 12 个降至 0 个。钢琴图只表达总数，方格位置不表示具体错音。官网、原帖、游戏与论文中的素材权利仍归相应权利人。
-
-## Verification
-
-Run `python3 -B scripts/catalog.py --check` for offline structure, totals, local links, anchors, image hashes and generated-document consistency. Network availability, attribution and permissions require separate review. Use `--write` only to regenerate documents intentionally.
+Run `python3 -B scripts/catalog.py --check` for read-only validation of records, counts, prompt hashes, report exclusions, unique layout references, image integrity, bilingual pages and local links. Live URLs and rights require separate verification. Regenerate with `--write` after updating records or the source notes template.

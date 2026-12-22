@@ -12,6 +12,8 @@ OpenAI used Ada to optimize the code serving Kimi K3.1-Pro. Both GPU targets cou
 
 **Prompt** · Undisclosed
 
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [Rights check](https://openai.com/policies/terms-of-use/)
+
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
 [Laptop assembly](./laptop.md#en) · [Codex serving path](./throughput.md#en)
@@ -29,6 +31,8 @@ OpenAI 用 Ada 优化 Kimi K3.1-Pro 推理代码。两个 GPU 平台合计一次
 **模型依据** · GPT-Ada · OpenAI Voyager · kernel-optimization
 
 **提示词** · 未披露
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

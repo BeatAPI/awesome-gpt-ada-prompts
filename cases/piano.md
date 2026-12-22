@@ -6,11 +6,15 @@
 
 [OpenAI](https://openai.com/index/voyager/#robotics) · 2026-12-21 · Robot hands / piano / simulation
 
-A researcher coached the robot between takes. Watch the missed notes disappear in one passage of 59 notes.
+Missed notes fell from 12 to 0 in a 59-note passage.
 
 **Model evidence** · GPT-Ada · OpenAI Voyager · robotics
 
 **Prompt** · [Partial](https://openai.com/index/voyager/#robotics)
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+Robotics · piano video · on-screen coaching at 00:10, 00:20, 00:26, 00:35, 00:44 and 00:59.
 
 [Reference 1](https://x.com/wuji_global/status/2135107081690845358)
 
@@ -26,11 +30,15 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [OpenAI](https://openai.com/index/voyager/#robotics) · 2026-12-21 · Robot hands / piano / simulation
 
-研究员在两次试奏间给出反馈。看这段 59 音符的乐句如何减少漏音。
+一段 59 个音符的乐句中，漏音从 12 个降至 0 个。
 
 **模型依据** · GPT-Ada · OpenAI Voyager · robotics
 
 **提示词** · [部分披露](https://openai.com/index/voyager/#robotics)
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+Robotics 章节钢琴视频，屏幕反馈见 00:10、00:20、00:26、00:35、00:44、00:59。
 
 [补充来源 1](https://x.com/wuji_global/status/2135107081690845358)
 

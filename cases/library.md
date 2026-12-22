@@ -8,9 +8,11 @@
 
 The harbor view shows an interpretation of the lost library. The historical reconstruction remains speculative.
 
-**Model evidence** · X · @higgsfield_ai · GPT-Ada · 2135064668444274999
+**Model evidence** · X · @higgsfield_ai · GPT-Ada · 2135064668444274999 · Alexandria library
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/higgsfield_ai/status/2135064668444274999) · [Rights check](https://x.com/en/tos)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -26,9 +28,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 从港口看图书馆的想象复原，建筑外观仍属推测。
 
-**模型依据** · X · @higgsfield_ai · GPT-Ada · 2135064668444274999
+**模型依据** · X · @higgsfield_ai · GPT-Ada · 2135064668444274999 · Alexandria library
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/higgsfield_ai/status/2135064668444274999) · [授权依据](https://x.com/en/tos)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

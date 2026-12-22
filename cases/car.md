@@ -8,9 +8,11 @@
 
 The artist describes how modeling, scene assembly and rendering were split between tools. The matching car sequence is grouped here.
 
-**Model evidence** · X · @madmadhere · GPT-Ada · 2135031647074656557
+**Model evidence** · X · @madmadhere · GPT-Ada · 2135031647074656557 · Car in a studio
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/madmadhere/status/2135031647074656557) · [Rights check](https://x.com/en/tos)
 
 [Reference 1](https://x.com/higgsfield_ai/status/2135078799570333973)
 
@@ -28,9 +30,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 作者说明建模、场景组装与渲染分别使用哪些工具。相似的汽车片段归在此处。
 
-**模型依据** · X · @madmadhere · GPT-Ada · 2135031647074656557
+**模型依据** · X · @madmadhere · GPT-Ada · 2135031647074656557 · Car in a studio
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/madmadhere/status/2135031647074656557) · [授权依据](https://x.com/en/tos)
 
 [补充来源 1](https://x.com/higgsfield_ai/status/2135078799570333973)
 

@@ -12,6 +12,8 @@ The Linux boot happens in simulation. The project tests a processor design befor
 
 **Prompt** · Undisclosed
 
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [Rights check](https://openai.com/policies/terms-of-use/)
+
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
 [The engine’s visual diary](./visualizer.md#en) · [Laptop assembly](./laptop.md#en)
@@ -29,6 +31,8 @@ Linux 在仿真中启动，展示的是流片前的设计验证。
 **模型依据** · GPT-Ada · OpenAI Voyager · chip-design
 
 **提示词** · 未披露
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

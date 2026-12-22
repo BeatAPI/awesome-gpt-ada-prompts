@@ -8,9 +8,11 @@
 
 Compare the face rig and finished close-up within the same breakdown.
 
-**Model evidence** · X · @adilinthewild · GPT-Ada · 2135059854310199687
+**Model evidence** · X · @adilinthewild · GPT-Ada · 2135059854310199687 · Masked portrait
 
 **Prompt** · Undisclosed
+
+[X UTC](https://x.com/adilinthewild/status/2135059854310199687) · [Rights check](https://x.com/en/tos)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -26,9 +28,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 在同一条拆解片中对照面部绑定和成片特写。
 
-**模型依据** · X · @adilinthewild · GPT-Ada · 2135059854310199687
+**模型依据** · X · @adilinthewild · GPT-Ada · 2135059854310199687 · Masked portrait
 
 **提示词** · 未披露
+
+[X UTC](https://x.com/adilinthewild/status/2135059854310199687) · [授权依据](https://x.com/en/tos)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

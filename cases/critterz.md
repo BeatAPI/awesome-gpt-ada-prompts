@@ -12,6 +12,8 @@ The filmmakers supplied footage and concept art. The team rebuilt the island as 
 
 **Prompt** · Undisclosed
 
+[Article date](https://openai.com/index/next-generation-game-development/) · [Rights check](https://openai.com/policies/terms-of-use/)
+
 [Reference 1](https://x.com/OpenAI/status/2135014459173445999) · [Reference 2](https://x.com/Jamesamersia/status/2135042440767660512)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
@@ -31,6 +33,8 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 **模型依据** · GPT-Ada · OpenAI games · bringing-an-animation-to-life-as-a-game
 
 **提示词** · 未披露
+
+[Article date](https://openai.com/index/next-generation-game-development/) · [授权依据](https://openai.com/policies/terms-of-use/)
 
 [补充来源 1](https://x.com/OpenAI/status/2135014459173445999) · [补充来源 2](https://x.com/Jamesamersia/status/2135042440767660512)
 

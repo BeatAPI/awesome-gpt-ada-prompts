@@ -2,19 +2,39 @@
 
 # Awesome GPT-Ada Prompts
 
-**45 件作品 · 8 件附公开原词 · 9 条不同原词可在出处阅读 · 仓内复制 0 条。**
+**82 件作品**，含 38 个可运行的物理关卡解法。9 件附[完整原词](#prompts)，去重后 10 条，仓内复制 0 条。
 
 GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。
 
 [English](./README.md) · [JSON](./data/cases.json) · [来源与授权](./SOURCES.md) · [OpenAI Voyager](https://openai.com/index/voyager/)
 
-[三维与绘画](#graphics) · [游戏](#play) · [影像与动效](#film) · [机器人与感知](#motion) · [工程](#systems) · [研究](#research)
+[三维与绘画](#graphics) · [游戏](#play) · [影像与动效](#film) · [机器人与感知](#motion) · [工程](#systems) · [研究](#research) · [物理关卡布局](#physics) · [评测附录](#reports)
 
-| [宇航雪貂](./cases/ferret.md#zh) | [jillclimb](./cases/engine.md#zh) | [糖梅仙子之舞](./cases/piano.md#zh) |
-|:---:|:---:|:---:|
-| [![宇航雪貂](./assets/ferret.webp)](./cases/ferret.md#zh) | [![jillclimb](./assets/engine.webp)](./cases/engine.md#zh) | [![糖梅仙子之舞](./assets/piano.webp)](./cases/piano.md#zh) |
+封面展示 jillclimb 文件分布，原作请点来源查看。
 
-上方为编辑绘制的数据图。点标题读核验记录，点原链看作品。
+<a id="prompts"></a>
+
+## 原词直达
+
+[宇航雪貂](./cases/ferret.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters) · [动画](https://openai.com/index/next-generation-game-development/#animations) · [特效](https://openai.com/index/next-generation-game-development/#visual-effects)
+
+[带钥匙的狐狸](./cases/fox.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters) · [动画](https://openai.com/index/next-generation-game-development/#animations) · [特效](https://openai.com/index/next-generation-game-development/#visual-effects)
+
+[气泡群落](./cases/bubble.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[空中守卫](./cases/guardian.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[从星系到原子](./cases/zoom.md#zh) · [原帖](https://x.com/chetaslua/status/2135263001825648795)
+
+[香水瓶色散](./cases/perfume.md#zh) · [原帖](https://x.com/chetaslua/status/2135132693759508661)
+
+[Lumen 界面广告](./cases/lumen.md#zh) · [原帖](https://x.com/chetaslua/status/2135127999599333641)
+
+[针织运动鞋](./cases/shoe.md#zh) · [原帖](https://x.com/chetaslua/status/2135152253741011212)
+
+[绿色绒毛角色](./cases/mascot.md#zh) · [原帖](https://x.com/chetaslua/status/2135067933361701347)
+
+在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。
 
 <a id="graphics"></a>
 
@@ -55,9 +75,9 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [香水瓶色散](./cases/perfume.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | 原词可读 |
 | [Lumen 界面广告](./cases/lumen.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135127999599333641) | 原词可读 |
 | [针织运动鞋](./cases/shoe.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135152253741011212) | 原词可读 |
-| [绿色绒毛角色](./cases/mascot.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | 未披露 |
+| [绿色绒毛角色](./cases/mascot.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | 原词可读 |
 | [Voyager 发布短片](./cases/voyager.md#zh) | [OpenAI](https://openai.com/index/voyager/) | 未披露 |
-| [末班车](./cases/train.md#zh) | [Higgsfield](https://higgsfield.ai/guides/last-train) | 部分披露 |
+| [末班车](./cases/train.md#zh) | [Higgsfield](https://higgsfield.ai/guides/last-train) | 未披露 |
 | [十二机位预演](./cases/previs.md#zh) | [@ailker](https://x.com/ailker/status/2135170130032116132) | 未披露 |
 | [面罩人物动画](./cases/mask.md#zh) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | 未披露 |
 | [火焰与烟雾](./cases/fire.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | 未披露 |
@@ -76,6 +96,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [遮纸还原笔迹](./cases/writing.md#zh) | [@aytyen](https://x.com/aytyen/status/2135034141498601839) | 未披露 |
 | [台球击球辅助](./cases/pool.md#zh) | [@axultan](https://x.com/axultan/status/2135051309011349710) | 未披露 |
 | [空中骰子](./cases/die.md#zh) | [@madmadhere](https://x.com/madmadhere/status/2135064571924885965) | 未披露 |
+| [实机与仿真对照](./cases/robot-pairs.md#zh) | [OpenAI](https://x.com/OpenAI/status/2135014457265009092) | 未披露 |
 
 <a id="systems"></a>
 
@@ -88,7 +109,6 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [RISC-V 处理器核](./cases/core.md#zh) | [OpenAI](https://openai.com/index/voyager/#chip-design) | 未披露 |
 | [笔记本整机设计](./cases/laptop.md#zh) | [OpenAI](https://openai.com/index/voyager/#physical-engineering) | 未披露 |
 | [推理内核优化](./cases/kernels.md#zh) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | 未披露 |
-| [Codex 推理优化](./cases/throughput.md#zh) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | 未披露 |
 
 <a id="research"></a>
 
@@ -100,8 +120,65 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [手征格点理论](./cases/lattice.md#zh) | [Nathaniel Craig](https://openai.com/index/gpt-ada-physics/#particle-physics) | 未披露 |
 | [双人扑克程序](./cases/poker.md#zh) | [@polynoamial](https://x.com/polynoamial/status/2135017304492564807) | 未披露 |
 | [手工赋权的语言模型](./cases/language.md#zh) | [@ValsAI](https://x.com/ValsAI/status/2135061568677097765) | 未披露 |
-| [归档压缩程序](./cases/compression.md#zh) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | 未披露 |
 | [地铁运营方案](./cases/subway.md#zh) | [@MadeByBasis](https://x.com/MadeByBasis/status/2135134629044666820) | 未披露 |
+
+<a id="physics"></a>
+
+## 物理关卡布局
+
+每个原链打开一个独立通关布局，点 Start 可运行。仅确认关卡目标可见。
+
+| 作品 | 原始出处 | 提示词 |
+|---|---|---|
+| [卡车运蛋](./cases/ramp-00-2.md#zh) | [Ramp 00:2](https://labs.ramp.com/physics/00:2?run=alpha3-51-eeecb177%2F0111) | 未披露 |
+| [洗衣开关](./cases/ramp-00-3.md#zh) | [Ramp 00:3](https://labs.ramp.com/physics/00:3?run=alpha3-51-eeecb177%2F0201) | 未披露 |
+| [金字塔封顶](./cases/ramp-00-4.md#zh) | [Ramp 00:4](https://labs.ramp.com/physics/00:4?run=alpha3-51-eeecb177%2F0306) | 未披露 |
+| [回收分拣](./cases/ramp-00-6.md#zh) | [Ramp 00:6](https://labs.ramp.com/physics/00:6?run=alpha3-51-eeecb177%2F0471) | 未披露 |
+| [八音盒](./cases/ramp-00-9.md#zh) | [Ramp 00:9](https://labs.ramp.com/physics/00:9?run=alpha3-51-eeecb177%2F0711) | 未披露 |
+| [锻造传动](./cases/ramp-00-11.md#zh) | [Ramp 00:11](https://labs.ramp.com/physics/00:11?run=alpha3-51-eeecb177%2F0036) | 未披露 |
+| [齿轮装车](./cases/ramp-00-12.md#zh) | [Ramp 00:12](https://labs.ramp.com/physics/00:12?run=alpha3-51-eeecb177%2F0051) | 未披露 |
+| [木桶归位](./cases/ramp-00-13.md#zh) | [Ramp 00:13](https://labs.ramp.com/physics/00:13?run=alpha3-51-eeecb177%2F0066) | 未披露 |
+| [气球升空](./cases/ramp-00-14.md#zh) | [Ramp 00:14](https://labs.ramp.com/physics/00:14?run=alpha3-51-eeecb177%2F0081) | 未披露 |
+| [篮球入桶](./cases/ramp-00-15.md#zh) | [Ramp 00:15](https://labs.ramp.com/physics/00:15?run=alpha3-51-eeecb177%2F0096) | 未披露 |
+| [双灯分光](./cases/ramp-00-22.md#zh) | [Ramp 00:22](https://labs.ramp.com/physics/00:22?run=alpha3-51-eeecb177%2F0006) | 未披露 |
+| [卫星保护](./cases/ramp-00-23.md#zh) | [Ramp 00:23](https://labs.ramp.com/physics/00:23?run=alpha3-51-eeecb177%2F0126) | 未披露 |
+| [探测器对准](./cases/ramp-00-24.md#zh) | [Ramp 00:24](https://labs.ramp.com/physics/00:24?run=alpha3-51-eeecb177%2F0141) | 未披露 |
+| [双塔光路](./cases/ramp-00-27.md#zh) | [Ramp 00:27](https://labs.ramp.com/physics/00:27?run=alpha3-51-eeecb177%2F0156) | 未披露 |
+| [太空穿环](./cases/ramp-00-30.md#zh) | [Ramp 00:30](https://labs.ramp.com/physics/00:30?run=alpha3-51-eeecb177%2F0216) | 未披露 |
+| [火箭穿门](./cases/ramp-00-31.md#zh) | [Ramp 00:31](https://labs.ramp.com/physics/00:31?run=alpha3-51-eeecb177%2F0231) | 未披露 |
+| [无线电触发](./cases/ramp-00-33.md#zh) | [Ramp 00:33](https://labs.ramp.com/physics/00:33?run=alpha3-51-eeecb177%2F0261) | 未披露 |
+| [燃料罐归位](./cases/ramp-00-34.md#zh) | [Ramp 00:34](https://labs.ramp.com/physics/00:34?run=alpha3-51-eeecb177%2F0276) | 未披露 |
+| [变重力扣篮](./cases/ramp-00-35.md#zh) | [Ramp 00:35](https://labs.ramp.com/physics/00:35?run=alpha3-51-eeecb177%2F0291) | 未披露 |
+| [拳套机关](./cases/ramp-00-42.md#zh) | [Ramp 00:42](https://labs.ramp.com/physics/00:42?run=alpha3-51-eeecb177%2F0321) | 未披露 |
+| [铸造搬运](./cases/ramp-00-44.md#zh) | [Ramp 00:44](https://labs.ramp.com/physics/00:44?run=alpha3-51-eeecb177%2F0336) | 未披露 |
+| [空中赛道](./cases/ramp-00-50.md#zh) | [Ramp 00:50](https://labs.ramp.com/physics/00:50?run=alpha3-51-eeecb177%2F0381) | 未披露 |
+| [绿球投篮](./cases/ramp-00-51.md#zh) | [Ramp 00:51](https://labs.ramp.com/physics/00:51?run=alpha3-51-eeecb177%2F0396) | 未披露 |
+| [复制装置](./cases/ramp-00-54.md#zh) | [Ramp 00:54](https://labs.ramp.com/physics/00:54?run=alpha3-51-eeecb177%2F0426) | 未披露 |
+| [飞船受光器](./cases/ramp-00-56.md#zh) | [Ramp 00:56](https://labs.ramp.com/physics/00:56?run=alpha3-51-eeecb177%2F0456) | 未披露 |
+| [火炬传递](./cases/ramp-00-61.md#zh) | [Ramp 00:61](https://labs.ramp.com/physics/00:61?run=l61-v5-dfd98e7a-alpha%2F0011) | 未披露 |
+| [四路导电](./cases/ramp-00-63.md#zh) | [Ramp 00:63](https://labs.ramp.com/physics/00:63?run=alpha3-51-eeecb177%2F0501) | 未披露 |
+| [相机连拍](./cases/ramp-00-64.md#zh) | [Ramp 00:64](https://labs.ramp.com/physics/00:64?run=alpha3-51-eeecb177%2F0516) | 未披露 |
+| [神殿守卫](./cases/ramp-00-65.md#zh) | [Ramp 00:65](https://labs.ramp.com/physics/00:65?run=alpha3-51-eeecb177%2F0531) | 未披露 |
+| [五路受光](./cases/ramp-00-67.md#zh) | [Ramp 00:67](https://labs.ramp.com/physics/00:67?run=alpha3-51-eeecb177%2F0546) | 未披露 |
+| [保险箱机关](./cases/ramp-00-69.md#zh) | [Ramp 00:69](https://labs.ramp.com/physics/00:69?run=alpha3-51-eeecb177%2F0561) | 未披露 |
+| [拼桥通车](./cases/ramp-00-72.md#zh) | [Ramp 00:72](https://labs.ramp.com/physics/00:72?run=alpha3-51-eeecb177%2F0591) | 未披露 |
+| [方形拼图](./cases/ramp-00-73.md#zh) | [Ramp 00:73](https://labs.ramp.com/physics/00:73?run=alpha3-51-eeecb177%2F0606) | 未披露 |
+| [电路迷宫](./cases/ramp-00-74.md#zh) | [Ramp 00:74](https://labs.ramp.com/physics/00:74?run=alpha3-51-eeecb177%2F0621) | 未披露 |
+| [履带越障](./cases/ramp-00-75.md#zh) | [Ramp 00:75](https://labs.ramp.com/physics/00:75?run=alpha3-51-eeecb177%2F0636) | 未披露 |
+| [发射开关](./cases/ramp-00-76.md#zh) | [Ramp 00:76](https://labs.ramp.com/physics/00:76?run=alpha3-51-eeecb177%2F0651) | 未披露 |
+| [轨道齿轮](./cases/ramp-00-78.md#zh) | [Ramp 00:78](https://labs.ramp.com/physics/00:78?run=alpha3-51-eeecb177%2F0666) | 未披露 |
+| [岛屿机关](./cases/ramp-05-1.md#zh) | [Ramp 05:1](https://labs.ramp.com/physics/05:1?run=errors1-eeecb177-alpha%2F0034) | 未披露 |
+
+<a id="reports"></a>
+
+## 评测附录
+
+以下性能记录均不计入作品与原词数量。
+
+| 作品 | 原始出处 | 提示词 |
+|---|---|---|
+| [Codex 推理优化](./cases/throughput.md#zh) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | 未披露 |
+| [归档压缩程序](./cases/compression.md#zh) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | 未披露 |
 
 ## 其他画廊
 

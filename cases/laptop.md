@@ -12,6 +12,8 @@ Inspect how the motherboard, battery and cooling components fit inside the same 
 
 **Prompt** · Undisclosed
 
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [Rights check](https://openai.com/policies/terms-of-use/)
+
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
 [RISC-V core](./core.md#en) · [Inference kernels](./kernels.md#en)
@@ -29,6 +31,8 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 **模型依据** · GPT-Ada · OpenAI Voyager · physical-engineering
 
 **提示词** · 未披露
+
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

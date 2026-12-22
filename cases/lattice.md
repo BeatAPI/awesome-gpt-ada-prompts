@@ -12,6 +12,10 @@ Nathaniel Craig studied how to keep unwanted mirror particles out of a lattice d
 
 **Prompt** · Undisclosed
 
+[Article date](https://openai.com/index/gpt-ada-physics/) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+[Reference 1](https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf#page=7)
+
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
 [Accelerated expansion](./cosmos.md#en) · [Heads-up poker bot](./poker.md#en)
@@ -29,6 +33,10 @@ Nathaniel Craig 研究如何排除格点描述中多余的镜像粒子。论文�
 **模型依据** · GPT-Ada · OpenAI physics · particle-physics
 
 **提示词** · 未披露
+
+[Article date](https://openai.com/index/gpt-ada-physics/) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+[补充来源 1](https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf#page=7)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

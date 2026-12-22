@@ -2,19 +2,39 @@
 
 # Awesome GPT-Ada Prompts
 
-**45 projects · 8 with public prompt text · 9 distinct prompts at source · 0 copied here.**
+**82 works** including 38 playable physics solutions. 9 works have [complete prompt text](#prompts) at source · 10 unique instructions · 0 reproduced.
 
 GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
 
 [简体中文](./README.zh-CN.md) · [JSON](./data/cases.json) · [Sources & rights](./SOURCES.md) · [OpenAI Voyager](https://openai.com/index/voyager/)
 
-[3D & art](#graphics) · [Games](#play) · [Film & motion](#film) · [Robotics & perception](#motion) · [Engineering](#systems) · [Research](#research)
+[3D & art](#graphics) · [Games](#play) · [Film & motion](#film) · [Robotics & perception](#motion) · [Engineering](#systems) · [Research](#research) · [Physics layouts](#physics) · [Reports only](#reports)
 
-| [Ferret astronaut](./cases/ferret.md#en) | [jillclimb](./cases/engine.md#en) | [Sugar Plum Fairy](./cases/piano.md#en) |
-|:---:|:---:|:---:|
-| [![Ferret astronaut](./assets/ferret.webp)](./cases/ferret.md#en) | [![jillclimb](./assets/engine.webp)](./cases/engine.md#en) | [![Sugar Plum Fairy](./assets/piano.webp)](./cases/piano.md#en) |
+The cover visualizes file sizes in jillclimb. Open the source links for original media.
 
-Original editorial charts. Open a title for verification notes or follow the source to see the work.
+<a id="prompts"></a>
+
+## Prompts at source
+
+[Ferret astronaut](./cases/ferret.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects)
+
+[Fox with the key](./cases/fox.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects)
+
+[Bubble colony](./cases/bubble.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[Air guardian](./cases/guardian.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[Galaxy to atom](./cases/zoom.md#en) · [Post](https://x.com/chetaslua/status/2135263001825648795)
+
+[Prismatic perfume](./cases/perfume.md#en) · [Post](https://x.com/chetaslua/status/2135132693759508661)
+
+[Lumen interface spot](./cases/lumen.md#en) · [Post](https://x.com/chetaslua/status/2135127999599333641)
+
+[Knitted sneaker](./cases/shoe.md#en) · [Post](https://x.com/chetaslua/status/2135152253741011212)
+
+[Fuzzy green mascot](./cases/mascot.md#en) · [Post](https://x.com/chetaslua/status/2135067933361701347)
+
+Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.
 
 <a id="graphics"></a>
 
@@ -55,9 +75,9 @@ Original editorial charts. Open a title for verification notes or follow the sou
 | [Prismatic perfume](./cases/perfume.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | Prompt at source |
 | [Lumen interface spot](./cases/lumen.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135127999599333641) | Prompt at source |
 | [Knitted sneaker](./cases/shoe.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135152253741011212) | Prompt at source |
-| [Fuzzy green mascot](./cases/mascot.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | Undisclosed |
+| [Fuzzy green mascot](./cases/mascot.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | Prompt at source |
 | [Voyager launch film](./cases/voyager.md#en) | [OpenAI](https://openai.com/index/voyager/) | Undisclosed |
-| [Last Train](./cases/train.md#en) | [Higgsfield](https://higgsfield.ai/guides/last-train) | Partial |
+| [Last Train](./cases/train.md#en) | [Higgsfield](https://higgsfield.ai/guides/last-train) | Undisclosed |
 | [Twelve-angle previs](./cases/previs.md#en) | [@ailker](https://x.com/ailker/status/2135170130032116132) | Undisclosed |
 | [Masked portrait](./cases/mask.md#en) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | Undisclosed |
 | [Fire and smoke](./cases/fire.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | Undisclosed |
@@ -76,6 +96,7 @@ Original editorial charts. Open a title for verification notes or follow the sou
 | [Hidden handwriting](./cases/writing.md#en) | [@aytyen](https://x.com/aytyen/status/2135034141498601839) | Undisclosed |
 | [Pool shot guidance](./cases/pool.md#en) | [@axultan](https://x.com/axultan/status/2135051309011349710) | Undisclosed |
 | [Die in flight](./cases/die.md#en) | [@madmadhere](https://x.com/madmadhere/status/2135064571924885965) | Undisclosed |
+| [Simulation and hardware](./cases/robot-pairs.md#en) | [OpenAI](https://x.com/OpenAI/status/2135014457265009092) | Undisclosed |
 
 <a id="systems"></a>
 
@@ -88,7 +109,6 @@ Original editorial charts. Open a title for verification notes or follow the sou
 | [RISC-V core](./cases/core.md#en) | [OpenAI](https://openai.com/index/voyager/#chip-design) | Undisclosed |
 | [Laptop assembly](./cases/laptop.md#en) | [OpenAI](https://openai.com/index/voyager/#physical-engineering) | Undisclosed |
 | [Inference kernels](./cases/kernels.md#en) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | Undisclosed |
-| [Codex serving path](./cases/throughput.md#en) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | Undisclosed |
 
 <a id="research"></a>
 
@@ -100,8 +120,65 @@ Original editorial charts. Open a title for verification notes or follow the sou
 | [Chiral lattice theory](./cases/lattice.md#en) | [Nathaniel Craig](https://openai.com/index/gpt-ada-physics/#particle-physics) | Undisclosed |
 | [Heads-up poker bot](./cases/poker.md#en) | [@polynoamial](https://x.com/polynoamial/status/2135017304492564807) | Undisclosed |
 | [Hand-set language model](./cases/language.md#en) | [@ValsAI](https://x.com/ValsAI/status/2135061568677097765) | Undisclosed |
-| [Archive compressor](./cases/compression.md#en) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | Undisclosed |
 | [Subway operating plan](./cases/subway.md#en) | [@MadeByBasis](https://x.com/MadeByBasis/status/2135134629044666820) | Undisclosed |
+
+<a id="physics"></a>
+
+## Physics layouts
+
+Each link opens a different solved layout. Choose Start to run it. Only the level objective is public.
+
+| Project | Original | Prompt |
+|---|---|---|
+| [Egg delivery](./cases/ramp-00-2.md#en) | [Ramp 00:2](https://labs.ramp.com/physics/00:2?run=alpha3-51-eeecb177%2F0111) | Undisclosed |
+| [Laundry switch](./cases/ramp-00-3.md#en) | [Ramp 00:3](https://labs.ramp.com/physics/00:3?run=alpha3-51-eeecb177%2F0201) | Undisclosed |
+| [Pyramid cap](./cases/ramp-00-4.md#en) | [Ramp 00:4](https://labs.ramp.com/physics/00:4?run=alpha3-51-eeecb177%2F0306) | Undisclosed |
+| [Recycling sorter](./cases/ramp-00-6.md#en) | [Ramp 00:6](https://labs.ramp.com/physics/00:6?run=alpha3-51-eeecb177%2F0471) | Undisclosed |
+| [Music box](./cases/ramp-00-9.md#en) | [Ramp 00:9](https://labs.ramp.com/physics/00:9?run=alpha3-51-eeecb177%2F0711) | Undisclosed |
+| [Forge gearing](./cases/ramp-00-11.md#en) | [Ramp 00:11](https://labs.ramp.com/physics/00:11?run=alpha3-51-eeecb177%2F0036) | Undisclosed |
+| [Gear delivery](./cases/ramp-00-12.md#en) | [Ramp 00:12](https://labs.ramp.com/physics/00:12?run=alpha3-51-eeecb177%2F0051) | Undisclosed |
+| [Barrel transfer](./cases/ramp-00-13.md#en) | [Ramp 00:13](https://labs.ramp.com/physics/00:13?run=alpha3-51-eeecb177%2F0066) | Undisclosed |
+| [Balloon lift](./cases/ramp-00-14.md#en) | [Ramp 00:14](https://labs.ramp.com/physics/00:14?run=alpha3-51-eeecb177%2F0081) | Undisclosed |
+| [Basketball bucket](./cases/ramp-00-15.md#en) | [Ramp 00:15](https://labs.ramp.com/physics/00:15?run=alpha3-51-eeecb177%2F0096) | Undisclosed |
+| [Dual lighting](./cases/ramp-00-22.md#en) | [Ramp 00:22](https://labs.ramp.com/physics/00:22?run=alpha3-51-eeecb177%2F0006) | Undisclosed |
+| [Satellite protection](./cases/ramp-00-23.md#en) | [Ramp 00:23](https://labs.ramp.com/physics/00:23?run=alpha3-51-eeecb177%2F0126) | Undisclosed |
+| [Detector alignment](./cases/ramp-00-24.md#en) | [Ramp 00:24](https://labs.ramp.com/physics/00:24?run=alpha3-51-eeecb177%2F0141) | Undisclosed |
+| [Twin pyramids](./cases/ramp-00-27.md#en) | [Ramp 00:27](https://labs.ramp.com/physics/00:27?run=alpha3-51-eeecb177%2F0156) | Undisclosed |
+| [Orbital ring](./cases/ramp-00-30.md#en) | [Ramp 00:30](https://labs.ramp.com/physics/00:30?run=alpha3-51-eeecb177%2F0216) | Undisclosed |
+| [Gate crossing](./cases/ramp-00-31.md#en) | [Ramp 00:31](https://labs.ramp.com/physics/00:31?run=alpha3-51-eeecb177%2F0231) | Undisclosed |
+| [Radio trigger](./cases/ramp-00-33.md#en) | [Ramp 00:33](https://labs.ramp.com/physics/00:33?run=alpha3-51-eeecb177%2F0261) | Undisclosed |
+| [Fuel delivery](./cases/ramp-00-34.md#en) | [Ramp 00:34](https://labs.ramp.com/physics/00:34?run=alpha3-51-eeecb177%2F0276) | Undisclosed |
+| [Gravity dunk](./cases/ramp-00-35.md#en) | [Ramp 00:35](https://labs.ramp.com/physics/00:35?run=alpha3-51-eeecb177%2F0291) | Undisclosed |
+| [Glove mechanism](./cases/ramp-00-42.md#en) | [Ramp 00:42](https://labs.ramp.com/physics/00:42?run=alpha3-51-eeecb177%2F0321) | Undisclosed |
+| [Foundry transfer](./cases/ramp-00-44.md#en) | [Ramp 00:44](https://labs.ramp.com/physics/00:44?run=alpha3-51-eeecb177%2F0336) | Undisclosed |
+| [Sky racetrack](./cases/ramp-00-50.md#en) | [Ramp 00:50](https://labs.ramp.com/physics/00:50?run=alpha3-51-eeecb177%2F0381) | Undisclosed |
+| [Green basketball](./cases/ramp-00-51.md#en) | [Ramp 00:51](https://labs.ramp.com/physics/00:51?run=alpha3-51-eeecb177%2F0396) | Undisclosed |
+| [Cloning tray](./cases/ramp-00-54.md#en) | [Ramp 00:54](https://labs.ramp.com/physics/00:54?run=alpha3-51-eeecb177%2F0426) | Undisclosed |
+| [Solar receiver](./cases/ramp-00-56.md#en) | [Ramp 00:56](https://labs.ramp.com/physics/00:56?run=alpha3-51-eeecb177%2F0456) | Undisclosed |
+| [Torch relay](./cases/ramp-00-61.md#en) | [Ramp 00:61](https://labs.ramp.com/physics/00:61?run=l61-v5-dfd98e7a-alpha%2F0011) | Undisclosed |
+| [Four conductors](./cases/ramp-00-63.md#en) | [Ramp 00:63](https://labs.ramp.com/physics/00:63?run=alpha3-51-eeecb177%2F0501) | Undisclosed |
+| [Camera sequence](./cases/ramp-00-64.md#en) | [Ramp 00:64](https://labs.ramp.com/physics/00:64?run=alpha3-51-eeecb177%2F0516) | Undisclosed |
+| [Temple guards](./cases/ramp-00-65.md#en) | [Ramp 00:65](https://labs.ramp.com/physics/00:65?run=alpha3-51-eeecb177%2F0531) | Undisclosed |
+| [Five receivers](./cases/ramp-00-67.md#en) | [Ramp 00:67](https://labs.ramp.com/physics/00:67?run=alpha3-51-eeecb177%2F0546) | Undisclosed |
+| [Vault mechanism](./cases/ramp-00-69.md#en) | [Ramp 00:69](https://labs.ramp.com/physics/00:69?run=alpha3-51-eeecb177%2F0561) | Undisclosed |
+| [Bridge crossing](./cases/ramp-00-72.md#en) | [Ramp 00:72](https://labs.ramp.com/physics/00:72?run=alpha3-51-eeecb177%2F0591) | Undisclosed |
+| [Square mosaic](./cases/ramp-00-73.md#en) | [Ramp 00:73](https://labs.ramp.com/physics/00:73?run=alpha3-51-eeecb177%2F0606) | Undisclosed |
+| [Electrical maze](./cases/ramp-00-74.md#en) | [Ramp 00:74](https://labs.ramp.com/physics/00:74?run=alpha3-51-eeecb177%2F0621) | Undisclosed |
+| [Caterpillar crossing](./cases/ramp-00-75.md#en) | [Ramp 00:75](https://labs.ramp.com/physics/00:75?run=alpha3-51-eeecb177%2F0636) | Undisclosed |
+| [Launch switch](./cases/ramp-00-76.md#en) | [Ramp 00:76](https://labs.ramp.com/physics/00:76?run=alpha3-51-eeecb177%2F0651) | Undisclosed |
+| [Orbital gears](./cases/ramp-00-78.md#en) | [Ramp 00:78](https://labs.ramp.com/physics/00:78?run=alpha3-51-eeecb177%2F0666) | Undisclosed |
+| [Island mechanism](./cases/ramp-05-1.md#en) | [Ramp 05:1](https://labs.ramp.com/physics/05:1?run=errors1-eeecb177-alpha%2F0034) | Undisclosed |
+
+<a id="reports"></a>
+
+## Reports only
+
+These measurements are excluded from the work and prompt totals.
+
+| Project | Original | Prompt |
+|---|---|---|
+| [Codex serving path](./cases/throughput.md#en) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | Undisclosed |
+| [Archive compressor](./cases/compression.md#en) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | Undisclosed |
 
 ## Other collections
 

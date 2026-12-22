@@ -12,7 +12,11 @@ Compare the character at different reasoning levels. Each level is a variant of 
 
 **Prompt** · [Prompt at source](https://openai.com/index/next-generation-game-development/#d-characters)
 
-Published task text · model
+[Article date](https://openai.com/index/next-generation-game-development/) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+Choose Air guardian in each linked section, then expand Prompt.
+
+Published task text · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -32,7 +36,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · [原词可读](https://openai.com/index/next-generation-game-development/#d-characters)
 
-可读任务原词 · model
+[Article date](https://openai.com/index/next-generation-game-development/) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+在相应章节选择 Air guardian，再展开 Prompt。
+
+可读任务原词 · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

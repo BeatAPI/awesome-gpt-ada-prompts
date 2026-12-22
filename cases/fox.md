@@ -12,7 +12,11 @@ Track the key through the motion and effect panels. The reference changes even t
 
 **Prompt** · [Prompt at source](https://openai.com/index/next-generation-game-development/#d-characters)
 
-Published task text · model / motion / effect
+[Article date](https://openai.com/index/next-generation-game-development/) · [Rights check](https://openai.com/policies/terms-of-use/)
+
+Choose Fox with the key in each linked section, then expand Prompt.
+
+Published task text · [Model](https://openai.com/index/next-generation-game-development/#d-characters) / [Motion](https://openai.com/index/next-generation-game-development/#animations) / [Effect](https://openai.com/index/next-generation-game-development/#visual-effects)
 
 [Reference 1](https://openai.com/index/next-generation-game-development/#animations) · [Reference 2](https://openai.com/index/next-generation-game-development/#visual-effects)
 
@@ -34,7 +38,11 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · [原词可读](https://openai.com/index/next-generation-game-development/#d-characters)
 
-可读任务原词 · model / motion / effect
+[Article date](https://openai.com/index/next-generation-game-development/) · [授权依据](https://openai.com/policies/terms-of-use/)
+
+在相应章节选择 Fox with the key，再展开 Prompt。
+
+可读任务原词 · [建模](https://openai.com/index/next-generation-game-development/#d-characters) / [动画](https://openai.com/index/next-generation-game-development/#animations) / [特效](https://openai.com/index/next-generation-game-development/#visual-effects)
 
 [补充来源 1](https://openai.com/index/next-generation-game-development/#animations) · [补充来源 2](https://openai.com/index/next-generation-game-development/#visual-effects)
 

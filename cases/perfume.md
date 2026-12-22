@@ -8,11 +8,15 @@
 
 Watch the light split at the glass and the room distort through the liquid. The creator labels the prompt below the clip.
 
-**Model evidence** · X · @chetaslua · GPT Ada · 2135132693759508661
+**Model evidence** · X · @chetaslua · GPT Ada · 2135132693759508661 · Prismatic perfume
 
 **Prompt** · [Prompt at source](https://x.com/chetaslua/status/2135132693759508661)
 
-Published task text · post
+[X UTC](https://x.com/chetaslua/status/2135132693759508661) · [Rights check](https://x.com/en/tos)
+
+Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.
+
+Published task text · [Post](https://x.com/chetaslua/status/2135132693759508661)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -28,11 +32,15 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 观察玻璃分光和液体折射的室内景象。作者在帖中标出提示词。
 
-**模型依据** · X · @chetaslua · GPT Ada · 2135132693759508661
+**模型依据** · X · @chetaslua · GPT Ada · 2135132693759508661 · Prismatic perfume
 
 **提示词** · [原词可读](https://x.com/chetaslua/status/2135132693759508661)
 
-可读任务原词 · post
+[X UTC](https://x.com/chetaslua/status/2135132693759508661) · [授权依据](https://x.com/en/tos)
+
+原帖中定位 Prompt 段落，文字由 Arena 测试者披露。
+
+可读任务原词 · [原帖](https://x.com/chetaslua/status/2135132693759508661)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

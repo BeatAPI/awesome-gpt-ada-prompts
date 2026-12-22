@@ -8,11 +8,15 @@
 
 Track the thread as the upper takes shape. Only the Ada result in this comparison counts.
 
-**Model evidence** · X · @chetaslua · GPT Ada · 2135152253741011212
+**Model evidence** · X · @chetaslua · GPT Ada · 2135152253741011212 · Knitted sneaker
 
 **Prompt** · [Prompt at source](https://x.com/chetaslua/status/2135152253741011212)
 
-Published task text · post
+[X UTC](https://x.com/chetaslua/status/2135152253741011212) · [Rights check](https://x.com/en/tos)
+
+Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.
+
+Published task text · [Post](https://x.com/chetaslua/status/2135152253741011212)
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
@@ -28,11 +32,15 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 跟着线头看鞋面成形，对比中的 Ada 结果只计一次。
 
-**模型依据** · X · @chetaslua · GPT Ada · 2135152253741011212
+**模型依据** · X · @chetaslua · GPT Ada · 2135152253741011212 · Knitted sneaker
 
 **提示词** · [原词可读](https://x.com/chetaslua/status/2135152253741011212)
 
-可读任务原词 · post
+[X UTC](https://x.com/chetaslua/status/2135152253741011212) · [授权依据](https://x.com/en/tos)
+
+原帖中定位 Prompt 段落，文字由 Arena 测试者披露。
+
+可读任务原词 · [原帖](https://x.com/chetaslua/status/2135152253741011212)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
