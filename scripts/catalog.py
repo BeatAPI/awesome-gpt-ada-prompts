@@ -16,12 +16,18 @@ sections = {
     'physics': ['Physics layouts', '物理关卡布局'], 'reports': ['Reports only', '评测附录']}
 status = {'full': ['Prompt at source', '原词可读'], 'partial': ['Partial', '部分披露'], 'none': ['Undisclosed', '未披露']}
 works = [r for r in rows if r['status'] == 'work']
+solutions = [r for r in rows if r['status'] == 'benchmark_solution']
+entries = works + solutions
 reports = [r for r in rows if r['status'] == 'report_only']
 by_id = {r['id']: r for r in rows}
-assert len(rows) == len(by_id) == len(works) + len(reports)
+assert len(rows) == len(by_id) == len(entries) + len(reports)
 assert {'compression', 'throughput'} <= {r['id'] for r in reports}
 assert by_id['train']['downstream'] and by_id['train']['prompt'] == 'none'
-assert by_id['mascot']['prompt_source'] != by_id['mascot']['source']
+assert by_id['mascot']['source'] == 'https://x.com/chetaslua/status/2135067930169917723'
+assert by_id['mascot']['prompt_source'] == 'https://x.com/chetaslua/status/2135067933361701347'
+assert by_id['mascot']['prompt_links'] == {'reply': by_id['mascot']['prompt_source']}
+assert '弩击落半身像' in by_id['ramp-05-1']['observation'][1]
+assert '“Starting from scratch”章节' in by_id['engine']['locator'][1]
 assert 'rally' not in by_id
 assert all(r['category'] == 'reports' for r in reports)
 assert all(r['category'] != 'reports' for r in works)
@@ -66,8 +72,16 @@ for row in rows:
         if u.hostname == 'x.com' and link != row['rights_source']:
             assert re.fullmatch(r'/[\w]+/status/\d+', u.path)
     assert (row["origin"] == "Ramp Labs") == (row["category"] == "physics")
+    assert (row['status'] == 'benchmark_solution') == (row['category'] == 'physics')
+    if row['status'] == 'work':
+        assert row['project_id'] == row['id'] and row['id'] != 'ramp-physics'
+        assert 'level' not in row
+    elif row['status'] == 'report_only':
+        assert row['project_id'] is None
     if row["category"] == "physics":
+        assert row['project_id'] == 'ramp-physics'
         level = row['level']
+        assert row['id'] == 'ramp-' + level.replace(':', '-')
         run = urlsplit(source).query
         assert row['origin'] == 'Ramp Labs' and row['prompt'] == 'none'
         assert source.startswith('https://labs.ramp.com/physics/'+level+'?run=')
@@ -87,23 +101,50 @@ for row in rows:
 
 def metrics(group):
     hashes = {h for row in group for h in row['prompt_sha256'].values()}
-    return [len(group), sum(r['prompt']=='full' for r in group), len(hashes),
-            sum(r['prompt']=='partial' for r in group), sum(r['prompt']=='none' for r in group),
-            sum(len(r['copied_prompts']) for r in group)]
+    counts = {k: sum(r['prompt'] == k for r in group) for k in status}
+    assert sum(counts.values()) == len(group)
+    return dict(total=len(group), full=counts['full'], unique=len(hashes),
+                partial=counts['partial'], none=counts['none'],
+                copied=sum(len(r['copied_prompts']) for r in group))
 
-total, full, unique, partial, none, copies = metrics(works)
-assert full + partial + none == total
+# Solutions share one project and have no verified input text.
+benchmarks = {r['project_id'] for r in solutions}
+assert benchmarks == {'ramp-physics'}
+projects = list({r['project_id']: r for r in entries}.values())
+assert len(projects) == len(works) + len(benchmarks)
+assert len(entries) == len(works) + len(levels)
+project_stats, index_stats = metrics(projects), metrics(entries)
+for key in ('full', 'unique', 'partial', 'copied'):
+    assert project_stats[key] == index_stats[key]
 assert len({by_id[k]['prompt_sha256']['model'] for k in ('ferret','fox','bubble','guardian')}) == 1
+total, full, unique, partial, none, copies = (project_stats[k] for k in ('total','full','unique','partial','none','copied'))
+index_none = index_stats['none']
+summary = dict(works_and_research_cases=len(works), benchmark_projects=len(benchmarks),
+               level_solutions=len(solutions), projects=project_stats, index_entries=index_stats,
+               reports_excluded=len(reports))
+about = (f'GPT-Ada prompts by BeatAPI. {len(works)} works and research cases + {len(benchmarks)} Ramp benchmark '
+         f'with {len(levels)} level solutions. {total} projects, {len(entries)} index entries. '
+         f'{full} projects with {unique} distinct full prompts at source, {partial} partial, '
+         f'{none} projects without prompts ({index_none} entries), {copies} copied. Invitation-only preview. No BeatAPI access.')
+assert len(about) <= 350
 
 def source_notes():
-    lines = ['| Source / 来源 | Works / 作品 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No text / 无原词 | Copied / 复制 |',
-             '|---|---:|---:|---:|---:|---:|---:|']
+    lines = ['| Source / 来源 | Projects / 项目 | Index entries / 索引项 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No prompt (projects) / 无原词项目 | No prompt (entries) / 无原词索引项 | Copied / 复制 |',
+             '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
     for label in [*sources, 'Reddit', 'Total / 合计']:
-        subset = works if label.startswith('Total') else [r for r in works if r['origin']==label]
-        lines.append('| '+label+' | '+' | '.join(map(str,metrics(subset)))+' |')
-    return (ROOT/'scripts/sources.md.in').read_text(encoding='utf8').replace('{{TABLE}}','\n'.join(lines))
+        def subset(group):
+            return metrics([r for r in group if label.startswith('Total') or r['origin']==label])
+        p, e = subset(projects), subset(entries)
+        values = [p['total'], e['total'], p['full'], p['unique'], p['partial'], p['none'], e['none'], p['copied']]
+        lines.append('| '+label+' | '+' | '.join(map(str,values))+' |')
+    counts = (f'{len(works)} works and research cases plus {len(benchmarks)} Ramp benchmark give **{total} projects**. '
+              f'Indexing its {len(levels)} level solutions separately gives **{len(entries)} index entries**.\n\n'
+              f'{len(works)} 件作品与研究案例，另有 {len(benchmarks)} 个 Ramp 评测项目，共 **{total} 个项目**。'
+              f'将该评测的 {len(levels)} 个独立关卡解法分别列出，共 **{len(entries)} 个索引项**。')
+    template = (ROOT/'scripts/sources.md.in').read_text(encoding='utf8')
+    return template.replace('{{COUNTS}}', counts).replace('{{TABLE}}','\n'.join(lines))
 
-prompt_names = {'model':['Model','建模'],'motion':['Motion','动画'],'effect':['Effect','特效'],'post':['Post','原帖']}
+prompt_names = {'model':['Model','建模'],'motion':['Motion','动画'],'effect':['Effect','特效'],'post':['Post','原帖'],'reply':['Author reply','作者回复']}
 
 def documents(lang):
     def tr(en, zh):
@@ -111,8 +152,10 @@ def documents(lang):
     name = tr('README.md', 'README.zh-CN.md')
     other = tr('README.zh-CN.md','README.md')
     intro = tr(
-        f'**{total} works** including {len(levels)} playable physics solutions. {full} works have [complete prompt text](#prompts) at source · {unique} unique instructions · {copies} reproduced.',
-        f'**{total} 件作品**，含 {len(levels)} 个可运行的物理关卡解法。{full} 件附[完整原词](#prompts)，去重后 {unique} 条，仓内复制 {copies} 条。')
+        f'**{len(works)} works and research cases** plus **{len(benchmarks)} Ramp benchmark** with {len(levels)} level solutions. '
+        f'Across {total} projects, {full} have [full prompts at source](#prompts) ({unique} distinct texts), {partial} have excerpts and {none} lack verified prompt text. {copies} prompts are reproduced here.',
+        f'**{len(works)} 件作品与研究案例**，另有 **{len(benchmarks)} 个 Ramp 评测项目**，含 {len(levels)} 个独立关卡解法。'
+        f'共 {total} 个项目，{full} 件可在[原出处查看完整提示词](#prompts)（去重后 {unique} 条），{partial} 件部分披露，{none} 件无原词。仓内复制 {copies} 条。')
     note = tr('GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.',
               'GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。')
     top = ['[![GPT-Ada · BeatAPI · jillclimb file map](./assets/readme-hero.webp)](https://beatapi.io/)',
@@ -126,18 +169,21 @@ def documents(lang):
             '<a id="prompts"></a>\n\n## '+tr('Prompts at source','原词直达')]
     for r in works:
         if r['prompt'] == 'full':
-            top.append(f'[{r["title"][lang]}]({path(r)}) · '+' · '.join(
+            main = f'[{tr("Main post","主帖")}]({r["source"]}) · ' if 'reply' in r['prompt_links'] else ''
+            top.append(f'[{r["title"][lang]}]({path(r)}) · '+main+' · '.join(
                 f'[{prompt_names[key][lang]}]({link})' for key,link in r['prompt_links'].items()))
     top += [tr('Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.',
                '在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。')]
     for key, title in sections.items():
         top += [f'<a id="{key}"></a>\n\n## {title[lang]}']
         if key == 'physics':
-            top += [tr('Each link opens a different solved layout. Choose Start to run it. Only the level objective is public.',
-                       '每个原链打开一个独立通关布局，点 Start 可运行。仅确认关卡目标可见。')]
+            top += [tr(
+                f'The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its {len(levels)} layouts separately gives {len(entries)} index entries across this catalog, {index_none} without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.',
+                f'[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 {len(levels)} 个关卡解法分别列出后，全库共有 {len(entries)} 个索引项，其中 {index_none} 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。')]
         if key == 'reports':
-            top += [tr('These measurements are excluded from the work and prompt totals.', '以下性能记录均不计入作品与原词数量。')]
-        table = [tr('| Project | Original | Prompt |','| 作品 | 原始出处 | 提示词 |'),'|---|---|---|']
+            top += [tr('These measurements are excluded from project, index and prompt totals.', '以下性能记录均不计入项目、索引与原词数量。')]
+        column = {'physics': ['Level solution','关卡解法'], 'reports': ['Report','报告']}.get(key, ['Work or study','作品或研究案例'])
+        table = [f'| {column[lang]} | '+tr('Original | Prompt |','原始出处 | 提示词 |'),'|---|---|---|']
         for row in rows:
             if row['category'] == key:
                 credit = 'Ramp '+row['level'] if 'level' in row else row['author']
@@ -159,18 +205,20 @@ def detail(i):
         source = row['source']
         siblings = [rows[(i+d)%len(rows)] for d in [-1,1]]
         label = status[row['prompt']][lang]
+        if 'reply' in row['prompt_links']:
+            label = prompt_names['reply'][lang]
         parts += [f'<a id="{anchor}"></a>\n\n# {row["title"][lang]}',
                   f'[← {sections[row["category"]][lang]}](../{name}#{row["category"]}) · '+tr('[中文](#zh)','[English](#en)'),
                   f'[{row["author"]}]({source}) · {row["date"]} · {row["tools"]}',row['observation'][lang],
                   f'**{tr("Model evidence","模型依据")}** · {row["evidence"]}',
                   tr('**Prompt**','**提示词**')+' · '+(f'[{label}]({row["prompt_source"]})' if row['prompt_source'] else label)]
-        parts.append(f'[{row["date_basis"]}]({row["date_source"]}) · [{tr("Rights check","授权依据")}]({row["rights_source"]})')
+        parts.append(f'[{row["date_basis"]}]({row["date_source"]}) · [{tr("Rights check","权利核查来源")}]({row["rights_source"]})')
         if row.get('locator'):
             parts.append(row['locator'][lang])
         if row.get('downstream'):
             parts.append(tr('Downstream tools only','仅下游工具')+' · '+' · '.join(
                 f'[{tr("Step","步骤")} {int(url.rsplit("-",1)[1])-1}]({url})' for url in row['downstream']))
-        if row['prompt_sha256']:
+        if row['prompt_sha256'] and 'reply' not in row['prompt_links']:
             parts.append(tr('Published task text','可读任务原词')+' · '+' / '.join(f'[{prompt_names[k][lang]}]({u})' for k,u in row['prompt_links'].items()))
         if row['related']:
             parts.append(' · '.join(f'[{tr("Reference","补充来源")} {j+1}]({url})' for j,url in enumerate(row['related'])))
@@ -181,6 +229,8 @@ def detail(i):
 
 docs = dict(documents(i) for i in [0,1])
 docs['SOURCES.md'] = source_notes()
+docs['data/summary.json'] = json.dumps(summary, ensure_ascii=False, indent=2)+'\n'
+docs['data/about.txt'] = about+'\n'
 docs.update({'cases/'+row['id']+'.md':detail(i) for i,row in enumerate(rows)})
 if sys.argv[1:] == ['--write']:
     for path, value in docs.items():
@@ -203,4 +253,4 @@ else:
         digest, path = line.split()
         image = (ROOT/path).read_bytes()
         assert image[8:12] == b'WEBP' and hashlib.sha256(image).hexdigest() == digest
-    print(total, 'works,', unique, 'distinct prompts at source,', copies, 'reproduced')
+    print(about)

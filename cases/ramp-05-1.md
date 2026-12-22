@@ -6,7 +6,7 @@
 
 [Anton Biryukov & Hunter Pruett (Ramp Labs)](https://labs.ramp.com/physics/05:1?run=errors1-eeecb177-alpha%2F0034) · 2026-12-21 · TypeScript / Rapier
 
-Watch when the rising basket triggers the glove.
+The final goal is to knock down the bust with the crossbow.
 
 **Model evidence** · Ramp Physics · 05:1 · Ada · high · winning attempt 9
 
@@ -30,13 +30,13 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [Anton Biryukov & Hunter Pruett (Ramp Labs)](https://labs.ramp.com/physics/05:1?run=errors1-eeecb177-alpha%2F0034) · 2026-12-21 · TypeScript / Rapier
 
-留意升起的吊篮何时触动拳套。
+最终目标是用弩击落半身像。
 
 **模型依据** · Ramp Physics · 05:1 · Ada · high · winning attempt 9
 
 **提示词** · 未披露
 
-[Announcement UTC](https://x.com/RampLabs/status/2135080136710263126) · [授权依据](https://labs.ramp.com/physics#setup)
+[Announcement UTC](https://x.com/RampLabs/status/2135080136710263126) · [权利核查来源](https://labs.ramp.com/physics#setup)
 
 打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。
 

@@ -34,7 +34,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[X UTC](https://x.com/madmadhere/status/2135031647074656557) · [授权依据](https://x.com/en/tos)
+[X UTC](https://x.com/madmadhere/status/2135031647074656557) · [权利核查来源](https://x.com/en/tos)
 
 [补充来源 1](https://x.com/higgsfield_ai/status/2135078799570333973)
 

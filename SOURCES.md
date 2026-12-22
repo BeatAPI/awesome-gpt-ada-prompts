@@ -2,25 +2,29 @@
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [Records](./data/cases.json)
 
-Checked 2026-12-22. This index counts distinct artifacts and independently solved tasks. It tracks claims by authors and testers. We did not run GPT-Ada. Dates refer to the cited publication, update or announcement. For X we use UTC. See each record for its date source.
+Checked 2026-12-22. [Counts](./data/summary.json) group all solutions from the Ramp benchmark under one project. The index records claims by authors and testers. We did not run GPT-Ada. Dates refer to the cited publication, update or announcement. For X we use UTC. See each record for its date source.
 
-统计独立产物与独立求解任务。日期采用文章日期、教程更新时间或项目公告日期，不推断创作日期。每条记录单列日期依据、署名、来源与复用范围。
+同一评测的不同关卡共用一个项目编号。日期采用文章日期、教程更新时间或项目公告日期，不推断创作日期。每条记录单列日期依据、署名、来源与复用范围。
 
-| Source / 来源 | Works / 作品 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No text / 无原词 | Copied / 复制 |
-|---|---:|---:|---:|---:|---:|---:|
-| OpenAI | 16 | 4 | 5 | 2 | 10 | 0 |
-| X | 27 | 5 | 5 | 0 | 22 | 0 |
-| Higgsfield | 1 | 0 | 0 | 0 | 1 | 0 |
-| Ramp Labs | 38 | 0 | 0 | 0 | 38 | 0 |
-| Reddit | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total / 合计 | 82 | 9 | 10 | 2 | 71 | 0 |
+44 works and research cases plus 1 Ramp benchmark give **45 projects**. Indexing its 38 level solutions separately gives **82 index entries**.
+
+44 件作品与研究案例，另有 1 个 Ramp 评测项目，共 **45 个项目**。将该评测的 38 个独立关卡解法分别列出，共 **82 个索引项**。
+
+| Source / 来源 | Projects / 项目 | Index entries / 索引项 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No prompt (projects) / 无原词项目 | No prompt (entries) / 无原词索引项 | Copied / 复制 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| OpenAI | 16 | 16 | 4 | 5 | 2 | 10 | 10 | 0 |
+| X | 27 | 27 | 5 | 5 | 0 | 22 | 22 | 0 |
+| Higgsfield | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
+| Ramp Labs | 1 | 38 | 0 | 0 | 0 | 1 | 38 | 0 |
+| Reddit | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total / 合计 | 45 | 82 | 9 | 10 | 2 | 34 | 71 | 0 |
 
 ## How to verify · 核验方法
 
 - **OpenAI** · The [games article](https://openai.com/index/next-generation-game-development/#d-characters) ties the four character studies to GPT-Ada. Choose a character and expand Prompt. The four 12-hour models are different assets. Their modeling text matches byte for byte. Ferret and Fox also have separate animation and effect instructions. The duck, helmet and game clips belong to their parent projects.
 - **X** · The Arena examples reflect the tester’s published text. For the green mascot the [same author’s reply](https://x.com/chetaslua/status/2135067933361701347) points to the [original post](https://x.com/chetaslua/status/2135067930169917723). The reply and parent have the same conversation ID. One artwork counts once across posts and comparison clips.
 - **Robotics** · [OpenAI’s post](https://x.com/OpenAI/status/2135014457265009092) identifies the model in the [simulation and hardware montage](https://openai.com/index/voyager/#robotics). We group the entire montage as one entry. The vase retrieval and piano coaching have their own demonstrations. See [piano timecodes](./cases/piano.md#en).
-- **Ramp Labs** · The [official thread](https://x.com/RampLabs/status/2135080136710263126) names GPT-Ada and [links the study](https://x.com/RampLabs/status/2135080144880726219). The [setup](https://labs.ramp.com/physics#setup) explains independent tasks. Each [solution](./README.md#physics) comes from the [interactive chart](https://labs.ramp.com/physics#novelty-title). We reopened each saved run and checked its level, objective, Ada label, high effort, winning attempt and visible board. Only one successful layout per level counts. The link opens the saved placement. Select Start to run it. The displayed goal alone does not establish the full model input. No leaderboard row or attempt count adds an entry.
+- **Ramp Labs** · The [official thread](https://x.com/RampLabs/status/2135080136710263126) names GPT-Ada and [links the study](https://x.com/RampLabs/status/2135080144880726219). The [setup](https://labs.ramp.com/physics#setup) explains independent tasks. Each [solution](./README.md#physics) comes from the [interactive chart](https://labs.ramp.com/physics#novelty-title). We reopened each saved run and checked its level, objective, Ada label, high effort, winning attempt and visible board. We index one saved solution per level. An independent reviewer replayed nine levels to completion. The remaining outcomes rely on the publisher’s winning labels. The link opens the saved placement. Select Start to run it. The displayed goal alone does not establish the full model input. No leaderboard row or attempt count adds an entry.
 - **Higgsfield** · [Last Train](./cases/train.md#en) is one film. Its production guide shows downstream instructions written by Ada. We could not verify the director’s exact input to Ada.
 - **Reports** · [Serving throughput and compression](./README.md#reports) are excluded. The rally car, Mazda study and forecast experiment lack explicit GPT-Ada attribution in the original announcements. We exclude remakes, legacy Ada names, hypothetical examples and unseen outputs.
 
@@ -42,7 +46,7 @@ The original X leads came from a public use-case index and direct searches. Sear
 | Physics layouts | [Ramp Labs study](https://labs.ramp.com/physics) and each saved layout. The viewer offers playback. No permission to rehost the game, board artwork, solutions or task text was found. |
 | Cover | Original BeatAPI editorial visualization of Rust file sizes in six directories of [jillclimb](https://github.com/openai/jillclimb/tree/0ebfe1cd020ea3e119eb54b6032e7ad606cece77). The Apache-2.0 code license is separate from the prompt transcript. The graphic measures repository files, including later changes. |
 
-封面为 BeatAPI 原创文件分布图，六屏依次对应 jillclimb、build、willclimb、extensions、bin、tests，图形尺度取文件字节数相对值的平方根。该图不计作作品预览。未查到允许在此图库转发的第三方媒体授权，全部使用原站链接。Ramp Labs 关卡按唯一关卡号、任务目标摘要和成功布局链接交叉去重。同关卡不同难度、档位、尝试不重复计数。
+封面为 BeatAPI 原创文件分布图，六屏依次对应 jillclimb、build、willclimb、extensions、bin、tests，图形尺度取文件字节数相对值的平方根。该图不计作作品预览。未查到允许在此图库转发的第三方媒体授权，全部使用原站链接。Ramp Labs 关卡按唯一关卡号、任务目标摘要和成功布局链接交叉去重。同关卡不同难度、档位、尝试不重复计数。独立复核抽测了 9 个关卡，均回放通关。其余关卡仅核对发布方的成功标记与布局。
 
 ## Checks
 

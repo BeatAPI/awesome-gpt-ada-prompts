@@ -32,7 +32,7 @@ Ada 智能体优化了 Codex 现有模型的推理流程。被优化的模型仅
 
 **提示词** · 未披露
 
-[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

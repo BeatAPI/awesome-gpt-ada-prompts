@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**82 件作品**，含 38 个可运行的物理关卡解法。9 件附[完整原词](#prompts)，去重后 10 条，仓内复制 0 条。
+**44 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 45 个项目，9 件可在[原出处查看完整提示词](#prompts)（去重后 10 条），2 件部分披露，34 件无原词。仓内复制 0 条。
 
 GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。
 
@@ -32,7 +32,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 [针织运动鞋](./cases/shoe.md#zh) · [原帖](https://x.com/chetaslua/status/2135152253741011212)
 
-[绿色绒毛角色](./cases/mascot.md#zh) · [原帖](https://x.com/chetaslua/status/2135067933361701347)
+[绿色绒毛角色](./cases/mascot.md#zh) · [主帖](https://x.com/chetaslua/status/2135067930169917723) · [作者回复](https://x.com/chetaslua/status/2135067933361701347)
 
 在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。
 
@@ -40,7 +40,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 三维与绘画
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [宇航雪貂](./cases/ferret.md#zh) | [OpenAI](https://openai.com/index/next-generation-game-development/#d-characters) | 原词可读 |
 | [带钥匙的狐狸](./cases/fox.md#zh) | [OpenAI](https://openai.com/index/next-generation-game-development/#d-characters) | 原词可读 |
@@ -57,7 +57,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 游戏
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [CRITTERZ 岛](./cases/critterz.md#zh) | [OpenAI × Native Foreign × Amersia](https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game) | 未披露 |
 | [Bite Size Town](./cases/bite.md#zh) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | 未披露 |
@@ -69,7 +69,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 影像与动效
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [从星系到原子](./cases/zoom.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | 原词可读 |
 | [香水瓶色散](./cases/perfume.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | 原词可读 |
@@ -88,7 +88,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 机器人与感知
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [双臂取花瓶](./cases/vase.md#zh) | [OpenAI](https://openai.com/index/voyager/#robotics) | 未披露 |
 | [糖梅仙子之舞](./cases/piano.md#zh) | [OpenAI](https://openai.com/index/voyager/#robotics) | 部分披露 |
@@ -102,7 +102,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 工程
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [jillclimb](./cases/engine.md#zh) | [OpenAI](https://openai.com/index/voyager/#software-engineering) | 部分披露 |
 | [引擎开发交互日记](./cases/visualizer.md#zh) | [@0xmts](https://x.com/0xmts/status/2135055716415357356) | 未披露 |
@@ -114,7 +114,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 研究
 
-| 作品 | 原始出处 | 提示词 |
+| 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
 | [宇宙加速膨胀](./cases/cosmos.md#zh) | [G. Bruno De Luca, Eva Silverstein & Gonzalo Torroba](https://openai.com/index/gpt-ada-physics/#cosmology) | 未披露 |
 | [手征格点理论](./cases/lattice.md#zh) | [Nathaniel Craig](https://openai.com/index/gpt-ada-physics/#particle-physics) | 未披露 |
@@ -126,9 +126,9 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 物理关卡布局
 
-每个原链打开一个独立通关布局，点 Start 可运行。仅确认关卡目标可见。
+[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 82 个索引项，其中 71 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
 
-| 作品 | 原始出处 | 提示词 |
+| 关卡解法 | 原始出处 | 提示词 |
 |---|---|---|
 | [卡车运蛋](./cases/ramp-00-2.md#zh) | [Ramp 00:2](https://labs.ramp.com/physics/00:2?run=alpha3-51-eeecb177%2F0111) | 未披露 |
 | [洗衣开关](./cases/ramp-00-3.md#zh) | [Ramp 00:3](https://labs.ramp.com/physics/00:3?run=alpha3-51-eeecb177%2F0201) | 未披露 |
@@ -173,9 +173,9 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 评测附录
 
-以下性能记录均不计入作品与原词数量。
+以下性能记录均不计入项目、索引与原词数量。
 
-| 作品 | 原始出处 | 提示词 |
+| 报告 | 原始出处 | 提示词 |
 |---|---|---|
 | [Codex 推理优化](./cases/throughput.md#zh) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | 未披露 |
 | [归档压缩程序](./cases/compression.md#zh) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | 未披露 |

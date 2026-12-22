@@ -34,7 +34,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[X UTC](https://x.com/OpenAI/status/2135014457265009092) · [授权依据](https://openai.com/policies/terms-of-use/)
+[X UTC](https://x.com/OpenAI/status/2135014457265009092) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 [补充来源 1](https://openai.com/index/voyager/#robotics)
 

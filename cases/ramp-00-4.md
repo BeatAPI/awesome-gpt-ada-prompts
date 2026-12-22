@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[Announcement UTC](https://x.com/RampLabs/status/2135080136710263126) · [授权依据](https://labs.ramp.com/physics#setup)
+[Announcement UTC](https://x.com/RampLabs/status/2135080136710263126) · [权利核查来源](https://labs.ramp.com/physics#setup)
 
 打开布局后核对棋盘上方的 Ada 标识。点 Start 可运行。页面展示关卡目标，无法确认模型完整输入。
 

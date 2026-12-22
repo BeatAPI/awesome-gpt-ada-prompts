@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**82 works** including 38 playable physics solutions. 9 works have [complete prompt text](#prompts) at source · 10 unique instructions · 0 reproduced.
+**44 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 45 projects, 9 have [full prompts at source](#prompts) (10 distinct texts), 2 have excerpts and 34 lack verified prompt text. 0 prompts are reproduced here.
 
 GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
 
@@ -32,7 +32,7 @@ The cover visualizes file sizes in jillclimb. Open the source links for original
 
 [Knitted sneaker](./cases/shoe.md#en) · [Post](https://x.com/chetaslua/status/2135152253741011212)
 
-[Fuzzy green mascot](./cases/mascot.md#en) · [Post](https://x.com/chetaslua/status/2135067933361701347)
+[Fuzzy green mascot](./cases/mascot.md#en) · [Main post](https://x.com/chetaslua/status/2135067930169917723) · [Author reply](https://x.com/chetaslua/status/2135067933361701347)
 
 Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.
 
@@ -40,7 +40,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## 3D & art
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [Ferret astronaut](./cases/ferret.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#d-characters) | Prompt at source |
 | [Fox with the key](./cases/fox.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#d-characters) | Prompt at source |
@@ -57,7 +57,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Games
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [CRITTERZ Island](./cases/critterz.md#en) | [OpenAI × Native Foreign × Amersia](https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game) | Undisclosed |
 | [Bite Size Town](./cases/bite.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | Undisclosed |
@@ -69,7 +69,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Film & motion
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [Galaxy to atom](./cases/zoom.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | Prompt at source |
 | [Prismatic perfume](./cases/perfume.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | Prompt at source |
@@ -88,7 +88,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Robotics & perception
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [Vase recovery](./cases/vase.md#en) | [OpenAI](https://openai.com/index/voyager/#robotics) | Undisclosed |
 | [Sugar Plum Fairy](./cases/piano.md#en) | [OpenAI](https://openai.com/index/voyager/#robotics) | Partial |
@@ -102,7 +102,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Engineering
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [jillclimb](./cases/engine.md#en) | [OpenAI](https://openai.com/index/voyager/#software-engineering) | Partial |
 | [The engine’s visual diary](./cases/visualizer.md#en) | [@0xmts](https://x.com/0xmts/status/2135055716415357356) | Undisclosed |
@@ -114,7 +114,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Research
 
-| Project | Original | Prompt |
+| Work or study | Original | Prompt |
 |---|---|---|
 | [Accelerated expansion](./cases/cosmos.md#en) | [G. Bruno De Luca, Eva Silverstein & Gonzalo Torroba](https://openai.com/index/gpt-ada-physics/#cosmology) | Undisclosed |
 | [Chiral lattice theory](./cases/lattice.md#en) | [Nathaniel Craig](https://openai.com/index/gpt-ada-physics/#particle-physics) | Undisclosed |
@@ -126,9 +126,9 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Physics layouts
 
-Each link opens a different solved layout. Choose Start to run it. Only the level objective is public.
+The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 82 index entries across this catalog, 71 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
 
-| Project | Original | Prompt |
+| Level solution | Original | Prompt |
 |---|---|---|
 | [Egg delivery](./cases/ramp-00-2.md#en) | [Ramp 00:2](https://labs.ramp.com/physics/00:2?run=alpha3-51-eeecb177%2F0111) | Undisclosed |
 | [Laundry switch](./cases/ramp-00-3.md#en) | [Ramp 00:3](https://labs.ramp.com/physics/00:3?run=alpha3-51-eeecb177%2F0201) | Undisclosed |
@@ -173,9 +173,9 @@ Each link opens a different solved layout. Choose Start to run it. Only the leve
 
 ## Reports only
 
-These measurements are excluded from the work and prompt totals.
+These measurements are excluded from project, index and prompt totals.
 
-| Project | Original | Prompt |
+| Report | Original | Prompt |
 |---|---|---|
 | [Codex serving path](./cases/throughput.md#en) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | Undisclosed |
 | [Archive compressor](./cases/compression.md#en) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | Undisclosed |

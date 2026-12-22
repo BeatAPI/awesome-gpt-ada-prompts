@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[Article date](https://openai.com/index/gpt-ada-physics/) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Article date](https://openai.com/index/gpt-ada-physics/) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 论文第 10 页概述了研究要求，没有逐字原词。
 

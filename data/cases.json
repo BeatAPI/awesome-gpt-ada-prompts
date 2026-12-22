@@ -47,7 +47,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata.",
+    "project_id": "ferret"
   },
   {
     "id": "fox",
@@ -97,7 +98,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata.",
+    "project_id": "fox"
   },
   {
     "id": "bubble",
@@ -140,7 +142,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata.",
+    "project_id": "bubble"
   },
   {
     "id": "guardian",
@@ -183,7 +186,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. No license declaration in the 12-hour GLB metadata.",
+    "project_id": "guardian"
   },
   {
     "id": "male",
@@ -218,7 +222,8 @@
     "date_source": "https://x.com/EpicVogel/status/2135074158677557334",
     "rights_source": "https://x.com/en/tos",
     "credit": "@EpicVogel",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "male"
   },
   {
     "id": "library",
@@ -253,7 +258,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135064668444274999",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "library"
   },
   {
     "id": "stairs",
@@ -288,7 +294,8 @@
     "date_source": "https://x.com/adilinthewild/status/2135034264077103560",
     "rights_source": "https://x.com/en/tos",
     "credit": "@adilinthewild",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "stairs"
   },
   {
     "id": "hair",
@@ -323,7 +330,8 @@
     "date_source": "https://x.com/axultan/status/2135030528759964126",
     "rights_source": "https://x.com/en/tos",
     "credit": "@axultan",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "hair"
   },
   {
     "id": "brush",
@@ -358,7 +366,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135072570068349105",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "brush"
   },
   {
     "id": "city",
@@ -393,7 +402,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135039515542888481",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "city"
   },
   {
     "id": "critterz",
@@ -431,7 +441,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI × Native Foreign × Amersia",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "critterz"
   },
   {
     "id": "bite",
@@ -468,7 +479,8 @@
     "date_source": "https://openai.com/index/next-generation-game-development/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "bite"
   },
   {
     "id": "chase",
@@ -503,7 +515,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135044268607815852",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "chase"
   },
   {
     "id": "anime",
@@ -538,7 +551,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135049250065334580",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "anime"
   },
   {
     "id": "blocks",
@@ -573,7 +587,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135085609404567752",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "blocks"
   },
   {
     "id": "zoom",
@@ -616,7 +631,8 @@
     "date_source": "https://x.com/chetaslua/status/2135263001825648795",
     "rights_source": "https://x.com/en/tos",
     "credit": "@chetaslua",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "zoom"
   },
   {
     "id": "perfume",
@@ -659,7 +675,8 @@
     "date_source": "https://x.com/chetaslua/status/2135132693759508661",
     "rights_source": "https://x.com/en/tos",
     "credit": "@chetaslua",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "perfume"
   },
   {
     "id": "lumen",
@@ -702,7 +719,8 @@
     "date_source": "https://x.com/chetaslua/status/2135127999599333641",
     "rights_source": "https://x.com/en/tos",
     "credit": "@chetaslua",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "lumen"
   },
   {
     "id": "shoe",
@@ -745,7 +763,8 @@
     "date_source": "https://x.com/chetaslua/status/2135152253741011212",
     "rights_source": "https://x.com/en/tos",
     "credit": "@chetaslua",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "shoe"
   },
   {
     "id": "mascot",
@@ -763,32 +782,33 @@
     "evidence": "X · @chetaslua · GPT Ada · 2135067930169917723 · Fuzzy green mascot",
     "tools": "Higgsfield Arena",
     "observation": [
-      "Watch the green mascot move between interface cards. The tester supplied the brief in a direct reply.",
-      "绿色吉祥物在界面卡片间穿梭，测试者在原帖下直接回复了提示词。"
+      "Watch the green mascot move between interface cards.",
+      "绿色吉祥物在界面卡片间穿梭。"
     ],
     "preview": "media",
     "prompt": "full",
     "prompt_source": "https://x.com/chetaslua/status/2135067933361701347",
     "prompt_sha256": {
-      "post": "f0b252ca42c60f3cd1b89e0f13eab6b534c9c21ecff77583a892789943e2db67"
+      "reply": "f0b252ca42c60f3cd1b89e0f13eab6b534c9c21ecff77583a892789943e2db67"
     },
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
     "prompt_links": {
-      "post": "https://x.com/chetaslua/status/2135067933361701347"
+      "reply": "https://x.com/chetaslua/status/2135067933361701347"
     },
     "locator": [
-      "Read the paragraph marked Prompt in the linked post. This is the Arena tester’s transcription.",
-      "原帖中定位 Prompt 段落，文字由 Arena 测试者披露。"
+      "The main post shows the animation. The tester published the prompt in a direct reply.",
+      "主帖展示动画，测试者在该帖下直接回复了原词。"
     ],
     "origin": "X",
     "date_basis": "X UTC",
     "date_source": "https://x.com/chetaslua/status/2135067930169917723",
     "rights_source": "https://x.com/en/tos",
     "credit": "@chetaslua",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "mascot"
   },
   {
     "id": "voyager",
@@ -823,7 +843,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "voyager"
   },
   {
     "id": "train",
@@ -870,7 +891,8 @@
     "date_source": "https://higgsfield.ai/guides/last-train",
     "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
     "credit": "Higgsfield",
-    "license_scope": "Guide and section 4.1 checked. No republication grant found."
+    "license_scope": "Guide and section 4.1 checked. No republication grant found.",
+    "project_id": "train"
   },
   {
     "id": "previs",
@@ -905,7 +927,8 @@
     "date_source": "https://x.com/ailker/status/2135170130032116132",
     "rights_source": "https://x.com/en/tos",
     "credit": "@ailker",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "previs"
   },
   {
     "id": "mask",
@@ -940,7 +963,8 @@
     "date_source": "https://x.com/adilinthewild/status/2135059854310199687",
     "rights_source": "https://x.com/en/tos",
     "credit": "@adilinthewild",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "mask"
   },
   {
     "id": "fire",
@@ -975,7 +999,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135038979842154564",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "fire"
   },
   {
     "id": "car",
@@ -1012,7 +1037,8 @@
     "date_source": "https://x.com/madmadhere/status/2135031647074656557",
     "rights_source": "https://x.com/en/tos",
     "credit": "@madmadhere",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "car"
   },
   {
     "id": "vfx",
@@ -1047,7 +1073,8 @@
     "date_source": "https://x.com/higgsfield_ai/status/2135082963113320539",
     "rights_source": "https://x.com/en/tos",
     "credit": "@higgsfield_ai",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "vfx"
   },
   {
     "id": "vase",
@@ -1082,7 +1109,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "vase"
   },
   {
     "id": "piano",
@@ -1123,7 +1151,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "piano"
   },
   {
     "id": "melody",
@@ -1158,7 +1187,8 @@
     "date_source": "https://x.com/thewahkeen/status/2135038111336034784",
     "rights_source": "https://x.com/en/tos",
     "credit": "@thewahkeen",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "melody"
   },
   {
     "id": "writing",
@@ -1193,7 +1223,8 @@
     "date_source": "https://x.com/aytyen/status/2135034141498601839",
     "rights_source": "https://x.com/en/tos",
     "credit": "@aytyen",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "writing"
   },
   {
     "id": "pool",
@@ -1228,7 +1259,8 @@
     "date_source": "https://x.com/axultan/status/2135051309011349710",
     "rights_source": "https://x.com/en/tos",
     "credit": "@axultan",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "pool"
   },
   {
     "id": "die",
@@ -1263,7 +1295,8 @@
     "date_source": "https://x.com/madmadhere/status/2135064571924885965",
     "rights_source": "https://x.com/en/tos",
     "credit": "@madmadhere",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "die"
   },
   {
     "id": "engine",
@@ -1296,8 +1329,8 @@
     "checked": "2026-12-22",
     "status": "work",
     "locator": [
-      "Start → Show details → Starting from scratch → Developer. Redactions remain throughout the interactive log.",
-      "点 Start → Show details → Starting from scratch → Developer。开发记录中含替换标记。"
+      "Select Start, then Show details. In the chapter “Starting from scratch”, find the Developer message. Some text is redacted.",
+      "依次点击 Start 和 Show details，在“Starting from scratch”章节查看 Developer 消息。部分文字已隐去。"
     ],
     "prompt_links": {},
     "origin": "OpenAI",
@@ -1305,7 +1338,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. Apache-2.0 applies to the repository code. The interactive prompt log is separate."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found. Apache-2.0 applies to the repository code. The interactive prompt log is separate.",
+    "project_id": "engine"
   },
   {
     "id": "visualizer",
@@ -1342,7 +1376,8 @@
     "date_source": "https://x.com/0xmts/status/2135055716415357356",
     "rights_source": "https://x.com/en/tos",
     "credit": "@0xmts",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "visualizer"
   },
   {
     "id": "core",
@@ -1377,7 +1412,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "core"
   },
   {
     "id": "laptop",
@@ -1412,7 +1448,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "laptop"
   },
   {
     "id": "kernels",
@@ -1447,7 +1484,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "kernels"
   },
   {
     "id": "throughput",
@@ -1482,7 +1520,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014448427565210",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": null
   },
   {
     "id": "cosmos",
@@ -1524,7 +1563,8 @@
     "date_source": "https://openai.com/index/gpt-ada-physics/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "G. Bruno De Luca, Eva Silverstein & Gonzalo Torroba",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "cosmos"
   },
   {
     "id": "lattice",
@@ -1561,7 +1601,8 @@
     "date_source": "https://openai.com/index/gpt-ada-physics/",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "Nathaniel Craig",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "lattice"
   },
   {
     "id": "poker",
@@ -1596,7 +1637,8 @@
     "date_source": "https://x.com/polynoamial/status/2135017304492564807",
     "rights_source": "https://x.com/en/tos",
     "credit": "@polynoamial",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "poker"
   },
   {
     "id": "language",
@@ -1631,7 +1673,8 @@
     "date_source": "https://x.com/ValsAI/status/2135061568677097765",
     "rights_source": "https://x.com/en/tos",
     "credit": "@ValsAI",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "language"
   },
   {
     "id": "compression",
@@ -1666,7 +1709,8 @@
     "date_source": "https://x.com/ValsAI/status/2135034561205776674",
     "rights_source": "https://x.com/en/tos",
     "credit": "@ValsAI",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": null
   },
   {
     "id": "subway",
@@ -1703,7 +1747,8 @@
     "date_source": "https://x.com/MadeByBasis/status/2135134629044666820",
     "rights_source": "https://x.com/en/tos",
     "credit": "@MadeByBasis",
-    "license_scope": "Author post checked. No media or prompt republication grant found."
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "subway"
   },
   {
     "id": "robot-pairs",
@@ -1740,7 +1785,8 @@
     "date_source": "https://x.com/OpenAI/status/2135014457265009092",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Publisher page and terms checked. No gallery reuse grant found."
+    "license_scope": "Publisher page and terms checked. No gallery reuse grant found.",
+    "project_id": "robot-pairs"
   },
   {
     "id": "ramp-00-2",
@@ -1773,7 +1819,7 @@
     "level": "00:2",
     "attempt": 1,
     "objective_sha256": "6346f5287c349b3711e7b203c8cc04f38aa6aba6a86f18ed3ed0f5880af70771",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -1787,7 +1833,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-3",
@@ -1820,7 +1867,7 @@
     "level": "00:3",
     "attempt": 4,
     "objective_sha256": "a9ab522303dffdfe3d06aac4ab335bf47eef96b4d0c7102127162ef079b57a29",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -1834,7 +1881,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-4",
@@ -1867,7 +1915,7 @@
     "level": "00:4",
     "attempt": 2,
     "objective_sha256": "618bd4afe820f64f228c9d91707614677406c2b6b16deae1d764ac08123455c6",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -1881,7 +1929,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-6",
@@ -1914,7 +1963,7 @@
     "level": "00:6",
     "attempt": 1,
     "objective_sha256": "cf7477c0880b8d0b8b0850ba5528da4731513d76ecad25d4cbe81339ddddd4ef",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -1928,7 +1977,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-9",
@@ -1961,7 +2011,7 @@
     "level": "00:9",
     "attempt": 1,
     "objective_sha256": "6ebf1df9922b6d6496d4c17b0195ae29db6511adb89803ef7004ae131d2169c4",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -1975,7 +2025,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-11",
@@ -2008,7 +2059,7 @@
     "level": "00:11",
     "attempt": 1,
     "objective_sha256": "0d525684f864518bbd012b1d2b82f2870d0aa59ab6b5c391cbcb6740c0b7d7b1",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2022,7 +2073,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-12",
@@ -2055,7 +2107,7 @@
     "level": "00:12",
     "attempt": 2,
     "objective_sha256": "78df98c21be76770a56fce9b6a98b4f866c4634d044a42d416dc4d4e4bf4ea51",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2069,7 +2121,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-13",
@@ -2102,7 +2155,7 @@
     "level": "00:13",
     "attempt": 1,
     "objective_sha256": "b95c8fe8d87f438bd68e51c133e0f55b94f49a27634497536c60ce5cfeffdff2",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2116,7 +2169,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-14",
@@ -2149,7 +2203,7 @@
     "level": "00:14",
     "attempt": 7,
     "objective_sha256": "1f609111ca0e867c4ebf51df524fdc1fa00031bab7f092a5d2372a417ed3bef9",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2163,7 +2217,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-15",
@@ -2196,7 +2251,7 @@
     "level": "00:15",
     "attempt": 2,
     "objective_sha256": "9f1c2ac41d9e7122f8284f0833648d51b780cb43620cd645fd72d2fb0c8d0833",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2210,7 +2265,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-22",
@@ -2243,7 +2299,7 @@
     "level": "00:22",
     "attempt": 1,
     "objective_sha256": "da013d3b97490c5158a122d2daad0824184ae6430c7a430ebe7e6a9aa1161d61",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2257,7 +2313,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-23",
@@ -2290,7 +2347,7 @@
     "level": "00:23",
     "attempt": 3,
     "objective_sha256": "2ed1b46e6a3dbd3f7b1f23318408c4af2c774f2822b6416b10902090592fc8bb",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2304,7 +2361,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-24",
@@ -2337,7 +2395,7 @@
     "level": "00:24",
     "attempt": 2,
     "objective_sha256": "c8bd601147f75cb9d7564807a3bf720782bd7009a153c20d0815377b623e08ef",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2351,7 +2409,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-27",
@@ -2384,7 +2443,7 @@
     "level": "00:27",
     "attempt": 1,
     "objective_sha256": "36f3e6ee1e2085534d8992e50fd43b3aa6cc81c60be383bab5f3811870acdb0d",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2398,7 +2457,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-30",
@@ -2431,7 +2491,7 @@
     "level": "00:30",
     "attempt": 4,
     "objective_sha256": "9424451e03c99e286eb7d8f029319eda6338c01eb053214597b9c3040982910d",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2445,7 +2505,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-31",
@@ -2478,7 +2539,7 @@
     "level": "00:31",
     "attempt": 1,
     "objective_sha256": "2b90ce7a9b787ede9cbb5e24c68d5eef555b4ff142fc278857f3d0e77293606d",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2492,7 +2553,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-33",
@@ -2525,7 +2587,7 @@
     "level": "00:33",
     "attempt": 4,
     "objective_sha256": "23169c65ad920ee827c6f2dbbc94842d346d2fa43438948479aed2e36c439750",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2539,7 +2601,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-34",
@@ -2572,7 +2635,7 @@
     "level": "00:34",
     "attempt": 3,
     "objective_sha256": "3c1547799b88efc70a70c5f47b7af432f3ed9692bd5c8a6c1966407d6014ee27",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2586,7 +2649,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-35",
@@ -2619,7 +2683,7 @@
     "level": "00:35",
     "attempt": 1,
     "objective_sha256": "3e2ab21c261494c137332076d9a5347ad1743a15fa3f0df3d454afa3b6f87966",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2633,7 +2697,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-42",
@@ -2666,7 +2731,7 @@
     "level": "00:42",
     "attempt": 1,
     "objective_sha256": "23141018e3e90f6b256001b77ba2beaa49feb895f60ba70687315eb072506dcb",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2680,7 +2745,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-44",
@@ -2713,7 +2779,7 @@
     "level": "00:44",
     "attempt": 8,
     "objective_sha256": "d301f88be38d0c3ab486b10247e301306be94bd3f685edfa2e1bf053226cb68c",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2727,7 +2793,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-50",
@@ -2760,7 +2827,7 @@
     "level": "00:50",
     "attempt": 2,
     "objective_sha256": "c939fe05ab5e60d1572afad7ae2c6a91fcf9fe5982c01cfc3d3d3b1d0bcdf76e",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2774,7 +2841,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-51",
@@ -2807,7 +2875,7 @@
     "level": "00:51",
     "attempt": 9,
     "objective_sha256": "845ce07a380503ba2b864bb8c0646f1c8e27b616ef4f1b6b177a0fcc90990ac4",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2821,7 +2889,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-54",
@@ -2854,7 +2923,7 @@
     "level": "00:54",
     "attempt": 3,
     "objective_sha256": "5c06414616c5cc2e064fdbf8e1942cdf855abec2dee875ec2bcb6dd39d80f361",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2868,7 +2937,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-56",
@@ -2901,7 +2971,7 @@
     "level": "00:56",
     "attempt": 2,
     "objective_sha256": "708c80f692f854e7348d9ebcb8c1966884c4d624c298f70ae9de23f8991132b7",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2915,7 +2985,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-61",
@@ -2948,7 +3019,7 @@
     "level": "00:61",
     "attempt": 3,
     "objective_sha256": "ea8f9e600c5fc680ff94aca12af8a3c6fce173aabd60a072bad47bce1b379654",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -2962,7 +3033,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-63",
@@ -2995,7 +3067,7 @@
     "level": "00:63",
     "attempt": 2,
     "objective_sha256": "e148737b463e9955aedb300c463f9a7afec09d4ef0dbf07366b923f3fc9b2a81",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3009,7 +3081,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-64",
@@ -3042,7 +3115,7 @@
     "level": "00:64",
     "attempt": 6,
     "objective_sha256": "a318adb87cbd91d5d445db8736efa71d84c047ba3c8f51a6eca3a50a5bb17d2a",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3056,7 +3129,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-65",
@@ -3089,7 +3163,7 @@
     "level": "00:65",
     "attempt": 3,
     "objective_sha256": "bf420a1f3a371c3accbc548922ed14906e88889ef3cae0a3879a246d6991d618",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3103,7 +3177,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-67",
@@ -3136,7 +3211,7 @@
     "level": "00:67",
     "attempt": 2,
     "objective_sha256": "d094a1bc7418447477235c217019885948fb942e3e3fefe2218ec040e27d3e8b",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3150,7 +3225,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-69",
@@ -3183,7 +3259,7 @@
     "level": "00:69",
     "attempt": 5,
     "objective_sha256": "2ec5bedab653066f3d5d9ae1e5663b200ba86adb4b9f668c71ecfea33d28d8b1",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3197,7 +3273,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-72",
@@ -3230,7 +3307,7 @@
     "level": "00:72",
     "attempt": 1,
     "objective_sha256": "80f196b2f30f88b75b994292fdeb7e5631c34a0e0ef7376311ce0c453ddcee50",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3244,7 +3321,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-73",
@@ -3277,7 +3355,7 @@
     "level": "00:73",
     "attempt": 1,
     "objective_sha256": "d27fcbdf5f0f72cbef224f5420a9f6696352e60280dc46ad9f3ae970b5f3b43f",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3291,7 +3369,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-74",
@@ -3324,7 +3403,7 @@
     "level": "00:74",
     "attempt": 1,
     "objective_sha256": "f981bc74ed8d894f152ec24e7e025ba89bfd08694311a5d4ce8d33f1819a820c",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3338,7 +3417,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-75",
@@ -3371,7 +3451,7 @@
     "level": "00:75",
     "attempt": 2,
     "objective_sha256": "42ad812ee9ccd7c6783339d2d46b010fdf31e5e981547f18a3b249a992b9527e",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3385,7 +3465,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-76",
@@ -3418,7 +3499,7 @@
     "level": "00:76",
     "attempt": 1,
     "objective_sha256": "cfd2b5cf3a5aa613ad3f42de2fae2ea970ee3e27fee221ea33c131c03fe7df52",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3432,7 +3513,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-00-78",
@@ -3465,7 +3547,7 @@
     "level": "00:78",
     "attempt": 4,
     "objective_sha256": "95d7b809292a6bbb50ad52cd10d887cf346cec497f48a37372218a61637c6d3b",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3479,7 +3561,8 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   },
   {
     "id": "ramp-05-1",
@@ -3502,8 +3585,8 @@
     "evidence": "Ramp Physics · 05:1 · Ada · high · winning attempt 9",
     "tools": "TypeScript / Rapier",
     "observation": [
-      "Watch when the rising basket triggers the glove.",
-      "留意升起的吊篮何时触动拳套。"
+      "The final goal is to knock down the bust with the crossbow.",
+      "最终目标是用弩击落半身像。"
     ],
     "preview": "interactive",
     "prompt": "none",
@@ -3512,7 +3595,7 @@
     "level": "05:1",
     "attempt": 9,
     "objective_sha256": "c6c2aad3662dcdbb74c1992c08980faf6429cfa76ecb0343643ea035041d77d7",
-    "status": "work",
+    "status": "benchmark_solution",
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
@@ -3526,6 +3609,7 @@
     "date_source": "https://x.com/RampLabs/status/2135080136710263126",
     "rights_source": "https://labs.ramp.com/physics#setup",
     "credit": "Anton Biryukov & Hunter Pruett (Ramp Labs)",
-    "license_scope": "No redistribution grant found on the study or replay."
+    "license_scope": "No redistribution grant found on the study or replay.",
+    "project_id": "ramp-physics"
   }
 ]

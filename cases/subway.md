@@ -34,7 +34,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[X UTC](https://x.com/MadeByBasis/status/2135134629044666820) · [授权依据](https://x.com/en/tos)
+[X UTC](https://x.com/MadeByBasis/status/2135134629044666820) · [权利核查来源](https://x.com/en/tos)
 
 [补充来源 1](https://x.com/MadeByBasis/status/2135134635260534829)
 

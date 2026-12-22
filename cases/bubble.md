@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · [原词可读](https://openai.com/index/next-generation-game-development/#d-characters)
 
-[Article date](https://openai.com/index/next-generation-game-development/) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Article date](https://openai.com/index/next-generation-game-development/) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 在相应章节选择 Bubble colony，再展开 Prompt。
 

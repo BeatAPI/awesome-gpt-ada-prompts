@@ -34,7 +34,7 @@ Nathaniel Craig 研究如何排除格点描述中多余的镜像粒子。论文�
 
 **提示词** · 未披露
 
-[Article date](https://openai.com/index/gpt-ada-physics/) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Article date](https://openai.com/index/gpt-ada-physics/) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 [补充来源 1](https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf#page=7)
 

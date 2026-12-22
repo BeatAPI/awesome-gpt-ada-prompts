@@ -34,7 +34,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[Article date](https://openai.com/index/next-generation-game-development/) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Article date](https://openai.com/index/next-generation-game-development/) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 [补充来源 1](https://x.com/OpenAI/status/2135014459173445999)
 

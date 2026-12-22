@@ -32,7 +32,7 @@ OpenAI 说明先调整提示词，再一次运行完成。成片本身不能证�
 
 **提示词** · 未披露
 
-[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 

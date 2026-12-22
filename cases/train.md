@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[Guide update](https://higgsfield.ai/guides/last-train) · [授权依据](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
+[Guide update](https://higgsfield.ai/guides/last-train) · [权利核查来源](https://higgsfield.ai/terms-of-use-agreement#terms-4-1)
 
 第 5 步 The full scene 1 prompt 是 Ada 写给 Anime Studio 的下游指令。导演给 Ada 的完整输入未披露。
 

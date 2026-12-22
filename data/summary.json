@@ -1,0 +1,22 @@
+{
+  "works_and_research_cases": 44,
+  "benchmark_projects": 1,
+  "level_solutions": 38,
+  "projects": {
+    "total": 45,
+    "full": 9,
+    "unique": 10,
+    "partial": 2,
+    "none": 34,
+    "copied": 0
+  },
+  "index_entries": {
+    "total": 82,
+    "full": 9,
+    "unique": 10,
+    "partial": 2,
+    "none": 71,
+    "copied": 0
+  },
+  "reports_excluded": 2
+}

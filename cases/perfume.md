@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · [原词可读](https://x.com/chetaslua/status/2135132693759508661)
 
-[X UTC](https://x.com/chetaslua/status/2135132693759508661) · [授权依据](https://x.com/en/tos)
+[X UTC](https://x.com/chetaslua/status/2135132693759508661) · [权利核查来源](https://x.com/en/tos)
 
 原帖中定位 Prompt 段落，文字由 Arena 测试者披露。
 

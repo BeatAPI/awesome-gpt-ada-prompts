@@ -34,7 +34,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[X UTC](https://x.com/0xmts/status/2135055716415357356) · [授权依据](https://x.com/en/tos)
+[X UTC](https://x.com/0xmts/status/2135055716415357356) · [权利核查来源](https://x.com/en/tos)
 
 [补充来源 1](https://voyager-javascript.openai.chatgpt.site/)
 

@@ -36,7 +36,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · [部分披露](https://openai.com/index/voyager/#robotics)
 
-[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [授权依据](https://openai.com/policies/terms-of-use/)
+[Launch UTC](https://x.com/OpenAI/status/2135014448427565210) · [权利核查来源](https://openai.com/policies/terms-of-use/)
 
 Robotics 章节钢琴视频，屏幕反馈见 00:10、00:20、00:26、00:35、00:44、00:59。
 

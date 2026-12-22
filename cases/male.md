@@ -32,7 +32,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 **提示词** · 未披露
 
-[X UTC](https://x.com/EpicVogel/status/2135074158677557334) · [授权依据](https://x.com/en/tos)
+[X UTC](https://x.com/EpicVogel/status/2135074158677557334) · [权利核查来源](https://x.com/en/tos)
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
