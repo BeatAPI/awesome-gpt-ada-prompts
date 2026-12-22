@@ -16,7 +16,7 @@ The breakdown pairs a fiery plume with its simulation view. Both views belong to
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Masked portrait](./mask.md#en) · [Car in a studio](./car.md#en)
+[Masked portrait](./mask.md#en) · [Tokyo Night](./car.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[面罩人物动画](./mask.md#zh) · [棚拍汽车动效](./car.md#zh)
+[面罩人物动画](./mask.md#zh) · [东京之夜](./car.md#zh)

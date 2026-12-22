@@ -1,21 +1,21 @@
 {
-  "works_and_research_cases": 44,
+  "works_and_research_cases": 47,
   "benchmark_projects": 1,
   "level_solutions": 38,
   "projects": {
-    "total": 45,
-    "full": 9,
-    "unique": 10,
-    "partial": 2,
-    "none": 34,
+    "total": 48,
+    "full": 11,
+    "unique": 13,
+    "partial": 4,
+    "none": 33,
     "copied": 0
   },
   "index_entries": {
-    "total": 82,
-    "full": 9,
-    "unique": 10,
-    "partial": 2,
-    "none": 71,
+    "total": 85,
+    "full": 11,
+    "unique": 13,
+    "partial": 4,
+    "none": 70,
     "copied": 0
   },
   "reports_excluded": 2

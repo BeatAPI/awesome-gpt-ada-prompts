@@ -49,6 +49,11 @@ for row in rows:
         assert all(urlsplit(link).hostname == sources[row["origin"]] for link in row["prompt_links"].values())
         if row["origin"] == "X":
             assert row["prompt_source"].split("/")[3] == row["author"].lstrip("@")
+        elif row["origin"] == "Higgsfield":
+            assert row["id"] == "car" and row["source"] == "https://higgsfield.ai/guides/tokyo-night"
+            assert row["prompt_links"] == {key: row["source"] + "#guide-step-" + step
+                                           for key, step in (("drift","4"), ("render","7"))}
+            assert len(set(row['prompt_sha256'].values())) == 2
         else:
             assert row["origin"] == "OpenAI"
             expected = {"model":"d-characters", "motion":"animations", "effect":"visual-effects"}
@@ -56,6 +61,14 @@ for row in rows:
                 assert link == row["source"].split("#")[0]+"#"+expected[kind]
     if row["status"] == "report_only":
         assert row["prompt"] == "none" and not row.get("level")
+    if row['id'] in ('east-reach', 'riptide'):
+        assert row['prompt'] == 'partial' and row['origin'] == 'Higgsfield'
+        assert row['source'] == 'https://higgsfield.ai/guides/' + row['id']
+        end = 10 if row['id'] == 'riptide' else 9
+        assert row['guide_sections'] == [row['source'] + '#guide-step-' + str(i) for i in range(3, end + 1)]
+        assert row['prompt_source'] == row['guide_sections'][0]
+    else:
+        assert 'guide_sections' not in row
     if row.get("downstream"):
         assert row["prompt"] == "none" and not row["prompt_links"]
     if row['prompt'] != 'none':
@@ -64,7 +77,7 @@ for row in rows:
     assert urlsplit(row['rights_source']).hostname == sources[row['origin']]
     source = row['source']
     for link in [source, row['date_source'], row['rights_source'], *row['related'],
-                 *row['prompt_links'].values(), *row.get('downstream',[]), row['prompt_source'] or source]:
+                 *row['prompt_links'].values(), *row.get('downstream',[]), *row.get('guide_sections',[]), row['prompt_source'] or source]:
         u = urlsplit(link)
         assert u.scheme == 'https' and u.hostname and not u.username
         if u.query:
@@ -144,7 +157,7 @@ def source_notes():
     template = (ROOT/'scripts/sources.md.in').read_text(encoding='utf8')
     return template.replace('{{COUNTS}}', counts).replace('{{TABLE}}','\n'.join(lines))
 
-prompt_names = {'model':['Model','建模'],'motion':['Motion','动画'],'effect':['Effect','特效'],'post':['Post','原帖'],'reply':['Author reply','作者回复']}
+prompt_names = {'drift':['Final drift','漂移调整'],'render':['Re-render','重新渲染'],'model':['Model','建模'],'motion':['Motion','动画'],'effect':['Effect','特效'],'post':['Post','原帖'],'reply':['Author reply','作者回复']}
 
 def documents(lang):
     def tr(en, zh):
@@ -215,6 +228,11 @@ def detail(i):
         parts.append(f'[{row["date_basis"]}]({row["date_source"]}) · [{tr("Rights check","权利核查来源")}]({row["rights_source"]})')
         if row.get('locator'):
             parts.append(row['locator'][lang])
+        if row.get('guide_sections'):
+            stage = tr('Stage','阶段') if row['id']=='riptide' else tr('Step','步骤')
+            offset = 1 if row['id']=='riptide' else 2
+            parts.append(tr('Guide excerpts','指南片段')+' · '+' · '.join(
+                f'[{stage} {int(url.rsplit("-",1)[1])-offset}]({url})' for url in row['guide_sections']))
         if row.get('downstream'):
             parts.append(tr('Downstream tools only','仅下游工具')+' · '+' · '.join(
                 f'[{tr("Step","步骤")} {int(url.rsplit("-",1)[1])-1}]({url})' for url in row['downstream']))

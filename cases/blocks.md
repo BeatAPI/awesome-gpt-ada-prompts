@@ -16,7 +16,7 @@ Look at the block geometry beneath the trees as the player moves through the ope
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Anime to playable city](./anime.md#en) · [Galaxy to atom](./zoom.md#en)
+[RIPTIDE](./riptide.md#en) · [Moths at the porch light](./porch.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[从动画到可玩城市](./anime.md#zh) · [从星系到原子](./zoom.md#zh)
+[RIPTIDE · 毛绒搭档](./riptide.md#zh) · [门廊灯下的飞蛾](./porch.md#zh)

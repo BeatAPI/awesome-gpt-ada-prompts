@@ -16,7 +16,7 @@ A previously generated anime supplied the reference for a playable city. Follow 
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Street chase](./chase.md#en) · [Block world](./blocks.md#en)
+[Street chase](./chase.md#en) · [RIPTIDE](./riptide.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[街头追逐](./chase.md#zh) · [方块世界](./blocks.md#zh)
+[街头追逐](./chase.md#zh) · [RIPTIDE · 毛绒搭档](./riptide.md#zh)

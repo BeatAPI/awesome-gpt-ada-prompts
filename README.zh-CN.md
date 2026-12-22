@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**44 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 45 个项目，9 件可在[原出处查看完整提示词](#prompts)（去重后 10 条），2 件部分披露，34 件无原词。仓内复制 0 条。
+**47 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 48 个项目，11 件可在[原出处查看完整提示词](#prompts)（去重后 13 条），4 件部分披露，33 件无原词。仓内复制 0 条。
 
 GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。
 
@@ -24,6 +24,8 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 [空中守卫](./cases/guardian.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
 
+[门廊灯下的飞蛾](./cases/porch.md#zh) · [原帖](https://x.com/chetaslua/status/2135287260526588021)
+
 [从星系到原子](./cases/zoom.md#zh) · [原帖](https://x.com/chetaslua/status/2135263001825648795)
 
 [香水瓶色散](./cases/perfume.md#zh) · [原帖](https://x.com/chetaslua/status/2135132693759508661)
@@ -33,6 +35,8 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 [针织运动鞋](./cases/shoe.md#zh) · [原帖](https://x.com/chetaslua/status/2135152253741011212)
 
 [绿色绒毛角色](./cases/mascot.md#zh) · [主帖](https://x.com/chetaslua/status/2135067930169917723) · [作者回复](https://x.com/chetaslua/status/2135067933361701347)
+
+[东京之夜](./cases/car.md#zh) · [漂移调整](https://higgsfield.ai/guides/tokyo-night#guide-step-4) · [重新渲染](https://higgsfield.ai/guides/tokyo-night#guide-step-7)
 
 在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。
 
@@ -63,6 +67,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [Bite Size Town](./cases/bite.md#zh) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | 未披露 |
 | [街头追逐](./cases/chase.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135044268607815852) | 未披露 |
 | [从动画到可玩城市](./cases/anime.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | 未披露 |
+| [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | [Higgsfield](https://higgsfield.ai/guides/riptide) | 部分披露 |
 | [方块世界](./cases/blocks.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | 未披露 |
 
 <a id="film"></a>
@@ -71,6 +76,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 | 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
+| [门廊灯下的飞蛾](./cases/porch.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | 原词可读 |
 | [从星系到原子](./cases/zoom.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | 原词可读 |
 | [香水瓶色散](./cases/perfume.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | 原词可读 |
 | [Lumen 界面广告](./cases/lumen.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135127999599333641) | 原词可读 |
@@ -78,10 +84,11 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [绿色绒毛角色](./cases/mascot.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | 原词可读 |
 | [Voyager 发布短片](./cases/voyager.md#zh) | [OpenAI](https://openai.com/index/voyager/) | 未披露 |
 | [末班车](./cases/train.md#zh) | [Higgsfield](https://higgsfield.ai/guides/last-train) | 未披露 |
+| [East Reach · 桥上对决](./cases/east-reach.md#zh) | [Higgsfield](https://higgsfield.ai/guides/east-reach) | 部分披露 |
 | [十二机位预演](./cases/previs.md#zh) | [@ailker](https://x.com/ailker/status/2135170130032116132) | 未披露 |
 | [面罩人物动画](./cases/mask.md#zh) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | 未披露 |
 | [火焰与烟雾](./cases/fire.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | 未披露 |
-| [棚拍汽车动效](./cases/car.md#zh) | [@madmadhere](https://x.com/madmadhere/status/2135031647074656557) | 未披露 |
+| [东京之夜](./cases/car.md#zh) | [VANSY · Higgsfield](https://higgsfield.ai/guides/tokyo-night) | 原词可读 |
 | [天空特效镜头](./cases/vfx.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135082963113320539) | 未披露 |
 
 <a id="motion"></a>
@@ -126,7 +133,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 物理关卡布局
 
-[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 82 个索引项，其中 71 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
+[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 85 个索引项，其中 70 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
 
 | 关卡解法 | 原始出处 | 提示词 |
 |---|---|---|

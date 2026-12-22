@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**44 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 45 projects, 9 have [full prompts at source](#prompts) (10 distinct texts), 2 have excerpts and 34 lack verified prompt text. 0 prompts are reproduced here.
+**47 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 48 projects, 11 have [full prompts at source](#prompts) (13 distinct texts), 4 have excerpts and 33 lack verified prompt text. 0 prompts are reproduced here.
 
 GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
 
@@ -24,6 +24,8 @@ The cover visualizes file sizes in jillclimb. Open the source links for original
 
 [Air guardian](./cases/guardian.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
 
+[Moths at the porch light](./cases/porch.md#en) · [Post](https://x.com/chetaslua/status/2135287260526588021)
+
 [Galaxy to atom](./cases/zoom.md#en) · [Post](https://x.com/chetaslua/status/2135263001825648795)
 
 [Prismatic perfume](./cases/perfume.md#en) · [Post](https://x.com/chetaslua/status/2135132693759508661)
@@ -33,6 +35,8 @@ The cover visualizes file sizes in jillclimb. Open the source links for original
 [Knitted sneaker](./cases/shoe.md#en) · [Post](https://x.com/chetaslua/status/2135152253741011212)
 
 [Fuzzy green mascot](./cases/mascot.md#en) · [Main post](https://x.com/chetaslua/status/2135067930169917723) · [Author reply](https://x.com/chetaslua/status/2135067933361701347)
+
+[Tokyo Night](./cases/car.md#en) · [Final drift](https://higgsfield.ai/guides/tokyo-night#guide-step-4) · [Re-render](https://higgsfield.ai/guides/tokyo-night#guide-step-7)
 
 Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.
 
@@ -63,6 +67,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 | [Bite Size Town](./cases/bite.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | Undisclosed |
 | [Street chase](./cases/chase.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135044268607815852) | Undisclosed |
 | [Anime to playable city](./cases/anime.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | Undisclosed |
+| [RIPTIDE](./cases/riptide.md#en) | [Higgsfield](https://higgsfield.ai/guides/riptide) | Partial |
 | [Block world](./cases/blocks.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | Undisclosed |
 
 <a id="film"></a>
@@ -71,6 +76,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 | Work or study | Original | Prompt |
 |---|---|---|
+| [Moths at the porch light](./cases/porch.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | Prompt at source |
 | [Galaxy to atom](./cases/zoom.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | Prompt at source |
 | [Prismatic perfume](./cases/perfume.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | Prompt at source |
 | [Lumen interface spot](./cases/lumen.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135127999599333641) | Prompt at source |
@@ -78,10 +84,11 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 | [Fuzzy green mascot](./cases/mascot.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | Prompt at source |
 | [Voyager launch film](./cases/voyager.md#en) | [OpenAI](https://openai.com/index/voyager/) | Undisclosed |
 | [Last Train](./cases/train.md#en) | [Higgsfield](https://higgsfield.ai/guides/last-train) | Undisclosed |
+| [East Reach](./cases/east-reach.md#en) | [Higgsfield](https://higgsfield.ai/guides/east-reach) | Partial |
 | [Twelve-angle previs](./cases/previs.md#en) | [@ailker](https://x.com/ailker/status/2135170130032116132) | Undisclosed |
 | [Masked portrait](./cases/mask.md#en) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | Undisclosed |
 | [Fire and smoke](./cases/fire.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | Undisclosed |
-| [Car in a studio](./cases/car.md#en) | [@madmadhere](https://x.com/madmadhere/status/2135031647074656557) | Undisclosed |
+| [Tokyo Night](./cases/car.md#en) | [VANSY · Higgsfield](https://higgsfield.ai/guides/tokyo-night) | Prompt at source |
 | [Sky effects shot](./cases/vfx.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135082963113320539) | Undisclosed |
 
 <a id="motion"></a>
@@ -126,7 +133,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Physics layouts
 
-The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 82 index entries across this catalog, 71 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
+The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 85 index entries across this catalog, 70 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
 
 | Level solution | Original | Prompt |
 |---|---|---|

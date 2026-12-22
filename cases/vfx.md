@@ -16,7 +16,7 @@ The team reports three iterations on this 4K shot. Only the final production cou
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Car in a studio](./car.md#en) · [Vase recovery](./vase.md#en)
+[Tokyo Night](./car.md#en) · [Vase recovery](./vase.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[棚拍汽车动效](./car.md#zh) · [双臂取花瓶](./vase.md#zh)
+[东京之夜](./car.md#zh) · [双臂取花瓶](./vase.md#zh)

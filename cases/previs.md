@@ -16,7 +16,7 @@ The author turned a reference video into a Blender previs, then passed twelve ca
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Last Train](./train.md#en) · [Masked portrait](./mask.md#en)
+[East Reach](./east-reach.md#en) · [Masked portrait](./mask.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[末班车](./train.md#zh) · [面罩人物动画](./mask.md#zh)
+[East Reach · 桥上对决](./east-reach.md#zh) · [面罩人物动画](./mask.md#zh)

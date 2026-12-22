@@ -20,7 +20,7 @@ Downstream tools only · [Step 2](https://higgsfield.ai/guides/last-train#guide-
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Voyager launch film](./voyager.md#en) · [Twelve-angle previs](./previs.md#en)
+[Voyager launch film](./voyager.md#en) · [East Reach](./east-reach.md#en)
 
 <a id="zh"></a>
 
@@ -44,4 +44,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[Voyager 发布短片](./voyager.md#zh) · [十二机位预演](./previs.md#zh)
+[Voyager 发布短片](./voyager.md#zh) · [East Reach · 桥上对决](./east-reach.md#zh)

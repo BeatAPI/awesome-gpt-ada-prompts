@@ -20,7 +20,7 @@ Published task text · [Post](https://x.com/chetaslua/status/2135263001825648795
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Block world](./blocks.md#en) · [Prismatic perfume](./perfume.md#en)
+[Moths at the porch light](./porch.md#en) · [Prismatic perfume](./perfume.md#en)
 
 <a id="zh"></a>
 
@@ -44,4 +44,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[方块世界](./blocks.md#zh) · [香水瓶色散](./perfume.md#zh)
+[门廊灯下的飞蛾](./porch.md#zh) · [香水瓶色散](./perfume.md#zh)

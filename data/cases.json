@@ -555,6 +555,56 @@
     "project_id": "anime"
   },
   {
+    "id": "riptide",
+    "category": "play",
+    "title": [
+      "RIPTIDE",
+      "RIPTIDE · 毛绒搭档"
+    ],
+    "author": "Higgsfield",
+    "date": "2026-12-22",
+    "source": "https://higgsfield.ai/guides/riptide",
+    "related": [],
+    "discovery": "Higgsfield Code to Video board → production guide",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · Higgsfield · RIPTIDE · production guide introduction",
+    "tools": "Unreal Engine 5.9 / Blender / Higgsfield",
+    "observation": [
+      "Switch between two plush heroes in a flooded forest. GPT-Ada wrote and tested the game code. The guide shows how the developers made fights repeatable for capture.",
+      "两名毛绒主角在积水的森林中轮换作战。GPT-Ada 编写并测试游戏代码，指南展示开发者如何让战斗过程可以重复录制。"
+    ],
+    "preview": "media",
+    "prompt": "partial",
+    "prompt_source": "https://higgsfield.ai/guides/riptide#guide-step-3",
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "status": "work",
+    "locator": [
+      "Start at stage 2 with the game brief. Stage 4 includes gameplay footage. The guide mixes coding instructions, tool prompts and fields for the reader to fill in. The exact inputs to Ada are unverified.",
+      "从第 2 阶段查看游戏需求，第 4 阶段可看实机片段。指南包含编程助手指令、下游工具提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。"
+    ],
+    "prompt_links": {},
+    "origin": "Higgsfield",
+    "date_basis": "Guide update",
+    "date_source": "https://higgsfield.ai/guides/riptide",
+    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "credit": "Higgsfield",
+    "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
+    "project_id": "riptide",
+    "guide_sections": [
+      "https://higgsfield.ai/guides/riptide#guide-step-3",
+      "https://higgsfield.ai/guides/riptide#guide-step-4",
+      "https://higgsfield.ai/guides/riptide#guide-step-5",
+      "https://higgsfield.ai/guides/riptide#guide-step-6",
+      "https://higgsfield.ai/guides/riptide#guide-step-7",
+      "https://higgsfield.ai/guides/riptide#guide-step-8",
+      "https://higgsfield.ai/guides/riptide#guide-step-9",
+      "https://higgsfield.ai/guides/riptide#guide-step-10"
+    ]
+  },
+  {
     "id": "blocks",
     "category": "play",
     "title": [
@@ -589,6 +639,50 @@
     "credit": "@higgsfield_ai",
     "license_scope": "Author post checked. No media or prompt republication grant found.",
     "project_id": "blocks"
+  },
+  {
+    "id": "porch",
+    "category": "film",
+    "title": [
+      "Moths at the porch light",
+      "门廊灯下的飞蛾"
+    ],
+    "author": "@chetaslua",
+    "date": "2026-12-22",
+    "source": "https://x.com/chetaslua/status/2135287260526588021",
+    "related": [],
+    "discovery": "X author search and media search",
+    "model": "GPT-Ada",
+    "evidence": "X · @chetaslua · GPT Ada · 2135287260526588021 · Upper panel labeled GPT Ada",
+    "tools": "Higgsfield Arena / code",
+    "observation": [
+      "Follow the top panel of the 19-second comparison. Moths circle a porch lamp as the view cuts between the door, close-ups of wings and bold lettering. The lower panel shows Opus 5.6.",
+      "看这段 19 秒对比视频的上半屏。飞蛾围绕门廊灯飞舞，镜头在门口、翅膀特写和大字之间切换。下半屏是 Opus 5.6 的结果。"
+    ],
+    "preview": "media",
+    "prompt": "full",
+    "prompt_source": "https://x.com/chetaslua/status/2135287260526588021",
+    "prompt_sha256": {
+      "post": "c018c9ff8913731b97172cfa49640d3853a3675df1c9f91e09aa89fe1fb8925b"
+    },
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "status": "work",
+    "prompt_links": {
+      "post": "https://x.com/chetaslua/status/2135287260526588021"
+    },
+    "locator": [
+      "Read the final paragraph after “Prompt on higgsfield arena” in the main post. The tester supplied the wording.",
+      "在主帖末段找到“Prompt on higgsfield arena”，其后是测试者披露的原词。"
+    ],
+    "origin": "X",
+    "date_basis": "X UTC",
+    "date_source": "https://x.com/chetaslua/status/2135287260526588021",
+    "rights_source": "https://x.com/en/tos",
+    "credit": "@chetaslua",
+    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "project_id": "porch"
   },
   {
     "id": "zoom",
@@ -895,6 +989,55 @@
     "project_id": "train"
   },
   {
+    "id": "east-reach",
+    "category": "film",
+    "title": [
+      "East Reach",
+      "East Reach · 桥上对决"
+    ],
+    "author": "Higgsfield",
+    "date": "2026-12-22",
+    "source": "https://higgsfield.ai/guides/east-reach",
+    "related": [],
+    "discovery": "Higgsfield Code to Video board → production guide",
+    "model": "GPT-Ada",
+    "evidence": "GPT-Ada · Higgsfield · East Reach · production guide introduction",
+    "tools": "Codex / Blender / Houdini Karma / Higgsfield GPU",
+    "observation": [
+      "A hooded robot and a horned creature fight across a suspension bridge. The guide shows how the team aligned the debris and dust with each impact.",
+      "戴兜帽的机器人与长角巨兽在悬索桥上交手。指南展示团队如何让碎屑与烟尘在碰撞瞬间出现。"
+    ],
+    "preview": "media",
+    "prompt": "partial",
+    "prompt_source": "https://higgsfield.ai/guides/east-reach#guide-step-3",
+    "prompt_sha256": {},
+    "rights": "link-only",
+    "copied_prompts": [],
+    "checked": "2026-12-22",
+    "status": "work",
+    "locator": [
+      "The guide includes reference analysis, motion notes, impact effects and render planning. Some instructions use placeholders for file paths and frame numbers. We could not verify the complete wording against the production chat.",
+      "指南披露参考拆解、动作批注、碰撞特效与渲染安排。部分指令用占位符替代文件路径和帧号，未能逐字对照完整制作对话。"
+    ],
+    "prompt_links": {},
+    "origin": "Higgsfield",
+    "date_basis": "Guide update",
+    "date_source": "https://higgsfield.ai/guides/east-reach",
+    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "credit": "Higgsfield",
+    "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
+    "project_id": "east-reach",
+    "guide_sections": [
+      "https://higgsfield.ai/guides/east-reach#guide-step-3",
+      "https://higgsfield.ai/guides/east-reach#guide-step-4",
+      "https://higgsfield.ai/guides/east-reach#guide-step-5",
+      "https://higgsfield.ai/guides/east-reach#guide-step-6",
+      "https://higgsfield.ai/guides/east-reach#guide-step-7",
+      "https://higgsfield.ai/guides/east-reach#guide-step-8",
+      "https://higgsfield.ai/guides/east-reach#guide-step-9"
+    ]
+  },
+  {
     "id": "previs",
     "category": "film",
     "title": [
@@ -1006,38 +1149,49 @@
     "id": "car",
     "category": "film",
     "title": [
-      "Car in a studio",
-      "棚拍汽车动效"
+      "Tokyo Night",
+      "东京之夜"
     ],
-    "author": "@madmadhere",
-    "date": "2026-12-21",
-    "source": "https://x.com/madmadhere/status/2135031647074656557",
+    "author": "VANSY · Higgsfield",
+    "date": "2026-12-22",
+    "source": "https://higgsfield.ai/guides/tokyo-night",
     "related": [
+      "https://x.com/madmadhere/status/2135031647074656557",
       "https://x.com/higgsfield_ai/status/2135078799570333973"
     ],
-    "discovery": "X via public index",
+    "discovery": "Higgsfield Code to Video board → production guide",
     "model": "GPT-Ada",
-    "evidence": "X · @madmadhere · GPT-Ada · 2135031647074656557 · Car in a studio",
-    "tools": "Blender / Houdini / Unreal Engine / Higgsfield GPU",
+    "evidence": "GPT-Ada · Higgsfield · Tokyo Night · production guide introduction",
+    "tools": "Codex / Houdini / Unreal Engine / Higgsfield GPU",
     "observation": [
-      "The artist describes how modeling, scene assembly and rendering were split between tools. The matching car sequence is grouped here.",
-      "作者说明建模、场景组装与渲染分别使用哪些工具。相似的汽车片段归在此处。"
+      "The purple coupe crashes through a wall and drifts under neon signs. Compare the finished chase with the gray geometry in the guide. The two linked posts show the same 22-second sequence.",
+      "紫色跑车撞破墙壁，在霓虹招牌前漂移。可在指南中拖动滑块，对照成片与灰模。两条补充帖展示的是同一段 22 秒的追车镜头。"
     ],
     "preview": "media",
-    "prompt": "none",
-    "prompt_source": null,
-    "prompt_sha256": {},
+    "prompt": "full",
+    "prompt_source": "https://higgsfield.ai/guides/tokyo-night#guide-step-4",
+    "prompt_sha256": {
+      "drift": "8a5a1d6fa7da0b7ac60b5934346b4ab44043b9d46003954de12e8bd47cf2db64",
+      "render": "7e159ef2b081d0886d815d18296bbad541ec416dd2711c6af1333588411e1774"
+    },
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
-    "prompt_links": {},
-    "origin": "X",
-    "date_basis": "X UTC",
-    "date_source": "https://x.com/madmadhere/status/2135031647074656557",
-    "rights_source": "https://x.com/en/tos",
-    "credit": "@madmadhere",
-    "license_scope": "Author post checked. No media or prompt republication grant found.",
+    "locator": [
+      "In steps 4 and 7, expand the first prompt marked “Original production prompt”. VANSY used these two instructions for the final drift and the new render. The six-second tutorial exercises are excluded.",
+      "在第 4、7 步分别展开标有“Original production prompt”的第一段，查看 VANSY 实际使用的漂移调整和重新渲染指令。六秒练习示例未计入。"
+    ],
+    "prompt_links": {
+      "drift": "https://higgsfield.ai/guides/tokyo-night#guide-step-4",
+      "render": "https://higgsfield.ai/guides/tokyo-night#guide-step-7"
+    },
+    "origin": "Higgsfield",
+    "date_basis": "Guide update",
+    "date_source": "https://higgsfield.ai/guides/tokyo-night",
+    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "credit": "VANSY · Higgsfield",
+    "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
     "project_id": "car"
   },
   {

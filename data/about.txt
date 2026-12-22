@@ -1,1 +1,1 @@
-GPT-Ada prompts by BeatAPI. 44 works and research cases + 1 Ramp benchmark with 38 level solutions. 45 projects, 82 index entries. 9 projects with 10 distinct full prompts at source, 2 partial, 34 projects without prompts (71 entries), 0 copied. Invitation-only preview. No BeatAPI access.
+GPT-Ada prompts by BeatAPI. 47 works and research cases + 1 Ramp benchmark with 38 level solutions. 48 projects, 85 index entries. 11 projects with 13 distinct full prompts at source, 4 partial, 33 projects without prompts (70 entries), 0 copied. Invitation-only preview. No BeatAPI access.
