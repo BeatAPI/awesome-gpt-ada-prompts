@@ -656,8 +656,8 @@
     "evidence": "X · @ishaan_mittal_ · GPT-Ada · 2136363174714896833 · Game code and physics",
     "tools": "Game physics / Blender",
     "observation": [
-      "Follow the pack into the first bend and compare the speed display with the overhead view. The developer credits GPT-Ada with the game code and physics, and Opus 5.6 with the artwork, website, mobile controls and testing.",
-      "看车群入弯时的速度变化，再对照俯视镜头里的相对位置。开发者说明，GPT-Ada 负责游戏代码和物理，Opus 5.6 负责美术、网站、手机操控和测试。"
+      "Follow the pack into the first bend and compare the speed display with the overhead view. The developer credits GPT-Ada with the game code and physics, and Opus 5.6 with the artwork, website, mobile controls and testing. Separate models supplied scene and sound assets.",
+      "看车群入弯时的速度变化，再对照俯视镜头里的相对位置。开发者说明，GPT-Ada 负责游戏代码和物理，Opus 5.6 负责美术、网站、手机操控和测试。场景和声音素材另用了其他模型。"
     ],
     "preview": "media",
     "prompt": "none",
@@ -726,7 +726,7 @@
     "discovery": "X author post",
     "model": "GPT-Ada",
     "evidence": "X · @egebese · GPT-Ada · 2135866201062649914 · Developer credits GPT-Ada through Voyager",
-    "tools": "OpenAI Voyager / Blender / Unreal Engine",
+    "tools": "OpenAI Voyager / Blender / Unreal Engine / MCP tools",
     "observation": [
       "Compare the castle painting with the combat footage. Watch the red circles on the floor signal where an attack will land. The developer used GPT-Ada on the project, Blender for models and rigs, and Unreal Engine for combat and cinematics.",
       "把城堡原画和战斗画面对照起来，观察地面的红圈如何预告攻击范围。开发者使用 GPT-Ada 参与制作，用 Blender 建模和绑定，用虚幻引擎实现战斗与过场动画。"
@@ -762,7 +762,7 @@
     "discovery": "X author post",
     "model": "GPT-Ada",
     "evidence": "X · @ailker · GPT-Ada · 2135801733833965569 · Tactical simulation built with GPT-Ada",
-    "tools": "OpenAI Voyager / 3D simulation",
+    "tools": "OpenAI Voyager / 3D simulation / MCP tools",
     "observation": [
       "Follow the ball from the overhead view down to the players on the pitch. The developer used GPT-Ada to explore alternative plays in Hull City versus Tottenham. The clip includes a breakdown of the player models.",
       "从俯视镜头切到球员身旁，追踪球的走向。作者用 GPT-Ada 参与搭建模拟器，推演赫尔城对热刺比赛里的其他打法。视频后半段还拆解了球员模型。"
@@ -804,21 +804,49 @@
       "打开“Making a scene your own”，比较不同天气和角色身高下 Salt 走向 Bell 的画面。OpenAI 说明团队让 GPT-Ada 把恐龙改成矮一些的三角龙。全部变体合计一个项目。"
     ],
     "preview": "media",
-    "prompt": "none",
-    "prompt_source": null,
-    "prompt_sha256": {},
+    "prompt": "full",
+    "prompt_source": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+    "prompt_sha256": {
+      "edit-01": "9e2e65ca0fe1613b4e9cceb55e1e4dbd28a0b4625817315a4f3af828544f769f",
+      "edit-02": "e37ba84ab97a27b79a94bf55fd4bda1dbc144449c18815c01565313642ac7c2e",
+      "edit-03": "300f0a8dcd5518074624319de437ec95f8c9ddfa8e16ece70ba95d60d687aae8",
+      "edit-04": "2b3a1cd840256605b892f064b118366f5f36260ba8449954c2bf89c916aa50d0",
+      "edit-05": "47610da2f47e0c8409ee90584366806de8a63f5b6aced2daf2df023dfa630173",
+      "edit-06": "e2b0e901fc760de80694f3e41d5cbd9f7e2650232cf30328f937afe67615fc80",
+      "edit-07": "bfc6528e4dccb3d92651de65e23294da9d53dda6fa3dd979b44e0fb979bdf5ec",
+      "edit-08": "185cc2c7f4316590aa8aa4c385ebc8daf52e2832078a616cba26642be682e578",
+      "edit-09": "5a8a5402afa0a4f38ccaedb28569ef15bb6f3488c903ded0a5c20815eddd520c",
+      "edit-10": "32c03f2c0348ed7f0316b13d3ad95ff8489ca8987f54bf7191b8be71a6456daf",
+      "edit-11": "4524e168b4eaea15c4d7460bfe7db5ba5b2c1cf4f341d5f0b86ef13cc773a1a3"
+    },
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
-    "prompt_links": {},
+    "prompt_links": {
+      "edit-01": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-02": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-03": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-04": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-05": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-06": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-07": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-08": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-09": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-10": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "edit-11": "https://openai.com/index/animating-worlds/#making-a-scene-your-own"
+    },
     "origin": "OpenAI",
     "date_basis": "X UTC",
     "date_source": "https://x.com/OpenAI/status/2135793096214683828",
     "rights_source": "https://openai.com/policies/terms-of-use/",
     "credit": "OpenAI",
-    "license_scope": "Study and author post checked. No permission to reuse the film or stills identified.",
-    "project_id": "salt-and-bell"
+    "license_scope": "Study and author post checked. No permission to reproduce the prompts, film or stills identified.",
+    "project_id": "salt-and-bell",
+    "locator": [
+      "In “The Carry,” step through edits 01–11 for the published follow-up prompts. The original scene prompt and session log are unavailable.",
+      "在《The Carry》中切换第 01–11 步，逐条查看公开的后续编辑指令。初始场景的完整提示词和会话日志未公开。"
+    ]
   },
   {
     "id": "porch",

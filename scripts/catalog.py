@@ -54,6 +54,11 @@ for row in rows:
             assert row["prompt_links"] == {key: row["source"] + "#guide-step-" + step
                                            for key, step in (("drift","4"), ("render","7"))}
             assert len(set(row['prompt_sha256'].values())) == 2
+        elif row["id"] == "salt-and-bell":
+            assert row["origin"] == "OpenAI"
+            assert row["source"] == "https://openai.com/index/animating-worlds/#making-a-scene-your-own"
+            assert row["prompt_links"] == {f"edit-{i:02}": row["source"] for i in range(1,12)}
+            assert len(set(row["prompt_sha256"].values())) == 11
         else:
             assert row["origin"] == "OpenAI"
             expected = {"model":"d-characters", "motion":"animations", "effect":"visual-effects"}
@@ -159,6 +164,12 @@ def source_notes():
 
 prompt_names = {'drift':['Final drift','漂移调整'],'render':['Re-render','重新渲染'],'model':['Model','建模'],'motion':['Motion','动画'],'effect':['Effect','特效'],'post':['Post','原帖'],'reply':['Author reply','作者回复']}
 
+def prompt_refs(row, lang):
+    if row["id"] == "salt-and-bell":
+        label = ["11 follow-up prompts", "11 条后续编辑指令"][lang]
+        return [f'[{label}]({row["prompt_source"]})']
+    return [f'[{prompt_names[k][lang]}]({u})' for k,u in row["prompt_links"].items()]
+
 def documents(lang):
     def tr(en, zh):
         return zh if lang else en
@@ -183,8 +194,7 @@ def documents(lang):
     for r in works:
         if r['prompt'] == 'full':
             main = f'[{tr("Main post","主帖")}]({r["source"]}) · ' if 'reply' in r['prompt_links'] else ''
-            top.append(f'[{r["title"][lang]}]({path(r)}) · '+main+' · '.join(
-                f'[{prompt_names[key][lang]}]({link})' for key,link in r['prompt_links'].items()))
+            top.append(f'[{r["title"][lang]}]({path(r)}) · '+main+' · '.join(prompt_refs(r, lang)))
     top += [tr('Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.',
                '在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。')]
     for key, title in sections.items():
@@ -236,8 +246,8 @@ def detail(i):
         if row.get('downstream'):
             parts.append(tr('Downstream tools only','仅下游工具')+' · '+' · '.join(
                 f'[{tr("Step","步骤")} {int(url.rsplit("-",1)[1])-1}]({url})' for url in row['downstream']))
-        if row['prompt_sha256'] and 'reply' not in row['prompt_links']:
-            parts.append(tr('Published task text','可读任务原词')+' · '+' / '.join(f'[{prompt_names[k][lang]}]({u})' for k,u in row['prompt_links'].items()))
+        if row['prompt_sha256'] and 'reply' not in row['prompt_links'] and row['id'] != 'salt-and-bell':
+            parts.append(tr('Published task text','可读任务原词')+' · '+' / '.join(prompt_refs(row, lang)))
         if row['related']:
             parts.append(' · '.join(f'[{tr("Reference","补充来源")} {j+1}]({url})' for j,url in enumerate(row['related'])))
         parts += [tr('Source links only. Redistribution rights for prompts and media are unconfirmed.',

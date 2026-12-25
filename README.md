@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**52 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 53 projects, 11 have [full prompts at source](#prompts) (13 distinct texts), 4 have excerpts and 38 lack verified prompt text. 0 prompts are reproduced here.
+**52 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 53 projects, 12 have [full prompts at source](#prompts) (24 distinct texts), 4 have excerpts and 37 lack verified prompt text. 0 prompts are reproduced here.
 
 GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
 
@@ -23,6 +23,8 @@ The cover visualizes file sizes in jillclimb. Open the source links for original
 [Bubble colony](./cases/bubble.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
 
 [Air guardian](./cases/guardian.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) · [11 follow-up prompts](https://openai.com/index/animating-worlds/#making-a-scene-your-own)
 
 [Moths at the porch light](./cases/porch.md#en) · [Post](https://x.com/chetaslua/status/2135287260526588021)
 
@@ -80,7 +82,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 | Work or study | Original | Prompt |
 |---|---|---|
-| [Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | Undisclosed |
+| [Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | Prompt at source |
 | [Moths at the porch light](./cases/porch.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | Prompt at source |
 | [Galaxy to atom](./cases/zoom.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | Prompt at source |
 | [Prismatic perfume](./cases/perfume.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | Prompt at source |
@@ -138,7 +140,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Physics layouts
 
-The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 90 index entries across this catalog, 75 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
+The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 90 index entries across this catalog, 74 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
 
 | Level solution | Original | Prompt |
 |---|---|---|

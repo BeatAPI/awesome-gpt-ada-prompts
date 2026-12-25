@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**52 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 53 个项目，11 件可在[原出处查看完整提示词](#prompts)（去重后 13 条），4 件部分披露，38 件无原词。仓内复制 0 条。
+**52 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 53 个项目，12 件可在[原出处查看完整提示词](#prompts)（去重后 24 条），4 件部分披露，37 件无原词。仓内复制 0 条。
 
 GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。
 
@@ -23,6 +23,8 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 [气泡群落](./cases/bubble.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
 
 [空中守卫](./cases/guardian.md#zh) · [建模](https://openai.com/index/next-generation-game-development/#d-characters)
+
+[Salt 与 Bell 的场景变体](./cases/salt-and-bell.md#zh) · [11 条后续编辑指令](https://openai.com/index/animating-worlds/#making-a-scene-your-own)
 
 [门廊灯下的飞蛾](./cases/porch.md#zh) · [原帖](https://x.com/chetaslua/status/2135287260526588021)
 
@@ -80,7 +82,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 | 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
-| [Salt 与 Bell 的场景变体](./cases/salt-and-bell.md#zh) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | 未披露 |
+| [Salt 与 Bell 的场景变体](./cases/salt-and-bell.md#zh) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | 原词可读 |
 | [门廊灯下的飞蛾](./cases/porch.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | 原词可读 |
 | [从星系到原子](./cases/zoom.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | 原词可读 |
 | [香水瓶色散](./cases/perfume.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | 原词可读 |
@@ -138,7 +140,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 物理关卡布局
 
-[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 90 个索引项，其中 75 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
+[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 90 个索引项，其中 74 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
 
 | 关卡解法 | 原始出处 | 提示词 |
 |---|---|---|

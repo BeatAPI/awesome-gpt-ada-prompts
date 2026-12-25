@@ -12,12 +12,12 @@ Initial review on 2026-12-22. Five projects added on 2026-12-25. [Counts](./data
 
 | Source / 来源 | Projects / 项目 | Index entries / 索引项 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No prompt (projects) / 无原词项目 | No prompt (entries) / 无原词索引项 | Copied / 复制 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| OpenAI | 17 | 17 | 4 | 5 | 2 | 11 | 11 | 0 |
+| OpenAI | 17 | 17 | 5 | 16 | 2 | 10 | 10 | 0 |
 | X | 31 | 31 | 6 | 6 | 0 | 25 | 25 | 0 |
 | Higgsfield | 4 | 4 | 1 | 2 | 2 | 1 | 1 | 0 |
 | Ramp Labs | 1 | 38 | 0 | 0 | 0 | 1 | 38 | 0 |
 | Reddit | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total / 合计 | 53 | 90 | 11 | 13 | 4 | 38 | 75 | 0 |
+| Total / 合计 | 53 | 90 | 12 | 24 | 4 | 37 | 74 | 0 |
 
 ## How to verify · 核验方法
 
@@ -39,9 +39,9 @@ Full means an explicit published prompt for at least one task. References, other
 
 ## December 25 additions · 12 月 25 日补录
 
-The four developers describe their own projects. [OpenAI’s animation study](https://openai.com/index/animating-worlds/#making-a-scene-your-own) and its [accompanying clip](https://x.com/OpenAI/status/2135793096214683828) cover a single scene. None of the five sources gives a verbatim task prompt.
+The four developers describe their own projects. [OpenAI’s animation study](https://openai.com/index/animating-worlds/#making-a-scene-your-own) and its [accompanying clip](https://x.com/OpenAI/status/2135793096214683828) cover a single scene. The four developer posts do not include task prompts. The Carry lists 11 follow-up prompts for editing the same scene. We count their decoded text once each. The initial scene prompt and private session log are unavailable.
 
-本轮收录四位开发者各自的项目和 OpenAI 的一项动画研究。研究中的不同镜头和角色变化合并计算。五项均未披露可核验的逐字提示词。
+本轮收录四位开发者各自的项目和 OpenAI 的一项动画研究。研究中的不同镜头和角色变化合并计算。四位开发者的原帖未披露提示词。《The Carry》列出了 11 条后续编辑指令，按页面解码后的文本去重。初始场景的完整提示词和会话日志未公开。
 
 ## Discovery and reuse · 发现路径与复用范围
 

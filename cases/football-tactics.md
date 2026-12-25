@@ -4,7 +4,7 @@
 
 [← Games](../README.md#play) · [中文](#zh)
 
-[@ailker](https://x.com/ailker/status/2135801733833965569) · 2026-12-23 · OpenAI Voyager / 3D simulation
+[@ailker](https://x.com/ailker/status/2135801733833965569) · 2026-12-23 · OpenAI Voyager / 3D simulation / MCP tools
 
 Follow the ball from the overhead view down to the players on the pitch. The developer used GPT-Ada to explore alternative plays in Hull City versus Tottenham. The clip includes a breakdown of the player models.
 
@@ -24,7 +24,7 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [← 游戏](../README.zh-CN.md#play) · [English](#en)
 
-[@ailker](https://x.com/ailker/status/2135801733833965569) · 2026-12-23 · OpenAI Voyager / 3D simulation
+[@ailker](https://x.com/ailker/status/2135801733833965569) · 2026-12-23 · OpenAI Voyager / 3D simulation / MCP tools
 
 从俯视镜头切到球员身旁，追踪球的走向。作者用 GPT-Ada 参与搭建模拟器，推演赫尔城对热刺比赛里的其他打法。视频后半段还拆解了球员模型。
 
