@@ -10,7 +10,7 @@ A hooded robot and a horned creature fight across a suspension bridge. The guide
 
 **Model evidence** · GPT-Ada · Higgsfield · East Reach · production guide introduction
 
-**Prompt** · [Partial](../SOURCES.md#guide-east-reach-step-3)
+**Prompt** · [Guide citation](../SOURCES.md#guide-east-reach-step-3)
 
 [Guide update](../SOURCES.md#guide-east-reach) · [Rights check](../SOURCES.md#guide-terms)
 
@@ -18,7 +18,7 @@ Open **Attached** in the East Reach guide and select `East-Reach-chat.md`. The f
 
 Guide excerpts · [Step 1](../SOURCES.md#guide-east-reach-step-3) · [Step 2](../SOURCES.md#guide-east-reach-step-4) · [Step 3](../SOURCES.md#guide-east-reach-step-5) · [Step 4](../SOURCES.md#guide-east-reach-step-6) · [Step 5](../SOURCES.md#guide-east-reach-step-7) · [Step 6](../SOURCES.md#guide-east-reach-step-8) · [Step 7](../SOURCES.md#guide-east-reach-step-9)
 
-Guide cited by title and step. See [sources](../SOURCES.md).
+Look up the original guide by title and step. See [sources](../SOURCES.md).
 
 [Last Train](./train.md#en) · [Twelve-angle previs](./previs.md#en)
 
@@ -34,7 +34,7 @@ Guide cited by title and step. See [sources](../SOURCES.md).
 
 **模型依据** · GPT-Ada · Higgsfield · East Reach · production guide introduction
 
-**提示词** · [部分披露](../SOURCES.md#guide-east-reach-step-3)
+**提示词** · [指南索引](../SOURCES.md#guide-east-reach-step-3)
 
 [Guide update](../SOURCES.md#guide-east-reach) · [权利核查来源](../SOURCES.md#guide-terms)
 
@@ -42,6 +42,6 @@ Guide cited by title and step. See [sources](../SOURCES.md).
 
 指南片段 · [步骤 1](../SOURCES.md#guide-east-reach-step-3) · [步骤 2](../SOURCES.md#guide-east-reach-step-4) · [步骤 3](../SOURCES.md#guide-east-reach-step-5) · [步骤 4](../SOURCES.md#guide-east-reach-step-6) · [步骤 5](../SOURCES.md#guide-east-reach-step-7) · [步骤 6](../SOURCES.md#guide-east-reach-step-8) · [步骤 7](../SOURCES.md#guide-east-reach-step-9)
 
-按篇名和步骤标注出处，详见[来源说明](../SOURCES.md)。
+请按篇名和步骤查阅原指南，详见[来源说明](../SOURCES.md)。
 
 [末班车](./train.md#zh) · [十二机位预演](./previs.md#zh)

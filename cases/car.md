@@ -10,17 +10,17 @@ The purple coupe crashes through a wall and drifts under neon signs. Compare the
 
 **Model evidence** · GPT-Ada · Higgsfield · Tokyo Night · production guide introduction
 
-**Prompt** · [Prompt at source](../SOURCES.md#guide-tokyo-night-step-4)
+**Prompt** · [Guide citation](../SOURCES.md#guide-tokyo-night-step-4)
 
 [Guide update](../SOURCES.md#guide-tokyo-night) · [Rights check](../SOURCES.md#guide-terms)
 
 In steps 4 and 7, expand the first prompt marked “Original production prompt”. VANSY used these two instructions for the final drift and the new render. The six-second tutorial exercises are excluded.
 
-Published task text · [Final drift](../SOURCES.md#guide-tokyo-night-step-4) / [Re-render](../SOURCES.md#guide-tokyo-night-step-7)
+Guide steps · [Final drift](../SOURCES.md#guide-tokyo-night-step-4) / [Re-render](../SOURCES.md#guide-tokyo-night-step-7)
 
 [Reference 1](https://x.com/madmadhere/status/2135031647074656557) · [Reference 2](https://x.com/higgsfield_ai/status/2135078799570333973)
 
-Guide cited by title and step. See [sources](../SOURCES.md).
+Look up the original guide by title and step. See [sources](../SOURCES.md).
 
 [Fire and smoke](./fire.md#en) · [Sky effects shot](./vfx.md#en)
 
@@ -36,16 +36,16 @@ Guide cited by title and step. See [sources](../SOURCES.md).
 
 **模型依据** · GPT-Ada · Higgsfield · Tokyo Night · production guide introduction
 
-**提示词** · [原词可读](../SOURCES.md#guide-tokyo-night-step-4)
+**提示词** · [指南索引](../SOURCES.md#guide-tokyo-night-step-4)
 
 [Guide update](../SOURCES.md#guide-tokyo-night) · [权利核查来源](../SOURCES.md#guide-terms)
 
 在第 4、7 步分别展开标有“Original production prompt”的第一段，查看 VANSY 实际使用的漂移调整和重新渲染指令。六秒练习示例未计入。
 
-可读任务原词 · [漂移调整](../SOURCES.md#guide-tokyo-night-step-4) / [重新渲染](../SOURCES.md#guide-tokyo-night-step-7)
+指南步骤 · [漂移调整](../SOURCES.md#guide-tokyo-night-step-4) / [重新渲染](../SOURCES.md#guide-tokyo-night-step-7)
 
 [补充来源 1](https://x.com/madmadhere/status/2135031647074656557) · [补充来源 2](https://x.com/higgsfield_ai/status/2135078799570333973)
 
-按篇名和步骤标注出处，详见[来源说明](../SOURCES.md)。
+请按篇名和步骤查阅原指南，详见[来源说明](../SOURCES.md)。
 
 [火焰与烟雾](./fire.md#zh) · [天空特效镜头](./vfx.md#zh)

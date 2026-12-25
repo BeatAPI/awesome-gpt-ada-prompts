@@ -2,9 +2,9 @@
 
 # GPT-Ada Prompts · 提示词与作品集
 
-**[English](./README.md)** · `53 个项目` · `24 条去重原词` · [BeatAPI](https://beatapi.io/) · [API 文档](https://beatapi.io/docs) · [JSON](./data/cases.json)
+**[English](./README.md)** · `53 个项目` · `24 条去重原词` · [BeatAPI](https://beatapi.io/) · [BeatAPI 文档](https://beatapi.io/docs) · [JSON](./data/cases.json)
 
-想看角色如何绑定、赛车物理怎么写，或同一个镜头如何换光？点开卡片，查看 GPT-Ada 参与了哪一步，再回到原作者的演示。
+查看角色绑定、赛车物理和场景编辑实例。GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供 GPT-Ada API。
 
 **[完整任务原词](#prompts)** · [部分披露](#partial) · [出处与署名](./SOURCES.md)
 
@@ -19,7 +19,7 @@
 <tr>
 <td width="33%" valign="top"><a href="./cases/ferret.md#zh"><img src="./assets/previews/ferret.webp" alt="宇航雪貂" width="100%" /><br /><strong>宇航雪貂</strong></a><br /><sub>OpenAI · 原词可读</sub></td>
 <td width="33%" valign="top"><a href="./cases/hollow-oath.md#zh"><img src="./assets/previews/hollow-oath.webp" alt="The Hollow Oath 城堡探险" width="100%" /><br /><strong>The Hollow Oath 城堡探险</strong></a><br /><sub>@egebese · 未披露</sub></td>
-<td width="33%" valign="top"><a href="./cases/salt-and-bell.md#zh"><img src="./assets/previews/salt-and-bell.webp" alt="Salt 与 Bell 的场景变体" width="100%" /><br /><strong>Salt 与 Bell 的场景变体</strong></a><br /><sub>OpenAI · 原词可读</sub></td>
+<td width="33%" valign="top"><a href="./cases/salt-and-bell.md#zh"><img src="./assets/previews/salt-and-bell.webp" alt="The Carry · 场景编辑" width="100%" /><br /><strong>The Carry · 场景编辑</strong></a><br /><sub>OpenAI · 原词可读</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./cases/football-tactics.md#zh"><img src="./assets/previews/football-tactics.webp" alt="足球战术模拟器" width="100%" /><br /><strong>足球战术模拟器</strong></a><br /><sub>@ailker · 未披露</sub></td>
@@ -27,8 +27,6 @@
 <td width="33%" valign="top"><a href="./cases/indo-gp.md#zh"><img src="./assets/previews/indo-gp.webp" alt="Indo GP 浏览器赛车" width="100%" /><br /><strong>Indo GP 浏览器赛车</strong></a><br /><sub>@ishaan_mittal_ · 未披露</sub></td>
 </tr>
 </table>
-
-**GPT-Ada API 开放状态** · [OpenAI 标注为受邀预览](https://deploymentsafety.openai.com/gpt-ada)。BeatAPI 暂未提供 GPT-Ada。这里展示的是创作者将模型的文本输出用于其他工具的结果。
 
 <a id="prompts"></a>
 
@@ -49,7 +47,7 @@
 | [Lumen 界面广告](./cases/lumen.md#zh) | @chetaslua | [原帖](https://x.com/chetaslua/status/2135127999599333641) |
 | [针织运动鞋](./cases/shoe.md#zh) | @chetaslua | [原帖](https://x.com/chetaslua/status/2135152253741011212) |
 | [绿色绒毛角色](./cases/mascot.md#zh) | @chetaslua | [作者回复](https://x.com/chetaslua/status/2135067933361701347) |
-| [东京之夜](./cases/car.md#zh) | VANSY · Higgsfield | [漂移调整](./SOURCES.md#guide-tokyo-night-step-4) · [重新渲染](./SOURCES.md#guide-tokyo-night-step-7) |
+| [东京之夜](./cases/car.md#zh) | VANSY · Higgsfield | [指南索引](./SOURCES.md#guide-tokyo-night) |
 
 <a id="partial"></a>
 
@@ -57,8 +55,8 @@
 
 | 项目 | 作者 | 原词位置 |
 |---|---|---|
-| [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | Higgsfield | [片段](./SOURCES.md#guide-riptide-step-3) |
-| [East Reach · 桥上对决](./cases/east-reach.md#zh) | Higgsfield | [片段](./SOURCES.md#guide-east-reach-step-3) |
+| [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | Higgsfield | [指南索引](./SOURCES.md#guide-riptide) |
+| [East Reach · 桥上对决](./cases/east-reach.md#zh) | Higgsfield | [指南索引](./SOURCES.md#guide-east-reach) |
 | [糖梅仙子之舞](./cases/piano.md#zh) | OpenAI | [片段](https://openai.com/index/voyager/#robotics) |
 | [jillclimb](./cases/engine.md#zh) | OpenAI | [片段](https://voyager-javascript.openai.chatgpt.site/) |
 
@@ -93,7 +91,7 @@
 | [Bite Size Town](./cases/bite.md#zh) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | 未披露 |
 | [街头追逐](./cases/chase.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135044268607815852) | 未披露 |
 | [从动画到可玩城市](./cases/anime.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | 未披露 |
-| [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | [Higgsfield](./SOURCES.md#guide-riptide) | 部分披露 |
+| [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | [Higgsfield · 指南索引](./SOURCES.md#guide-riptide) | 部分披露 |
 | [方块世界](./cases/blocks.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | 未披露 |
 | [Indo GP 浏览器赛车](./cases/indo-gp.md#zh) | [@ishaan_mittal_](https://x.com/ishaan_mittal_/status/2136363174714896833) | 未披露 |
 | [树岛建造与漫游](./cases/tree-island.md#zh) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2135912139743486128) | 未披露 |
@@ -114,12 +112,12 @@
 | [针织运动鞋](./cases/shoe.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135152253741011212) | 原词可读 |
 | [绿色绒毛角色](./cases/mascot.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | 原词可读 |
 | [Voyager 发布短片](./cases/voyager.md#zh) | [OpenAI](https://openai.com/index/voyager/) | 未披露 |
-| [末班车](./cases/train.md#zh) | [Higgsfield](./SOURCES.md#guide-last-train) | 未披露 |
-| [East Reach · 桥上对决](./cases/east-reach.md#zh) | [Higgsfield](./SOURCES.md#guide-east-reach) | 部分披露 |
+| [末班车](./cases/train.md#zh) | [Higgsfield · 指南索引](./SOURCES.md#guide-last-train) | 未披露 |
+| [East Reach · 桥上对决](./cases/east-reach.md#zh) | [Higgsfield · 指南索引](./SOURCES.md#guide-east-reach) | 部分披露 |
 | [十二机位预演](./cases/previs.md#zh) | [@ailker](https://x.com/ailker/status/2135170130032116132) | 未披露 |
 | [面罩人物动画](./cases/mask.md#zh) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | 未披露 |
 | [火焰与烟雾](./cases/fire.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | 未披露 |
-| [东京之夜](./cases/car.md#zh) | [VANSY · Higgsfield](./SOURCES.md#guide-tokyo-night) | 原词可读 |
+| [东京之夜](./cases/car.md#zh) | [VANSY · Higgsfield · 指南索引](./SOURCES.md#guide-tokyo-night) | 原词可读 |
 | [天空特效镜头](./cases/vfx.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135082963113320539) | 未披露 |
 
 <a id="motion"></a>

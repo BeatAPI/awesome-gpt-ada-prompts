@@ -189,12 +189,14 @@ def documents(lang):
     other = tr('README.zh-CN.md','README.md')
     hero = tr('GPT-Ada prompts and examples · six project previews', 'GPT-Ada 提示词与案例 · 六幅作品预览')
     nav = ' · '.join(f'[{title[lang]}](#{key})' for key,title in sections.items())
+    if not lang:
+        nav = nav.replace('Reports only','Reports').replace('Robotics & perception','Robotics').replace('Physics layouts','Physics')
     top = [
         f'<p align="center"><a href="https://beatapi.io/"><img src="./assets/readme-hero.webp" alt="{hero}" width="100%" /></a></p>',
         '# '+tr('GPT-Ada Prompts & Examples','GPT-Ada Prompts · 提示词与作品集'),
-        f'**[{tr("简体中文","English")}](./{other})** · `{total} {tr("projects","个项目")}` · `{unique} {tr("distinct prompts","条去重原词")}` · [BeatAPI](https://beatapi.io/) · [{tr("API docs","API 文档")}](https://beatapi.io/docs) · [JSON](./data/cases.json)',
-        tr('See how creators used GPT-Ada to rig a character, tune racing physics or change the light in a scene. Each card opens a project note with a link to the original work.',
-           '想看角色如何绑定、赛车物理怎么写，或同一个镜头如何换光？点开卡片，查看 GPT-Ada 参与了哪一步，再回到原作者的演示。'),
+        f'**[{tr("简体中文","English")}](./{other})** · `{total} {tr("projects","个项目")}` · `{unique} {tr("distinct prompts","条去重原词")}` · [BeatAPI](https://beatapi.io/) · [{tr("BeatAPI docs","BeatAPI 文档")}](https://beatapi.io/docs) · [JSON](./data/cases.json)',
+        tr('Explore character rigs, racing physics and scene edits. GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer the GPT-Ada API.',
+           '查看角色绑定、赛车物理和场景编辑实例。GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供 GPT-Ada API。'),
         tr('**[Original prompts](#prompts)** · [Partial prompts](#partial) · [Credits](./SOURCES.md)',
            '**[完整任务原词](#prompts)** · [部分披露](#partial) · [出处与署名](./SOURCES.md)'),
         nav]
@@ -203,13 +205,11 @@ def documents(lang):
         grid.append('<tr>')
         for key in previews[offset:offset+3]:
             row = by_id[key]
-            title = row['title'][lang]
+            title = tr('The Carry · Salt and Bell','The Carry · 场景编辑') if key == 'salt-and-bell' else row['title'][lang]
             grid.append(f'<td width="33%" valign="top"><a href="{path(row)}"><img src="./assets/previews/{key}.webp" alt="{title}" width="100%" /><br /><strong>{title}</strong></a><br /><sub>{row["author"]} · {status[row["prompt"]][lang]}</sub></td>')
         grid.append('</tr>')
     grid.append('</table>')
     top += ['\n'.join(grid),
-        tr('**GPT-Ada API availability** · [OpenAI describes an invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer GPT-Ada. These examples show text outputs used with other tools.',
-           '**GPT-Ada API 开放状态** · [OpenAI 标注为受邀预览](https://deploymentsafety.openai.com/gpt-ada)。BeatAPI 暂未提供 GPT-Ada。这里展示的是创作者将模型的文本输出用于其他工具的结果。'),
         '<a id="prompts"></a>\n\n## '+tr('Original GPT-Ada prompts by task','按任务查看 GPT-Ada 提示词'),
         tr(f'{full} projects have {unique} distinct published instructions. For the four OpenAI characters, select the character and expand **Prompt**. They share one modeling instruction. The Carry lists follow-up edits only.',
            f'{full} 个项目公开了 {unique} 条不同的任务指令。在 OpenAI 页面选择角色并展开 **Prompt**，四个角色共用一条建模指令。《The Carry》仅列出后续编辑指令。')]
@@ -221,6 +221,8 @@ def documents(lang):
             if r['prompt'] != disclosure:
                 continue
             links = prompt_refs(r,lang) if disclosure == 'full' else [f'[{tr("Excerpt","片段")}]({r["prompt_source"]})']
+            if r['origin'] == 'Higgsfield':
+                links = [f'[{tr("Guide citation","指南索引")}]({r["source"]})']
             table.append(f'| [{r["title"][lang]}]({path(r)}) | {r["author"]} | {" · ".join(links)} |')
         top.append('\n'.join(table))
     top += [tr('## Demos and research by category', '## 按分类查看演示和研究'),
@@ -239,6 +241,8 @@ def documents(lang):
         for row in rows:
             if row['category'] == key:
                 credit = 'Ramp '+row['level'] if 'level' in row else row['author']
+                if row['origin'] == 'Higgsfield':
+                    credit += tr(' · Guide citation',' · 指南索引')
                 table.append(f'| [{row["title"][lang]}]({path(row)}) | [{credit}]({row["source"]}) | {status[row["prompt"]][lang]} |')
         top += ['\n'.join(table)]
     top.append(tr('Curated from public posts and research pages. All works belong to their creators. See [sources, credits and removal requests](./SOURCES.md).',
@@ -259,6 +263,8 @@ def detail(i):
         source = row['source']
         siblings = [rows[(i+d)%len(rows)] for d in [-1,1]]
         label = status[row['prompt']][lang]
+        if row['origin'] == 'Higgsfield' and row['prompt_source']:
+            label = tr('Guide citation','指南索引')
         if 'reply' in row['prompt_links']:
             label = prompt_names['reply'][lang]
         parts += [f'<a id="{anchor}"></a>\n\n# {row["title"][lang]}',
@@ -278,15 +284,15 @@ def detail(i):
             parts.append(tr('Downstream tools only','仅下游工具')+' · '+' · '.join(
                 f'[{tr("Step","步骤")} {int(url.rsplit("-",1)[1])-1}]({url})' for url in row['downstream']))
         if row['prompt_sha256'] and 'reply' not in row['prompt_links'] and row['id'] != 'salt-and-bell':
-            parts.append(tr('Published task text','可读任务原词')+' · '+' / '.join(prompt_refs(row, lang)))
+            parts.append((tr('Guide steps','指南步骤') if row['origin'] == 'Higgsfield' else tr('Published task text','可读任务原词'))+' · '+' / '.join(prompt_refs(row, lang)))
         if row['related']:
             parts.append(' · '.join(f'[{tr("Reference","补充来源")} {j+1}]({url})' for j,url in enumerate(row['related'])))
         if row['id'] in previews:
             parts.append(tr('Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).',
                             '画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。'))
         elif row['origin'] == 'Higgsfield':
-            parts.append(tr('Guide cited by title and step. See [sources](../SOURCES.md).',
-                            '按篇名和步骤标注出处，详见[来源说明](../SOURCES.md)。'))
+            parts.append(tr('Look up the original guide by title and step. See [sources](../SOURCES.md).',
+                            '请按篇名和步骤查阅原指南，详见[来源说明](../SOURCES.md)。'))
         else:
             parts.append(tr('Source links only. Redistribution rights for prompts and media are unconfirmed.',
                      '仅链接原始来源，尚未核实提示词与媒体的转载许可。')+' [ⓘ](../SOURCES.md)')

@@ -18,7 +18,7 @@ Step 5, The full scene 1 prompt, is an instruction for Anime Studio written by A
 
 Downstream tools only · [Step 2](../SOURCES.md#guide-last-train-step-3) · [Step 3](../SOURCES.md#guide-last-train-step-4) · [Step 4](../SOURCES.md#guide-last-train-step-5) · [Step 5](../SOURCES.md#guide-last-train-step-6) · [Step 7](../SOURCES.md#guide-last-train-step-8) · [Step 8](../SOURCES.md#guide-last-train-step-9)
 
-Guide cited by title and step. See [sources](../SOURCES.md).
+Look up the original guide by title and step. See [sources](../SOURCES.md).
 
 [Voyager launch film](./voyager.md#en) · [East Reach](./east-reach.md#en)
 
@@ -42,6 +42,6 @@ Guide cited by title and step. See [sources](../SOURCES.md).
 
 仅下游工具 · [步骤 2](../SOURCES.md#guide-last-train-step-3) · [步骤 3](../SOURCES.md#guide-last-train-step-4) · [步骤 4](../SOURCES.md#guide-last-train-step-5) · [步骤 5](../SOURCES.md#guide-last-train-step-6) · [步骤 7](../SOURCES.md#guide-last-train-step-8) · [步骤 8](../SOURCES.md#guide-last-train-step-9)
 
-按篇名和步骤标注出处，详见[来源说明](../SOURCES.md)。
+请按篇名和步骤查阅原指南，详见[来源说明](../SOURCES.md)。
 
 [Voyager 发布短片](./voyager.md#zh) · [East Reach · 桥上对决](./east-reach.md#zh)

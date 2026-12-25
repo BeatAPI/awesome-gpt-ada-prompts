@@ -2,13 +2,13 @@
 
 # GPT-Ada Prompts & Examples
 
-**[简体中文](./README.zh-CN.md)** · `53 projects` · `24 distinct prompts` · [BeatAPI](https://beatapi.io/) · [API docs](https://beatapi.io/docs) · [JSON](./data/cases.json)
+**[简体中文](./README.zh-CN.md)** · `53 projects` · `24 distinct prompts` · [BeatAPI](https://beatapi.io/) · [BeatAPI docs](https://beatapi.io/docs) · [JSON](./data/cases.json)
 
-See how creators used GPT-Ada to rig a character, tune racing physics or change the light in a scene. Each card opens a project note with a link to the original work.
+Explore character rigs, racing physics and scene edits. GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer the GPT-Ada API.
 
 **[Original prompts](#prompts)** · [Partial prompts](#partial) · [Credits](./SOURCES.md)
 
-[3D & art](#graphics) · [Games](#play) · [Film & motion](#film) · [Robotics & perception](#motion) · [Engineering](#systems) · [Research](#research) · [Physics layouts](#physics) · [Reports only](#reports)
+[3D & art](#graphics) · [Games](#play) · [Film & motion](#film) · [Robotics](#motion) · [Engineering](#systems) · [Research](#research) · [Physics](#physics) · [Reports](#reports)
 
 <table>
 <tr>
@@ -19,7 +19,7 @@ See how creators used GPT-Ada to rig a character, tune racing physics or change 
 <tr>
 <td width="33%" valign="top"><a href="./cases/ferret.md#en"><img src="./assets/previews/ferret.webp" alt="Ferret astronaut" width="100%" /><br /><strong>Ferret astronaut</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
 <td width="33%" valign="top"><a href="./cases/hollow-oath.md#en"><img src="./assets/previews/hollow-oath.webp" alt="The Hollow Oath" width="100%" /><br /><strong>The Hollow Oath</strong></a><br /><sub>@egebese · Undisclosed</sub></td>
-<td width="33%" valign="top"><a href="./cases/salt-and-bell.md#en"><img src="./assets/previews/salt-and-bell.webp" alt="Salt and Bell in a changing landscape" width="100%" /><br /><strong>Salt and Bell in a changing landscape</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+<td width="33%" valign="top"><a href="./cases/salt-and-bell.md#en"><img src="./assets/previews/salt-and-bell.webp" alt="The Carry · Salt and Bell" width="100%" /><br /><strong>The Carry · Salt and Bell</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="./cases/football-tactics.md#en"><img src="./assets/previews/football-tactics.webp" alt="Football tactics simulator" width="100%" /><br /><strong>Football tactics simulator</strong></a><br /><sub>@ailker · Undisclosed</sub></td>
@@ -27,8 +27,6 @@ See how creators used GPT-Ada to rig a character, tune racing physics or change 
 <td width="33%" valign="top"><a href="./cases/indo-gp.md#en"><img src="./assets/previews/indo-gp.webp" alt="Indo GP browser racing" width="100%" /><br /><strong>Indo GP browser racing</strong></a><br /><sub>@ishaan_mittal_ · Undisclosed</sub></td>
 </tr>
 </table>
-
-**GPT-Ada API availability** · [OpenAI describes an invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer GPT-Ada. These examples show text outputs used with other tools.
 
 <a id="prompts"></a>
 
@@ -49,7 +47,7 @@ See how creators used GPT-Ada to rig a character, tune racing physics or change 
 | [Lumen interface spot](./cases/lumen.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135127999599333641) |
 | [Knitted sneaker](./cases/shoe.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135152253741011212) |
 | [Fuzzy green mascot](./cases/mascot.md#en) | @chetaslua | [Author reply](https://x.com/chetaslua/status/2135067933361701347) |
-| [Tokyo Night](./cases/car.md#en) | VANSY · Higgsfield | [Final drift](./SOURCES.md#guide-tokyo-night-step-4) · [Re-render](./SOURCES.md#guide-tokyo-night-step-7) |
+| [Tokyo Night](./cases/car.md#en) | VANSY · Higgsfield | [Guide citation](./SOURCES.md#guide-tokyo-night) |
 
 <a id="partial"></a>
 
@@ -57,8 +55,8 @@ See how creators used GPT-Ada to rig a character, tune racing physics or change 
 
 | Project | Author | Where to look |
 |---|---|---|
-| [RIPTIDE](./cases/riptide.md#en) | Higgsfield | [Excerpt](./SOURCES.md#guide-riptide-step-3) |
-| [East Reach](./cases/east-reach.md#en) | Higgsfield | [Excerpt](./SOURCES.md#guide-east-reach-step-3) |
+| [RIPTIDE](./cases/riptide.md#en) | Higgsfield | [Guide citation](./SOURCES.md#guide-riptide) |
+| [East Reach](./cases/east-reach.md#en) | Higgsfield | [Guide citation](./SOURCES.md#guide-east-reach) |
 | [Sugar Plum Fairy](./cases/piano.md#en) | OpenAI | [Excerpt](https://openai.com/index/voyager/#robotics) |
 | [jillclimb](./cases/engine.md#en) | OpenAI | [Excerpt](https://voyager-javascript.openai.chatgpt.site/) |
 
@@ -93,7 +91,7 @@ The tables below include all 53 projects. For 37 of them the authors have not pu
 | [Bite Size Town](./cases/bite.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | Undisclosed |
 | [Street chase](./cases/chase.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135044268607815852) | Undisclosed |
 | [Anime to playable city](./cases/anime.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | Undisclosed |
-| [RIPTIDE](./cases/riptide.md#en) | [Higgsfield](./SOURCES.md#guide-riptide) | Partial |
+| [RIPTIDE](./cases/riptide.md#en) | [Higgsfield · Guide citation](./SOURCES.md#guide-riptide) | Partial |
 | [Block world](./cases/blocks.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | Undisclosed |
 | [Indo GP browser racing](./cases/indo-gp.md#en) | [@ishaan_mittal_](https://x.com/ishaan_mittal_/status/2136363174714896833) | Undisclosed |
 | [Build a tree island](./cases/tree-island.md#en) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2135912139743486128) | Undisclosed |
@@ -114,12 +112,12 @@ The tables below include all 53 projects. For 37 of them the authors have not pu
 | [Knitted sneaker](./cases/shoe.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135152253741011212) | Prompt at source |
 | [Fuzzy green mascot](./cases/mascot.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | Prompt at source |
 | [Voyager launch film](./cases/voyager.md#en) | [OpenAI](https://openai.com/index/voyager/) | Undisclosed |
-| [Last Train](./cases/train.md#en) | [Higgsfield](./SOURCES.md#guide-last-train) | Undisclosed |
-| [East Reach](./cases/east-reach.md#en) | [Higgsfield](./SOURCES.md#guide-east-reach) | Partial |
+| [Last Train](./cases/train.md#en) | [Higgsfield · Guide citation](./SOURCES.md#guide-last-train) | Undisclosed |
+| [East Reach](./cases/east-reach.md#en) | [Higgsfield · Guide citation](./SOURCES.md#guide-east-reach) | Partial |
 | [Twelve-angle previs](./cases/previs.md#en) | [@ailker](https://x.com/ailker/status/2135170130032116132) | Undisclosed |
 | [Masked portrait](./cases/mask.md#en) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | Undisclosed |
 | [Fire and smoke](./cases/fire.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | Undisclosed |
-| [Tokyo Night](./cases/car.md#en) | [VANSY · Higgsfield](./SOURCES.md#guide-tokyo-night) | Prompt at source |
+| [Tokyo Night](./cases/car.md#en) | [VANSY · Higgsfield · Guide citation](./SOURCES.md#guide-tokyo-night) | Prompt at source |
 | [Sky effects shot](./cases/vfx.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135082963113320539) | Undisclosed |
 
 <a id="motion"></a>
