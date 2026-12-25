@@ -16,7 +16,7 @@ Look at the block geometry beneath the trees as the player moves through the ope
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[RIPTIDE](./riptide.md#en) · [Moths at the porch light](./porch.md#en)
+[RIPTIDE](./riptide.md#en) · [Indo GP browser racing](./indo-gp.md#en)
 
 <a id="zh"></a>
 
@@ -36,4 +36,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[RIPTIDE · 毛绒搭档](./riptide.md#zh) · [门廊灯下的飞蛾](./porch.md#zh)
+[RIPTIDE · 毛绒搭档](./riptide.md#zh) · [Indo GP 浏览器赛车](./indo-gp.md#zh)

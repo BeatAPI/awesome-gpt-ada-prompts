@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**47 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 48 个项目，11 件可在[原出处查看完整提示词](#prompts)（去重后 13 条），4 件部分披露，33 件无原词。仓内复制 0 条。
+**52 件作品与研究案例**，另有 **1 个 Ramp 评测项目**，含 38 个独立关卡解法。共 53 个项目，11 件可在[原出处查看完整提示词](#prompts)（去重后 13 条），4 件部分披露，38 件无原词。仓内复制 0 条。
 
 GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。
 
@@ -69,6 +69,10 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 | [从动画到可玩城市](./cases/anime.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | 未披露 |
 | [RIPTIDE · 毛绒搭档](./cases/riptide.md#zh) | [Higgsfield](https://higgsfield.ai/guides/riptide) | 部分披露 |
 | [方块世界](./cases/blocks.md#zh) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | 未披露 |
+| [Indo GP 浏览器赛车](./cases/indo-gp.md#zh) | [@ishaan_mittal_](https://x.com/ishaan_mittal_/status/2136363174714896833) | 未披露 |
+| [树岛建造与漫游](./cases/tree-island.md#zh) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2135912139743486128) | 未披露 |
+| [The Hollow Oath 城堡探险](./cases/hollow-oath.md#zh) | [@egebese](https://x.com/egebese/status/2135866201062649914) | 未披露 |
+| [足球战术模拟器](./cases/football-tactics.md#zh) | [@ailker](https://x.com/ailker/status/2135801733833965569) | 未披露 |
 
 <a id="film"></a>
 
@@ -76,6 +80,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 | 作品或研究案例 | 原始出处 | 提示词 |
 |---|---|---|
+| [Salt 与 Bell 的场景变体](./cases/salt-and-bell.md#zh) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | 未披露 |
 | [门廊灯下的飞蛾](./cases/porch.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | 原词可读 |
 | [从星系到原子](./cases/zoom.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | 原词可读 |
 | [香水瓶色散](./cases/perfume.md#zh) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | 原词可读 |
@@ -133,7 +138,7 @@ GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段�
 
 ## 物理关卡布局
 
-[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 85 个索引项，其中 70 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
+[Ramp 评测](https://labs.ramp.com/physics#setup)只计一个项目。将 38 个关卡解法分别列出后，全库共有 90 个索引项，其中 75 项无原词。打开布局，点击 Start 即可回放。关卡目标无法证明模型实际收到的指令。
 
 | 关卡解法 | 原始出处 | 提示词 |
 |---|---|---|

@@ -20,7 +20,7 @@ Published task text · [Post](https://x.com/chetaslua/status/2135287260526588021
 
 Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
 
-[Block world](./blocks.md#en) · [Galaxy to atom](./zoom.md#en)
+[Salt and Bell in a changing landscape](./salt-and-bell.md#en) · [Galaxy to atom](./zoom.md#en)
 
 <a id="zh"></a>
 
@@ -44,4 +44,4 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
 
-[方块世界](./blocks.md#zh) · [从星系到原子](./zoom.md#zh)
+[Salt 与 Bell 的场景变体](./salt-and-bell.md#zh) · [从星系到原子](./zoom.md#zh)

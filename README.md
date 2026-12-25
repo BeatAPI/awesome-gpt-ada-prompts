@@ -2,7 +2,7 @@
 
 # Awesome GPT-Ada Prompts
 
-**47 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 48 projects, 11 have [full prompts at source](#prompts) (13 distinct texts), 4 have excerpts and 33 lack verified prompt text. 0 prompts are reproduced here.
+**52 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 53 projects, 11 have [full prompts at source](#prompts) (13 distinct texts), 4 have excerpts and 38 lack verified prompt text. 0 prompts are reproduced here.
 
 GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
 
@@ -69,6 +69,10 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 | [Anime to playable city](./cases/anime.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | Undisclosed |
 | [RIPTIDE](./cases/riptide.md#en) | [Higgsfield](https://higgsfield.ai/guides/riptide) | Partial |
 | [Block world](./cases/blocks.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | Undisclosed |
+| [Indo GP browser racing](./cases/indo-gp.md#en) | [@ishaan_mittal_](https://x.com/ishaan_mittal_/status/2136363174714896833) | Undisclosed |
+| [Build a tree island](./cases/tree-island.md#en) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2135912139743486128) | Undisclosed |
+| [The Hollow Oath](./cases/hollow-oath.md#en) | [@egebese](https://x.com/egebese/status/2135866201062649914) | Undisclosed |
+| [Football tactics simulator](./cases/football-tactics.md#en) | [@ailker](https://x.com/ailker/status/2135801733833965569) | Undisclosed |
 
 <a id="film"></a>
 
@@ -76,6 +80,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 | Work or study | Original | Prompt |
 |---|---|---|
+| [Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) | [OpenAI](https://openai.com/index/animating-worlds/#making-a-scene-your-own) | Undisclosed |
 | [Moths at the porch light](./cases/porch.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135287260526588021) | Prompt at source |
 | [Galaxy to atom](./cases/zoom.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135263001825648795) | Prompt at source |
 | [Prismatic perfume](./cases/perfume.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135132693759508661) | Prompt at source |
@@ -133,7 +138,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 
 ## Physics layouts
 
-The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 85 index entries across this catalog, 70 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
+The [Ramp benchmark](https://labs.ramp.com/physics#setup) counts once. Listing its 38 layouts separately gives 90 index entries across this catalog, 75 without published prompts. Open a layout and select Start. The visible goal alone does not establish the model input.
 
 | Level solution | Original | Prompt |
 |---|---|---|

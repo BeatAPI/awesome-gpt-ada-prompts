@@ -2,22 +2,22 @@
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [Records](./data/cases.json)
 
-Checked 2026-12-22. [Counts](./data/summary.json) group all solutions from the Ramp benchmark under one project. The index records claims by authors and testers. We did not run GPT-Ada. Dates refer to the cited publication, update or announcement. For X we use UTC. See each record for its date source.
+Initial review on 2026-12-22. Five projects added on 2026-12-25. [Counts](./data/summary.json) group all solutions from the Ramp benchmark under one project. The index records claims by authors and testers. We did not run GPT-Ada. Dates refer to the cited publication, update or announcement. For X we use UTC. See each record for its date source.
 
 同一评测的不同关卡共用一个项目编号。日期采用文章日期、教程更新时间或项目公告日期，不推断创作日期。每条记录单列日期依据、署名、来源与复用范围。
 
-47 works and research cases plus 1 Ramp benchmark give **48 projects**. Indexing its 38 level solutions separately gives **85 index entries**.
+52 works and research cases plus 1 Ramp benchmark give **53 projects**. Indexing its 38 level solutions separately gives **90 index entries**.
 
-47 件作品与研究案例，另有 1 个 Ramp 评测项目，共 **48 个项目**。将该评测的 38 个独立关卡解法分别列出，共 **85 个索引项**。
+52 件作品与研究案例，另有 1 个 Ramp 评测项目，共 **53 个项目**。将该评测的 38 个独立关卡解法分别列出，共 **90 个索引项**。
 
 | Source / 来源 | Projects / 项目 | Index entries / 索引项 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No prompt (projects) / 无原词项目 | No prompt (entries) / 无原词索引项 | Copied / 复制 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| OpenAI | 16 | 16 | 4 | 5 | 2 | 10 | 10 | 0 |
-| X | 27 | 27 | 6 | 6 | 0 | 21 | 21 | 0 |
+| OpenAI | 17 | 17 | 4 | 5 | 2 | 11 | 11 | 0 |
+| X | 31 | 31 | 6 | 6 | 0 | 25 | 25 | 0 |
 | Higgsfield | 4 | 4 | 1 | 2 | 2 | 1 | 1 | 0 |
 | Ramp Labs | 1 | 38 | 0 | 0 | 0 | 1 | 38 | 0 |
 | Reddit | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total / 合计 | 48 | 85 | 11 | 13 | 4 | 33 | 70 | 0 |
+| Total / 合计 | 53 | 90 | 11 | 13 | 4 | 38 | 75 | 0 |
 
 ## How to verify · 核验方法
 
@@ -36,6 +36,12 @@ Full means an explicit published prompt for at least one task. References, other
 《东京之夜》原先按 X 上的同一支短片归档，现按制作指南归入 Higgsfield。第 4、7 步各有一条明确标为制作原词的指令，另写的教程练习均排除。East Reach 和 RIPTIDE 的制作步骤含占位符或下游工具指令，逐段链接，未计入完整原词。
 
 完整原词按至少一个具体任务的公开文本计。官方角色的四条相同建模指令只计一次。Arena 原词由测试者披露，未取得平台输入日志。钢琴教学片段、开发记录与含待填字段的制作指南只算部分披露。Last Train 的下游工具指令、宇宙学论文对初始任务的转述及物理关卡目标均不计原词。逐字文本与第三方原图只在原站查看。
+
+## December 25 additions · 12 月 25 日补录
+
+The four developers describe their own projects. [OpenAI’s animation study](https://openai.com/index/animating-worlds/#making-a-scene-your-own) and its [accompanying clip](https://x.com/OpenAI/status/2135793096214683828) cover a single scene. None of the five sources gives a verbatim task prompt.
+
+本轮收录四位开发者各自的项目和 OpenAI 的一项动画研究。研究中的不同镜头和角色变化合并计算。五项均未披露可核验的逐字提示词。
 
 ## Discovery and reuse · 发现路径与复用范围
 
