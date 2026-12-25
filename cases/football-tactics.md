@@ -14,7 +14,7 @@ Follow the ball from the overhead view down to the players on the pitch. The dev
 
 [X UTC](https://x.com/ailker/status/2135801733833965569) · [Rights check](https://x.com/en/tos)
 
-Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
+Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).
 
 [The Hollow Oath](./hollow-oath.md#en) · [Salt and Bell in a changing landscape](./salt-and-bell.md#en)
 
@@ -34,6 +34,6 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [X UTC](https://x.com/ailker/status/2135801733833965569) · [权利核查来源](https://x.com/en/tos)
 
-仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
+画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。
 
 [The Hollow Oath 城堡探险](./hollow-oath.md#zh) · [Salt 与 Bell 的场景变体](./salt-and-bell.md#zh)

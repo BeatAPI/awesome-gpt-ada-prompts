@@ -31,12 +31,15 @@ assert '“Starting from scratch”章节' in by_id['engine']['locator'][1]
 assert 'rally' not in by_id
 assert all(r['category'] == 'reports' for r in reports)
 assert all(r['category'] != 'reports' for r in works)
-sources = {'OpenAI':'openai.com', 'X':'x.com', 'Higgsfield':'higgsfield.ai', 'Ramp Labs':'labs.ramp.com'}
+sources = {'OpenAI':'openai.com', 'X':'x.com',  'Ramp Labs':'labs.ramp.com'}
+previews = ['fox', 'tree-island', 'guardian', 'ferret', 'hollow-oath', 'salt-and-bell',
+            'football-tactics', 'bubble', 'indo-gp']
+
 levels, runs, goals, posts = set(), set(), set(), set()
 for row in rows:
     assert re.fullmatch(r'[a-z0-9-]+', row['id'])
     assert row['prompt'] in status and row['model'] == 'GPT-Ada' and row['category'] in sections
-    assert row['rights'] == 'link-only' and row['copied_prompts'] == []
+    assert row['rights'] == ('editorial-still' if row['id'] in previews else 'link-only') and row['copied_prompts'] == []
     assert row['author'] == row['credit']
     assert date.fromisoformat(row['date']) <= date.fromisoformat(row['checked'])
     assert all(row[k] for k in ('author','source','evidence','tools','preview','discovery','license_scope','date_basis'))
@@ -46,12 +49,13 @@ for row in rows:
     assert bool(row['prompt_source']) == (row['prompt'] != 'none')
     if row['prompt'] == 'full':
         assert row["prompt_source"] in row["prompt_links"].values()
-        assert all(urlsplit(link).hostname == sources[row["origin"]] for link in row["prompt_links"].values())
+        if row['origin'] != 'Higgsfield':
+            assert all(urlsplit(link).hostname == sources[row["origin"]] for link in row["prompt_links"].values())
         if row["origin"] == "X":
             assert row["prompt_source"].split("/")[3] == row["author"].lstrip("@")
         elif row["origin"] == "Higgsfield":
-            assert row["id"] == "car" and row["source"] == "https://higgsfield.ai/guides/tokyo-night"
-            assert row["prompt_links"] == {key: row["source"] + "#guide-step-" + step
+            assert row["id"] == "car" and row["source"] == "./SOURCES.md#guide-tokyo-night"
+            assert row["prompt_links"] == {key: row["source"] + "-step-" + step
                                            for key, step in (("drift","4"), ("render","7"))}
             assert len(set(row['prompt_sha256'].values())) == 2
         elif row["id"] == "salt-and-bell":
@@ -68,9 +72,9 @@ for row in rows:
         assert row["prompt"] == "none" and not row.get("level")
     if row['id'] in ('east-reach', 'riptide'):
         assert row['prompt'] == 'partial' and row['origin'] == 'Higgsfield'
-        assert row['source'] == 'https://higgsfield.ai/guides/' + row['id']
+        assert row['source'] == './SOURCES.md#guide-' + row['id']
         end = 10 if row['id'] == 'riptide' else 9
-        assert row['guide_sections'] == [row['source'] + '#guide-step-' + str(i) for i in range(3, end + 1)]
+        assert row['guide_sections'] == [row['source'] + '-step-' + str(i) for i in range(3, end + 1)]
         assert row['prompt_source'] == row['guide_sections'][0]
     else:
         assert 'guide_sections' not in row
@@ -79,10 +83,18 @@ for row in rows:
     if row['prompt'] != 'none':
         assert row['locator'] and row['status'] == 'work'
     assert all(re.fullmatch('[a-f0-9]{64}', h) for h in row['prompt_sha256'].values())
-    assert urlsplit(row['rights_source']).hostname == sources[row['origin']]
+    if row['origin'] == 'Higgsfield':
+        assert row['source'] == './SOURCES.md#guide-' + {'train':'last-train','car':'tokyo-night'}.get(row['id'],row['id'])
+        assert row['date_source'] == row['source'] and row['rights_source'] == './SOURCES.md#guide-terms'
+    else:
+        assert urlsplit(row['rights_source']).hostname == sources[row['origin']]
     source = row['source']
     for link in [source, row['date_source'], row['rights_source'], *row['related'],
                  *row['prompt_links'].values(), *row.get('downstream',[]), *row.get('guide_sections',[]), row['prompt_source'] or source]:
+        if link.startswith('./SOURCES.md#guide-'):
+            assert row['origin'] == 'Higgsfield'
+            assert link in (source, row['rights_source']) or re.fullmatch(re.escape(source) + r'-step-\d+', link)
+            continue
         u = urlsplit(link)
         assert u.scheme == 'https' and u.hostname and not u.username
         if u.query:
@@ -114,7 +126,7 @@ for row in rows:
         posts.add(source)
         assert source.split('/')[3] == row['author'].lstrip('@')
         assert source.split('/')[-1] in row['evidence']
-    else:
+    elif row['origin'] != 'Higgsfield':
         assert urlsplit(source).hostname == sources[row['origin']]
 
 def metrics(group):
@@ -140,16 +152,14 @@ index_none = index_stats['none']
 summary = dict(works_and_research_cases=len(works), benchmark_projects=len(benchmarks),
                level_solutions=len(solutions), projects=project_stats, index_entries=index_stats,
                reports_excluded=len(reports))
-about = (f'GPT-Ada prompts by BeatAPI. {len(works)} works and research cases + {len(benchmarks)} Ramp benchmark '
-         f'with {len(levels)} level solutions. {total} projects, {len(entries)} index entries. '
-         f'{full} projects with {unique} distinct full prompts at source, {partial} partial, '
-         f'{none} projects without prompts ({index_none} entries), {copies} copied. Invitation-only preview. No BeatAPI access.')
+about = (f'GPT-Ada Prompts & Examples by BeatAPI. Explore {total} projects in game development, 3D animation, robotics and research. '
+         f'Find {unique} distinct task prompts at their sources, with bilingual notes and creator credits. Invitation-only preview. BeatAPI does not offer GPT-Ada.')
 assert len(about) <= 350
 
 def source_notes():
     lines = ['| Source / 来源 | Projects / 项目 | Index entries / 索引项 | Full / 完整 | Unique / 独立原词 | Partial / 部分 | No prompt (projects) / 无原词项目 | No prompt (entries) / 无原词索引项 | Copied / 复制 |',
              '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
-    for label in [*sources, 'Reddit', 'Total / 合计']:
+    for label in [*sources, 'Higgsfield', 'Total / 合计']:
         def subset(group):
             return metrics([r for r in group if label.startswith('Total') or r['origin']==label])
         p, e = subset(projects), subset(entries)
@@ -173,30 +183,49 @@ def prompt_refs(row, lang):
 def documents(lang):
     def tr(en, zh):
         return zh if lang else en
-    name = tr('README.md', 'README.zh-CN.md')
-    other = tr('README.zh-CN.md','README.md')
-    intro = tr(
-        f'**{len(works)} works and research cases** plus **{len(benchmarks)} Ramp benchmark** with {len(levels)} level solutions. '
-        f'Across {total} projects, {full} have [full prompts at source](#prompts) ({unique} distinct texts), {partial} have excerpts and {none} lack verified prompt text. {copies} prompts are reproduced here.',
-        f'**{len(works)} 件作品与研究案例**，另有 **{len(benchmarks)} 个 Ramp 评测项目**，含 {len(levels)} 个独立关卡解法。'
-        f'共 {total} 个项目，{full} 件可在[原出处查看完整提示词](#prompts)（去重后 {unique} 条），{partial} 件部分披露，{none} 件无原词。仓内复制 {copies} 条。')
-    note = tr('GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.',
-              'GPT-Ada 处于[受邀预览](https://deploymentsafety.openai.com/gpt-ada)阶段，BeatAPI 暂未提供。模型输出文本，画面由工具渲染，机器人通过控制系统执行。')
-    top = ['[![GPT-Ada · BeatAPI · jillclimb file map](./assets/readme-hero.webp)](https://beatapi.io/)',
-           '# Awesome GPT-Ada Prompts', intro, note,
-           f'[{tr("简体中文","English")}](./{other}) · [JSON](./data/cases.json) · [{tr("Sources & rights","来源与授权")}](./SOURCES.md) · [OpenAI Voyager](https://openai.com/index/voyager/)',
-           ' · '.join(f'[{title[lang]}](#{key})' for key,title in sections.items())]
     def path(row):
         return './cases/'+row['id']+'.md'+tr('#en','#zh')
-    top += [tr('The cover visualizes file sizes in jillclimb. Open the source links for original media.',
-               '封面展示 jillclimb 文件分布，原作请点来源查看。'),
-            '<a id="prompts"></a>\n\n## '+tr('Prompts at source','原词直达')]
-    for r in works:
-        if r['prompt'] == 'full':
-            main = f'[{tr("Main post","主帖")}]({r["source"]}) · ' if 'reply' in r['prompt_links'] else ''
-            top.append(f'[{r["title"][lang]}]({path(r)}) · '+main+' · '.join(prompt_refs(r, lang)))
-    top += [tr('Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.',
-               '在 OpenAI 相应章节选择角色，展开 Prompt。四个角色的建模指令文本相同。')]
+    name = tr('README.md', 'README.zh-CN.md')
+    other = tr('README.zh-CN.md','README.md')
+    hero = tr('GPT-Ada prompts and examples · six project previews', 'GPT-Ada 提示词与案例 · 六幅作品预览')
+    nav = ' · '.join(f'[{title[lang]}](#{key})' for key,title in sections.items())
+    top = [
+        f'<p align="center"><a href="https://beatapi.io/"><img src="./assets/readme-hero.webp" alt="{hero}" width="100%" /></a></p>',
+        '# '+tr('GPT-Ada Prompts & Examples','GPT-Ada Prompts · 提示词与作品集'),
+        f'**[{tr("简体中文","English")}](./{other})** · `{total} {tr("projects","个项目")}` · `{unique} {tr("distinct prompts","条去重原词")}` · [BeatAPI](https://beatapi.io/) · [{tr("API docs","API 文档")}](https://beatapi.io/docs) · [JSON](./data/cases.json)',
+        tr('See how creators used GPT-Ada to rig a character, tune racing physics or change the light in a scene. Each card opens a project note with a link to the original work.',
+           '想看角色如何绑定、赛车物理怎么写，或同一个镜头如何换光？点开卡片，查看 GPT-Ada 参与了哪一步，再回到原作者的演示。'),
+        tr('**[Original prompts](#prompts)** · [Partial prompts](#partial) · [Credits](./SOURCES.md)',
+           '**[完整任务原词](#prompts)** · [部分披露](#partial) · [出处与署名](./SOURCES.md)'),
+        nav]
+    grid = ['<table>']
+    for offset in range(0, len(previews), 3):
+        grid.append('<tr>')
+        for key in previews[offset:offset+3]:
+            row = by_id[key]
+            title = row['title'][lang]
+            grid.append(f'<td width="33%" valign="top"><a href="{path(row)}"><img src="./assets/previews/{key}.webp" alt="{title}" width="100%" /><br /><strong>{title}</strong></a><br /><sub>{row["author"]} · {status[row["prompt"]][lang]}</sub></td>')
+        grid.append('</tr>')
+    grid.append('</table>')
+    top += ['\n'.join(grid),
+        tr('**GPT-Ada API availability** · [OpenAI describes an invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer GPT-Ada. These examples show text outputs used with other tools.',
+           '**GPT-Ada API 开放状态** · [OpenAI 标注为受邀预览](https://deploymentsafety.openai.com/gpt-ada)。BeatAPI 暂未提供 GPT-Ada。这里展示的是创作者将模型的文本输出用于其他工具的结果。'),
+        '<a id="prompts"></a>\n\n## '+tr('Original GPT-Ada prompts by task','按任务查看 GPT-Ada 提示词'),
+        tr(f'{full} projects have {unique} distinct published instructions. For the four OpenAI characters, select the character and expand **Prompt**. They share one modeling instruction. The Carry lists follow-up edits only.',
+           f'{full} 个项目公开了 {unique} 条不同的任务指令。在 OpenAI 页面选择角色并展开 **Prompt**，四个角色共用一条建模指令。《The Carry》仅列出后续编辑指令。')]
+    for disclosure in ('full','partial'):
+        if disclosure == 'partial':
+            top.append('<a id="partial"></a>\n\n## '+tr('Partial prompts and edited logs','提示词片段与编辑过的记录'))
+        table = [tr('| Project | Author | Where to look |','| 项目 | 作者 | 原词位置 |'),'|---|---|---|']
+        for r in works:
+            if r['prompt'] != disclosure:
+                continue
+            links = prompt_refs(r,lang) if disclosure == 'full' else [f'[{tr("Excerpt","片段")}]({r["prompt_source"]})']
+            table.append(f'| [{r["title"][lang]}]({path(r)}) | {r["author"]} | {" · ".join(links)} |')
+        top.append('\n'.join(table))
+    top += [tr('## Demos and research by category', '## 按分类查看演示和研究'),
+            tr(f'The tables below include all {total} projects. For {none} of them the authors have not published a verifiable prompt. No prompt text is copied here.',
+               f'下表按类别收录全部 {total} 个项目，其中 {none} 个项目尚未找到可核验的原词。仓内不复制原词。')]
     for key, title in sections.items():
         top += [f'<a id="{key}"></a>\n\n## {title[lang]}']
         if key == 'physics':
@@ -212,6 +241,8 @@ def documents(lang):
                 credit = 'Ramp '+row['level'] if 'level' in row else row['author']
                 table.append(f'| [{row["title"][lang]}]({path(row)}) | [{credit}]({row["source"]}) | {status[row["prompt"]][lang]} |')
         top += ['\n'.join(table)]
+    top.append(tr('Curated from public posts and research pages. All works belong to their creators. See [sources, credits and removal requests](./SOURCES.md).',
+                  '本库汇总全网公开原帖与研究资料，作品归原作者所有。详见[出处、署名及移除方式](./SOURCES.md)。'))
     top += [tr('## Other collections','## 其他画廊'),
             tr('Separate models, outside this count.','以下均为其他模型，未计入本库。')+
             ' [GPT-6.3 Astra](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) · [Claude Opus 5.6](https://github.com/BeatAPI/awesome-opus-5-6-videos)']
@@ -250,10 +281,17 @@ def detail(i):
             parts.append(tr('Published task text','可读任务原词')+' · '+' / '.join(prompt_refs(row, lang)))
         if row['related']:
             parts.append(' · '.join(f'[{tr("Reference","补充来源")} {j+1}]({url})' for j,url in enumerate(row['related'])))
-        parts += [tr('Source links only. Redistribution rights for prompts and media are unconfirmed.',
-                     '仅链接原始来源，尚未核实提示词与媒体的转载许可。')+' [ⓘ](../SOURCES.md)',
-                  ' · '.join(f'[{r["title"][lang]}](./{r["id"]}.md#{anchor})' for r in siblings)]
-    return '\n\n'.join(parts)+'\n'
+        if row['id'] in previews:
+            parts.append(tr('Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).',
+                            '画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。'))
+        elif row['origin'] == 'Higgsfield':
+            parts.append(tr('Guide cited by title and step. See [sources](../SOURCES.md).',
+                            '按篇名和步骤标注出处，详见[来源说明](../SOURCES.md)。'))
+        else:
+            parts.append(tr('Source links only. Redistribution rights for prompts and media are unconfirmed.',
+                     '仅链接原始来源，尚未核实提示词与媒体的转载许可。')+' [ⓘ](../SOURCES.md)')
+        parts += [' · '.join(f'[{r["title"][lang]}](./{r["id"]}.md#{anchor})' for r in siblings)]
+    return '\n\n'.join(parts).replace('](./SOURCES.md#guide-', '](../SOURCES.md#guide-')+'\n'
 
 docs = dict(documents(i) for i in [0,1])
 docs['SOURCES.md'] = source_notes()
@@ -269,7 +307,12 @@ else:
     for path, value in docs.items():
         f = ROOT / path
         assert f.read_text(encoding='utf8') == value, path
-        for href in re.findall(r'\]\(([^)]+)\)', value):
+        hrefs = re.findall(r'\]\(([^)]+)\)', value)
+        if path.startswith('README'):
+            assert value.count('<td ') == len(previews) == 9
+            assert value.count('<img ') == 10
+            hrefs.extend(re.findall(r'(?:src|href)="([^"]+)"', value))
+        for href in hrefs:
             if href.startswith('https://'):
                 continue
             ref, _, anchor = href.partition('#')
@@ -277,7 +320,9 @@ else:
             assert dest.is_file() and ROOT in dest.parents, href
             if anchor:
                 assert f'id="{anchor}"' in dest.read_text(encoding='utf8'), href
-    for line in (ROOT/'data/images.sha256').read_text().splitlines():
+    manifest = (ROOT/'data/images.sha256').read_text().splitlines()
+    assert {line.split()[1] for line in manifest} == {'assets/readme-hero.webp'} | {f'assets/previews/{k}.webp' for k in previews}
+    for line in manifest:
         digest, path = line.split()
         image = (ROOT/path).read_bytes()
         assert image[8:12] == b'WEBP' and hashlib.sha256(image).hexdigest() == digest

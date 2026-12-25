@@ -14,7 +14,7 @@ Follow the pack into the first bend and compare the speed display with the overh
 
 [X UTC](https://x.com/ishaan_mittal_/status/2136363174714896833) · [Rights check](https://x.com/en/tos)
 
-Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
+Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).
 
 [Block world](./blocks.md#en) · [Build a tree island](./tree-island.md#en)
 
@@ -34,6 +34,6 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [X UTC](https://x.com/ishaan_mittal_/status/2136363174714896833) · [权利核查来源](https://x.com/en/tos)
 
-仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
+画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。
 
 [方块世界](./blocks.md#zh) · [树岛建造与漫游](./tree-island.md#zh)

@@ -29,7 +29,7 @@
       "motion": "0fd86f02669ef826ffeffd6fd5cb68127ccdd7ae3f0ccf3e46883b13b30c3fab",
       "effect": "3629b26b4b6fbd9763e744b560bfb101caf526fdf4fa201c8b806dc30be6c75b"
     },
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
@@ -80,7 +80,7 @@
       "motion": "eac9e7f44b7f2d2f6812aeae92bc816e971ae5b0bc8729467dc44f15c4a5295a",
       "effect": "450a2ec819a6ba9031d3531a77f6fb62faed802066020cb6eef412a0e20fb04d"
     },
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
@@ -126,7 +126,7 @@
     "prompt_sha256": {
       "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10"
     },
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
@@ -170,7 +170,7 @@
     "prompt_sha256": {
       "model": "83534a966786bff5654f095af99aa86620d3de3226845b8953cade5b9ac3dc10"
     },
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
@@ -563,7 +563,7 @@
     ],
     "author": "Higgsfield",
     "date": "2026-12-22",
-    "source": "https://higgsfield.ai/guides/riptide",
+    "source": "./SOURCES.md#guide-riptide",
     "related": [],
     "discovery": "Higgsfield Code to Video board → production guide",
     "model": "GPT-Ada",
@@ -575,33 +575,33 @@
     ],
     "preview": "media",
     "prompt": "partial",
-    "prompt_source": "https://higgsfield.ai/guides/riptide#guide-step-3",
+    "prompt_source": "./SOURCES.md#guide-riptide-step-3",
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
     "locator": [
-      "Read the game brief in [stage 2](https://higgsfield.ai/guides/riptide#guide-step-3). For gameplay, play the **second video** in [stage 4](https://higgsfield.ai/guides/riptide#guide-step-5), where Blue runs through an explosion. The opening trailer may fail to load. The guide mixes coding instructions, prompts for other tools and fields for readers to fill in. The exact inputs to Ada remain unverified.",
-      "游戏需求见[第 2 阶段](https://higgsfield.ai/guides/riptide#guide-step-3)。要看实机画面，请播放[第 4 阶段](https://higgsfield.ai/guides/riptide#guide-step-5)的**第二段视频**，画面中 Blue 从爆炸中跑过。开篇预告片可能无法加载。指南包含编程指令、其他工具的提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。"
+      "Read the game brief in stage 2. For gameplay, play the **second video** in stage 4, where Blue runs through an explosion. The opening trailer may fail to load. The guide mixes coding instructions, prompts for other tools and fields for readers to fill in. The exact inputs to Ada remain unverified.",
+      "游戏需求见第 2 阶段。要看实机画面，请播放第 4 阶段的**第二段视频**，画面中 Blue 从爆炸中跑过。开篇预告片可能无法加载。指南包含编程指令、其他工具的提示词和读者需要补填的字段，无法确认逐字发给 Ada 的内容。"
     ],
     "prompt_links": {},
     "origin": "Higgsfield",
     "date_basis": "Guide update",
-    "date_source": "https://higgsfield.ai/guides/riptide",
-    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "date_source": "./SOURCES.md#guide-riptide",
+    "rights_source": "./SOURCES.md#guide-terms",
     "credit": "Higgsfield",
     "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
     "project_id": "riptide",
     "guide_sections": [
-      "https://higgsfield.ai/guides/riptide#guide-step-3",
-      "https://higgsfield.ai/guides/riptide#guide-step-4",
-      "https://higgsfield.ai/guides/riptide#guide-step-5",
-      "https://higgsfield.ai/guides/riptide#guide-step-6",
-      "https://higgsfield.ai/guides/riptide#guide-step-7",
-      "https://higgsfield.ai/guides/riptide#guide-step-8",
-      "https://higgsfield.ai/guides/riptide#guide-step-9",
-      "https://higgsfield.ai/guides/riptide#guide-step-10"
+      "./SOURCES.md#guide-riptide-step-3",
+      "./SOURCES.md#guide-riptide-step-4",
+      "./SOURCES.md#guide-riptide-step-5",
+      "./SOURCES.md#guide-riptide-step-6",
+      "./SOURCES.md#guide-riptide-step-7",
+      "./SOURCES.md#guide-riptide-step-8",
+      "./SOURCES.md#guide-riptide-step-9",
+      "./SOURCES.md#guide-riptide-step-10"
     ]
   },
   {
@@ -663,7 +663,7 @@
     "prompt": "none",
     "prompt_source": null,
     "prompt_sha256": {},
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
@@ -699,7 +699,7 @@
     "prompt": "none",
     "prompt_source": null,
     "prompt_sha256": {},
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
@@ -735,7 +735,7 @@
     "prompt": "none",
     "prompt_source": null,
     "prompt_sha256": {},
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
@@ -771,7 +771,7 @@
     "prompt": "none",
     "prompt_source": null,
     "prompt_sha256": {},
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
@@ -819,7 +819,7 @@
       "edit-10": "32c03f2c0348ed7f0316b13d3ad95ff8489ca8987f54bf7191b8be71a6456daf",
       "edit-11": "4524e168b4eaea15c4d7460bfe7db5ba5b2c1cf4f341d5f0b86ef13cc773a1a3"
     },
-    "rights": "link-only",
+    "rights": "editorial-still",
     "copied_prompts": [],
     "checked": "2026-12-25",
     "status": "work",
@@ -1157,7 +1157,7 @@
     ],
     "author": "Higgsfield",
     "date": "2026-12-21",
-    "source": "https://higgsfield.ai/guides/last-train",
+    "source": "./SOURCES.md#guide-last-train",
     "related": [],
     "discovery": "Higgsfield guide",
     "model": "GPT-Ada",
@@ -1176,12 +1176,12 @@
     "checked": "2026-12-22",
     "status": "work",
     "downstream": [
-      "https://higgsfield.ai/guides/last-train#guide-step-3",
-      "https://higgsfield.ai/guides/last-train#guide-step-4",
-      "https://higgsfield.ai/guides/last-train#guide-step-5",
-      "https://higgsfield.ai/guides/last-train#guide-step-6",
-      "https://higgsfield.ai/guides/last-train#guide-step-8",
-      "https://higgsfield.ai/guides/last-train#guide-step-9"
+      "./SOURCES.md#guide-last-train-step-3",
+      "./SOURCES.md#guide-last-train-step-4",
+      "./SOURCES.md#guide-last-train-step-5",
+      "./SOURCES.md#guide-last-train-step-6",
+      "./SOURCES.md#guide-last-train-step-8",
+      "./SOURCES.md#guide-last-train-step-9"
     ],
     "locator": [
       "Step 5, The full scene 1 prompt, is an instruction for Anime Studio written by Ada. The director’s exact Ada input is unavailable.",
@@ -1190,8 +1190,8 @@
     "prompt_links": {},
     "origin": "Higgsfield",
     "date_basis": "Guide update",
-    "date_source": "https://higgsfield.ai/guides/last-train",
-    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "date_source": "./SOURCES.md#guide-last-train",
+    "rights_source": "./SOURCES.md#guide-terms",
     "credit": "Higgsfield",
     "license_scope": "Guide and section 4.1 checked. No republication grant found.",
     "project_id": "train"
@@ -1205,7 +1205,7 @@
     ],
     "author": "Higgsfield",
     "date": "2026-12-22",
-    "source": "https://higgsfield.ai/guides/east-reach",
+    "source": "./SOURCES.md#guide-east-reach",
     "related": [],
     "discovery": "Higgsfield Code to Video board → production guide",
     "model": "GPT-Ada",
@@ -1217,32 +1217,32 @@
     ],
     "preview": "media",
     "prompt": "partial",
-    "prompt_source": "https://higgsfield.ai/guides/east-reach#guide-step-3",
+    "prompt_source": "./SOURCES.md#guide-east-reach-step-3",
     "prompt_sha256": {},
     "rights": "link-only",
     "copied_prompts": [],
     "checked": "2026-12-22",
     "status": "work",
     "locator": [
-      "Open **Attached** in the [East Reach guide](https://higgsfield.ai/guides/east-reach) and select `East-Reach-chat.md`. The file contains 1,146 records, including 92 user turns. The conversation was translated into English and edited, and links were removed. It provides partial evidence of the original prompts.",
-      "在 [East Reach 制作指南](https://higgsfield.ai/guides/east-reach) 的 **Attached** 栏选择 `East-Reach-chat.md`。附件共 1,146 条记录，其中 92 条为用户发言。对话经过英译和编辑，链接已删除，因此仅计为部分披露。"
+      "Open **Attached** in the East Reach guide and select `East-Reach-chat.md`. The file contains 1,146 records, including 92 user turns. The conversation was translated into English and edited, and links were removed. It provides partial evidence of the original prompts.",
+      "在 East Reach 制作指南 的 **Attached** 栏选择 `East-Reach-chat.md`。附件共 1,146 条记录，其中 92 条为用户发言。对话经过英译和编辑，链接已删除，因此仅计为部分披露。"
     ],
     "prompt_links": {},
     "origin": "Higgsfield",
     "date_basis": "Guide update",
-    "date_source": "https://higgsfield.ai/guides/east-reach",
-    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "date_source": "./SOURCES.md#guide-east-reach",
+    "rights_source": "./SOURCES.md#guide-terms",
     "credit": "Higgsfield",
     "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
     "project_id": "east-reach",
     "guide_sections": [
-      "https://higgsfield.ai/guides/east-reach#guide-step-3",
-      "https://higgsfield.ai/guides/east-reach#guide-step-4",
-      "https://higgsfield.ai/guides/east-reach#guide-step-5",
-      "https://higgsfield.ai/guides/east-reach#guide-step-6",
-      "https://higgsfield.ai/guides/east-reach#guide-step-7",
-      "https://higgsfield.ai/guides/east-reach#guide-step-8",
-      "https://higgsfield.ai/guides/east-reach#guide-step-9"
+      "./SOURCES.md#guide-east-reach-step-3",
+      "./SOURCES.md#guide-east-reach-step-4",
+      "./SOURCES.md#guide-east-reach-step-5",
+      "./SOURCES.md#guide-east-reach-step-6",
+      "./SOURCES.md#guide-east-reach-step-7",
+      "./SOURCES.md#guide-east-reach-step-8",
+      "./SOURCES.md#guide-east-reach-step-9"
     ]
   },
   {
@@ -1362,7 +1362,7 @@
     ],
     "author": "VANSY · Higgsfield",
     "date": "2026-12-22",
-    "source": "https://higgsfield.ai/guides/tokyo-night",
+    "source": "./SOURCES.md#guide-tokyo-night",
     "related": [
       "https://x.com/madmadhere/status/2135031647074656557",
       "https://x.com/higgsfield_ai/status/2135078799570333973"
@@ -1377,7 +1377,7 @@
     ],
     "preview": "media",
     "prompt": "full",
-    "prompt_source": "https://higgsfield.ai/guides/tokyo-night#guide-step-4",
+    "prompt_source": "./SOURCES.md#guide-tokyo-night-step-4",
     "prompt_sha256": {
       "drift": "8a5a1d6fa7da0b7ac60b5934346b4ab44043b9d46003954de12e8bd47cf2db64",
       "render": "7e159ef2b081d0886d815d18296bbad541ec416dd2711c6af1333588411e1774"
@@ -1391,13 +1391,13 @@
       "在第 4、7 步分别展开标有“Original production prompt”的第一段，查看 VANSY 实际使用的漂移调整和重新渲染指令。六秒练习示例未计入。"
     ],
     "prompt_links": {
-      "drift": "https://higgsfield.ai/guides/tokyo-night#guide-step-4",
-      "render": "https://higgsfield.ai/guides/tokyo-night#guide-step-7"
+      "drift": "./SOURCES.md#guide-tokyo-night-step-4",
+      "render": "./SOURCES.md#guide-tokyo-night-step-7"
     },
     "origin": "Higgsfield",
     "date_basis": "Guide update",
-    "date_source": "https://higgsfield.ai/guides/tokyo-night",
-    "rights_source": "https://higgsfield.ai/terms-of-use-agreement#terms-4-1",
+    "date_source": "./SOURCES.md#guide-tokyo-night",
+    "rights_source": "./SOURCES.md#guide-terms",
     "credit": "VANSY · Higgsfield",
     "license_scope": "Higgsfield terms §4.1 and guide checked. No prompt or media republication grant found.",
     "project_id": "car"

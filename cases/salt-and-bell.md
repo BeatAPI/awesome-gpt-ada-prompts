@@ -16,7 +16,7 @@ Open “Making a scene your own” and watch Salt approach Bell as the weather a
 
 In “The Carry,” step through edits 01–11 for the published follow-up prompts. The original scene prompt and session log are unavailable.
 
-Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
+Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).
 
 [Football tactics simulator](./football-tactics.md#en) · [Moths at the porch light](./porch.md#en)
 
@@ -38,6 +38,6 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 在《The Carry》中切换第 01–11 步，逐条查看公开的后续编辑指令。初始场景的完整提示词和会话日志未公开。
 
-仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
+画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。
 
 [足球战术模拟器](./football-tactics.md#zh) · [门廊灯下的飞蛾](./porch.md#zh)

@@ -14,7 +14,7 @@ Compare the castle painting with the combat footage. Watch the red circles on th
 
 [X UTC](https://x.com/egebese/status/2135866201062649914) · [Rights check](https://x.com/en/tos)
 
-Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
+Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).
 
 [Build a tree island](./tree-island.md#en) · [Football tactics simulator](./football-tactics.md#en)
 
@@ -34,6 +34,6 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [X UTC](https://x.com/egebese/status/2135866201062649914) · [权利核查来源](https://x.com/en/tos)
 
-仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
+画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。
 
 [树岛建造与漫游](./tree-island.md#zh) · [足球战术模拟器](./football-tactics.md#zh)

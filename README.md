@@ -1,46 +1,70 @@
-[![GPT-Ada · BeatAPI · jillclimb file map](./assets/readme-hero.webp)](https://beatapi.io/)
+<p align="center"><a href="https://beatapi.io/"><img src="./assets/readme-hero.webp" alt="GPT-Ada prompts and examples · six project previews" width="100%" /></a></p>
 
-# Awesome GPT-Ada Prompts
+# GPT-Ada Prompts & Examples
 
-**52 works and research cases** plus **1 Ramp benchmark** with 38 level solutions. Across 53 projects, 12 have [full prompts at source](#prompts) (24 distinct texts), 4 have excerpts and 37 lack verified prompt text. 0 prompts are reproduced here.
+**[简体中文](./README.zh-CN.md)** · `53 projects` · `24 distinct prompts` · [BeatAPI](https://beatapi.io/) · [API docs](https://beatapi.io/docs) · [JSON](./data/cases.json)
 
-GPT-Ada is in [invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer it. Ada outputs text. Tools render the scenes and run the robots.
+See how creators used GPT-Ada to rig a character, tune racing physics or change the light in a scene. Each card opens a project note with a link to the original work.
 
-[简体中文](./README.zh-CN.md) · [JSON](./data/cases.json) · [Sources & rights](./SOURCES.md) · [OpenAI Voyager](https://openai.com/index/voyager/)
+**[Original prompts](#prompts)** · [Partial prompts](#partial) · [Credits](./SOURCES.md)
 
 [3D & art](#graphics) · [Games](#play) · [Film & motion](#film) · [Robotics & perception](#motion) · [Engineering](#systems) · [Research](#research) · [Physics layouts](#physics) · [Reports only](#reports)
 
-The cover visualizes file sizes in jillclimb. Open the source links for original media.
+<table>
+<tr>
+<td width="33%" valign="top"><a href="./cases/fox.md#en"><img src="./assets/previews/fox.webp" alt="Fox with the key" width="100%" /><br /><strong>Fox with the key</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+<td width="33%" valign="top"><a href="./cases/tree-island.md#en"><img src="./assets/previews/tree-island.webp" alt="Build a tree island" width="100%" /><br /><strong>Build a tree island</strong></a><br /><sub>@kevin_t_ngo · Undisclosed</sub></td>
+<td width="33%" valign="top"><a href="./cases/guardian.md#en"><img src="./assets/previews/guardian.webp" alt="Air guardian" width="100%" /><br /><strong>Air guardian</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="./cases/ferret.md#en"><img src="./assets/previews/ferret.webp" alt="Ferret astronaut" width="100%" /><br /><strong>Ferret astronaut</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+<td width="33%" valign="top"><a href="./cases/hollow-oath.md#en"><img src="./assets/previews/hollow-oath.webp" alt="The Hollow Oath" width="100%" /><br /><strong>The Hollow Oath</strong></a><br /><sub>@egebese · Undisclosed</sub></td>
+<td width="33%" valign="top"><a href="./cases/salt-and-bell.md#en"><img src="./assets/previews/salt-and-bell.webp" alt="Salt and Bell in a changing landscape" width="100%" /><br /><strong>Salt and Bell in a changing landscape</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="./cases/football-tactics.md#en"><img src="./assets/previews/football-tactics.webp" alt="Football tactics simulator" width="100%" /><br /><strong>Football tactics simulator</strong></a><br /><sub>@ailker · Undisclosed</sub></td>
+<td width="33%" valign="top"><a href="./cases/bubble.md#en"><img src="./assets/previews/bubble.webp" alt="Bubble colony" width="100%" /><br /><strong>Bubble colony</strong></a><br /><sub>OpenAI · Prompt at source</sub></td>
+<td width="33%" valign="top"><a href="./cases/indo-gp.md#en"><img src="./assets/previews/indo-gp.webp" alt="Indo GP browser racing" width="100%" /><br /><strong>Indo GP browser racing</strong></a><br /><sub>@ishaan_mittal_ · Undisclosed</sub></td>
+</tr>
+</table>
+
+**GPT-Ada API availability** · [OpenAI describes an invitation-only preview](https://deploymentsafety.openai.com/gpt-ada). BeatAPI does not offer GPT-Ada. These examples show text outputs used with other tools.
 
 <a id="prompts"></a>
 
-## Prompts at source
+## Original GPT-Ada prompts by task
 
-[Ferret astronaut](./cases/ferret.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects)
+12 projects have 24 distinct published instructions. For the four OpenAI characters, select the character and expand **Prompt**. They share one modeling instruction. The Carry lists follow-up edits only.
 
-[Fox with the key](./cases/fox.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects)
+| Project | Author | Where to look |
+|---|---|---|
+| [Ferret astronaut](./cases/ferret.md#en) | OpenAI | [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects) |
+| [Fox with the key](./cases/fox.md#en) | OpenAI | [Model](https://openai.com/index/next-generation-game-development/#d-characters) · [Motion](https://openai.com/index/next-generation-game-development/#animations) · [Effect](https://openai.com/index/next-generation-game-development/#visual-effects) |
+| [Bubble colony](./cases/bubble.md#en) | OpenAI | [Model](https://openai.com/index/next-generation-game-development/#d-characters) |
+| [Air guardian](./cases/guardian.md#en) | OpenAI | [Model](https://openai.com/index/next-generation-game-development/#d-characters) |
+| [Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) | OpenAI | [11 follow-up prompts](https://openai.com/index/animating-worlds/#making-a-scene-your-own) |
+| [Moths at the porch light](./cases/porch.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135287260526588021) |
+| [Galaxy to atom](./cases/zoom.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135263001825648795) |
+| [Prismatic perfume](./cases/perfume.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135132693759508661) |
+| [Lumen interface spot](./cases/lumen.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135127999599333641) |
+| [Knitted sneaker](./cases/shoe.md#en) | @chetaslua | [Post](https://x.com/chetaslua/status/2135152253741011212) |
+| [Fuzzy green mascot](./cases/mascot.md#en) | @chetaslua | [Author reply](https://x.com/chetaslua/status/2135067933361701347) |
+| [Tokyo Night](./cases/car.md#en) | VANSY · Higgsfield | [Final drift](./SOURCES.md#guide-tokyo-night-step-4) · [Re-render](./SOURCES.md#guide-tokyo-night-step-7) |
 
-[Bubble colony](./cases/bubble.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
+<a id="partial"></a>
 
-[Air guardian](./cases/guardian.md#en) · [Model](https://openai.com/index/next-generation-game-development/#d-characters)
+## Partial prompts and edited logs
 
-[Salt and Bell in a changing landscape](./cases/salt-and-bell.md#en) · [11 follow-up prompts](https://openai.com/index/animating-worlds/#making-a-scene-your-own)
+| Project | Author | Where to look |
+|---|---|---|
+| [RIPTIDE](./cases/riptide.md#en) | Higgsfield | [Excerpt](./SOURCES.md#guide-riptide-step-3) |
+| [East Reach](./cases/east-reach.md#en) | Higgsfield | [Excerpt](./SOURCES.md#guide-east-reach-step-3) |
+| [Sugar Plum Fairy](./cases/piano.md#en) | OpenAI | [Excerpt](https://openai.com/index/voyager/#robotics) |
+| [jillclimb](./cases/engine.md#en) | OpenAI | [Excerpt](https://voyager-javascript.openai.chatgpt.site/) |
 
-[Moths at the porch light](./cases/porch.md#en) · [Post](https://x.com/chetaslua/status/2135287260526588021)
+## Demos and research by category
 
-[Galaxy to atom](./cases/zoom.md#en) · [Post](https://x.com/chetaslua/status/2135263001825648795)
-
-[Prismatic perfume](./cases/perfume.md#en) · [Post](https://x.com/chetaslua/status/2135132693759508661)
-
-[Lumen interface spot](./cases/lumen.md#en) · [Post](https://x.com/chetaslua/status/2135127999599333641)
-
-[Knitted sneaker](./cases/shoe.md#en) · [Post](https://x.com/chetaslua/status/2135152253741011212)
-
-[Fuzzy green mascot](./cases/mascot.md#en) · [Main post](https://x.com/chetaslua/status/2135067930169917723) · [Author reply](https://x.com/chetaslua/status/2135067933361701347)
-
-[Tokyo Night](./cases/car.md#en) · [Final drift](https://higgsfield.ai/guides/tokyo-night#guide-step-4) · [Re-render](https://higgsfield.ai/guides/tokyo-night#guide-step-7)
-
-Choose the named character on OpenAI and expand Prompt. The four modeling briefs share one text.
+The tables below include all 53 projects. For 37 of them the authors have not published a verifiable prompt. No prompt text is copied here.
 
 <a id="graphics"></a>
 
@@ -69,7 +93,7 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 | [Bite Size Town](./cases/bite.md#en) | [OpenAI](https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine) | Undisclosed |
 | [Street chase](./cases/chase.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135044268607815852) | Undisclosed |
 | [Anime to playable city](./cases/anime.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135049250065334580) | Undisclosed |
-| [RIPTIDE](./cases/riptide.md#en) | [Higgsfield](https://higgsfield.ai/guides/riptide) | Partial |
+| [RIPTIDE](./cases/riptide.md#en) | [Higgsfield](./SOURCES.md#guide-riptide) | Partial |
 | [Block world](./cases/blocks.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135085609404567752) | Undisclosed |
 | [Indo GP browser racing](./cases/indo-gp.md#en) | [@ishaan_mittal_](https://x.com/ishaan_mittal_/status/2136363174714896833) | Undisclosed |
 | [Build a tree island](./cases/tree-island.md#en) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2135912139743486128) | Undisclosed |
@@ -90,12 +114,12 @@ Choose the named character on OpenAI and expand Prompt. The four modeling briefs
 | [Knitted sneaker](./cases/shoe.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135152253741011212) | Prompt at source |
 | [Fuzzy green mascot](./cases/mascot.md#en) | [@chetaslua](https://x.com/chetaslua/status/2135067930169917723) | Prompt at source |
 | [Voyager launch film](./cases/voyager.md#en) | [OpenAI](https://openai.com/index/voyager/) | Undisclosed |
-| [Last Train](./cases/train.md#en) | [Higgsfield](https://higgsfield.ai/guides/last-train) | Undisclosed |
-| [East Reach](./cases/east-reach.md#en) | [Higgsfield](https://higgsfield.ai/guides/east-reach) | Partial |
+| [Last Train](./cases/train.md#en) | [Higgsfield](./SOURCES.md#guide-last-train) | Undisclosed |
+| [East Reach](./cases/east-reach.md#en) | [Higgsfield](./SOURCES.md#guide-east-reach) | Partial |
 | [Twelve-angle previs](./cases/previs.md#en) | [@ailker](https://x.com/ailker/status/2135170130032116132) | Undisclosed |
 | [Masked portrait](./cases/mask.md#en) | [@adilinthewild](https://x.com/adilinthewild/status/2135059854310199687) | Undisclosed |
 | [Fire and smoke](./cases/fire.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135038979842154564) | Undisclosed |
-| [Tokyo Night](./cases/car.md#en) | [VANSY · Higgsfield](https://higgsfield.ai/guides/tokyo-night) | Prompt at source |
+| [Tokyo Night](./cases/car.md#en) | [VANSY · Higgsfield](./SOURCES.md#guide-tokyo-night) | Prompt at source |
 | [Sky effects shot](./cases/vfx.md#en) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135082963113320539) | Undisclosed |
 
 <a id="motion"></a>
@@ -193,6 +217,8 @@ These measurements are excluded from project, index and prompt totals.
 |---|---|---|
 | [Codex serving path](./cases/throughput.md#en) | [OpenAI](https://openai.com/index/voyager/#kernel-optimization) | Undisclosed |
 | [Archive compressor](./cases/compression.md#en) | [@ValsAI](https://x.com/ValsAI/status/2135034561205776674) | Undisclosed |
+
+Curated from public posts and research pages. All works belong to their creators. See [sources, credits and removal requests](./SOURCES.md).
 
 ## Other collections
 

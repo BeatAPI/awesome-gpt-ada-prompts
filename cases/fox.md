@@ -20,7 +20,7 @@ Published task text · [Model](https://openai.com/index/next-generation-game-dev
 
 [Reference 1](https://openai.com/index/next-generation-game-development/#animations) · [Reference 2](https://openai.com/index/next-generation-game-development/#visual-effects)
 
-Source links only. Redistribution rights for prompts and media are unconfirmed. [ⓘ](../SOURCES.md)
+Editorial still in the gallery. See [credits and removal requests](../SOURCES.md).
 
 [Ferret astronaut](./ferret.md#en) · [Bubble colony](./bubble.md#en)
 
@@ -46,6 +46,6 @@ Source links only. Redistribution rights for prompts and media are unconfirmed. 
 
 [补充来源 1](https://openai.com/index/next-generation-game-development/#animations) · [补充来源 2](https://openai.com/index/next-generation-game-development/#visual-effects)
 
-仅链接原始来源，尚未核实提示词与媒体的转载许可。 [ⓘ](../SOURCES.md)
+画廊使用一张作品预览。详见[署名和移除方式](../SOURCES.md)。
 
 [宇航雪貂](./ferret.md#zh) · [气泡群落](./bubble.md#zh)
